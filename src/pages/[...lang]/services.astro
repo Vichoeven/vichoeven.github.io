@@ -1,0 +1,29 @@
+---
+import Base from '../../layouts/Base.astro';
+import PageHead from '../../components/PageHead.astro';
+import Section from '../../components/Section.astro';
+import Button from '../../components/Button.astro';
+import Photo from '../../components/Photo.astro';
+import FinalCta from '../../components/FinalCta.astro';
+import { path, useLang } from '../../i18n';
+export { getStaticPaths } from '../../i18n';
+const { lang, t } = useLang(Astro.params.lang);
+const s = t.services;
+const themes = ['ivory', 'graphite', 'ivory'] as const;
+---
+<Base lang={lang} t={t} page="services" meta={t.meta.services}>
+  <PageHead label={s.label} title={s.title} intro={s.intro} />
+  {s.items.map((item, i) => (
+    <Section theme={themes[i]} id={item.id} label={item.label} title={item.name} class="service-detail">
+      <Photo name={`service-${item.id}`} alt="" ratio="21 / 9" class="photo-wide" widths={[640, 1280, 1920]} sizes="(min-width: 75rem) 70rem, 100vw" placeholder={t.common.photoTodo} />
+      <div class="detail-grid">
+        <div><h3>{s.headings.what}</h3><p>{item.what}</p></div>
+        <div><h3>{s.headings.get}</h3><ul>{item.get.map((x) => <li>{x}</li>)}</ul></div>
+        <div><h3>{s.headings.how}</h3><ol>{item.how.map((x) => <li>{x}</li>)}</ol></div>
+        <div><h3>{s.headings.who}</h3><p>{item.who}</p></div>
+      </div>
+      {i === 0 && <div class="actions"><Button href={path(lang, 'spec-builder')}>{t.nav.cta}</Button></div>}
+    </Section>
+  ))}
+  <FinalCta lang={lang} t={t} />
+</Base>

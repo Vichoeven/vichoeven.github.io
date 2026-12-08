@@ -1,0 +1,22 @@
+---
+// Photo slot: drop src/images/<name>.jpg and it replaces the placeholder automatically.
+// Set "showPhotoPlaceholders" to false in site.json to hide the slots that are still empty.
+import { Picture } from 'astro:assets';
+import site from '../data/site.json';
+interface Props { name: string; alt: string; placeholder?: string; ratio?: string; widths?: number[]; sizes?: string; priority?: boolean; class?: string }
+const { name, alt, placeholder, ratio, widths = [400, 640, 900], sizes = '(min-width: 56rem) 28rem, 100vw', priority = false, class: className } = Astro.props;
+const files = import.meta.glob<{ default: ImageMetadata }>('../images/*.{jpg,jpeg,png,webp,avif}', { eager: true });
+const photo = Object.entries(files).find(([file]) => file.split('/').pop()!.replace(/\.\w+$/, '') === name)?.[1].default;
+const classes = [ratio && 'photo-crop', className];
+const style = ratio && `--ratio: ${ratio}`;
+---
+{photo ? (
+  <div class:list={['photo', ...classes]} style={style}>
+    <Picture src={photo} alt={alt} formats={['avif', 'webp']} widths={widths.filter((w) => w < photo.width).concat(Math.min(photo.width, widths.at(-1)!))} sizes={sizes} loading={priority ? 'eager' : 'lazy'} fetchpriority={priority ? 'high' : undefined} />
+  </div>
+) : placeholder && site.showPhotoPlaceholders && (
+  <div class:list={['photo-placeholder', ...classes]} style={style} {...(alt ? { role: 'img', 'aria-label': alt } : { 'aria-hidden': 'true' })}>
+    <span class="label">{placeholder}</span>
+    <code>{name}.jpg</code>
+  </div>
+)}

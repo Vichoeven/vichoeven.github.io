@@ -1,0 +1,11 @@
+---
+// Own simplified side views, no brand imagery. The Spec Builder redraws them and sets --car on .builder.
+import { drawCar } from '../scripts/draw';
+import '../styles/car.css';
+interface Props { label: string; caption: string }
+const { label, caption } = Astro.props;
+---
+<figure class="silhouette">
+  <svg class="car-art" viewBox="0 0 540 215" role="img" aria-label={label} set:html={drawCar(undefined, 'coupe')} />
+  <figcaption class="car-name">{caption}</figcaption>
+</figure>

@@ -1,0 +1,9 @@
+---
+interface Props { label?: string; title: string; featured?: boolean; href?: string }
+const { label, title, featured = false, href } = Astro.props;
+---
+<article class:list={['card', featured && 'card-featured']}>
+  {label && <span class="label">{label}</span>}
+  <h3>{href ? <a href={href}>{title}</a> : title}</h3>
+  <slot />
+</article>

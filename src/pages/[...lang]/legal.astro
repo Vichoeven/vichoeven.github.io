@@ -1,0 +1,23 @@
+---
+import Base from '../../layouts/Base.astro';
+import PageHead from '../../components/PageHead.astro';
+import Section from '../../components/Section.astro';
+import site from '../../data/site.json';
+import { useLang } from '../../i18n';
+export { getStaticPaths } from '../../i18n';
+const { lang, t } = useLang(Astro.params.lang);
+const l = t.legal;
+const rows = [
+  [l.details.business, site.name], [l.details.owner, site.owner], [l.details.address, site.address],
+  [l.details.companyNumber, site.companyNumber], [l.details.email, site.email],
+];
+---
+<Base lang={lang} t={t} page="legal" meta={t.meta.legal}>
+  <PageHead label={t.tagline} title={l.title} />
+  <Section theme="ivory">
+    <div class="prose">
+      <dl class="details-list">{rows.map(([k, v]) => (<><dt>{k}</dt><dd>{v}</dd></>))}</dl>
+      {l.sections.map((s) => (<><h2>{s.title}</h2>{s.text.map((x) => <p>{x}</p>)}</>))}
+    </div>
+  </Section>
+</Base>

@@ -1,0 +1,43 @@
+---
+import Logo from './Logo.astro';
+import Button from './Button.astro';
+import LanguageSwitcher from './LanguageSwitcher.astro';
+import WhatsAppIcon from './WhatsAppIcon.astro';
+import { path, whatsappUrl, type Dict, type Lang } from '../i18n';
+interface Props { lang: Lang; t: Dict; page: string }
+const { lang, t, page } = Astro.props;
+const links = [
+  ['', t.nav.home], ['services', t.nav.services], ['process', t.nav.process], ['spec-builder', t.nav.specBuilder],
+  ['about', t.nav.about], ['faq', t.nav.faq], ['contact', t.nav.contact],
+];
+---
+<header class="header theme-ink">
+  <div class="container topbar">
+    <LanguageSwitcher lang={lang} t={t} page={page} />
+    <a class="icon-link" href={whatsappUrl(t.common.whatsappMessage)} target="_blank" rel="noopener" aria-label={`${t.common.whatsapp} (${t.common.newTab})`}><WhatsAppIcon /></a>
+  </div>
+  <div class="container mainbar">
+    <Logo lang={lang} t={t} />
+    <nav class="nav" id="nav" aria-label={t.nav.main}>
+      <ul>
+        {links.map(([slug, label]) => <li><a href={path(lang, slug)} aria-current={slug === page ? 'page' : undefined}>{label}</a></li>)}
+      </ul>
+    </nav>
+    <Button href={path(lang, 'spec-builder')}>{t.nav.cta}</Button>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav" aria-label={t.nav.menu}>
+      <svg viewBox="0 0 24 24" width="22" height="22" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 7h18M3 12h18M3 17h18" /></svg>
+    </button>
+  </div>
+</header>
+<script>
+  const button = document.querySelector<HTMLButtonElement>('.menu-btn')!;
+  const nav = document.getElementById('nav')!;
+  const set = (open: boolean) => {
+    nav.classList.toggle('open', open);
+    button.setAttribute('aria-expanded', String(open));
+  };
+  button.addEventListener('click', () => set(!nav.classList.contains('open')));
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && nav.classList.contains('open')) { set(false); button.focus(); }
+  });
+</script>

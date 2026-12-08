@@ -1,0 +1,15 @@
+---
+interface Props { theme?: 'ink' | 'graphite' | 'ivory'; label?: string; title?: string; id?: string; class?: string; still?: boolean }
+const { theme = 'ink', label, title, id, class: className, still = false } = Astro.props;
+---
+<section class:list={['section', `theme-${theme}`, className]} id={id}>
+  <div class:list={['container', !still && 'reveal']}>
+    {title && (
+      <div class="section-head">
+        {label && <span class="label">{label}</span>}
+        <h2>{title}</h2>
+      </div>
+    )}
+    <slot />
+  </div>
+</section>

@@ -1,0 +1,7 @@
+---
+import Wordmark from '../assets/logo.svg';
+import { path, type Dict, type Lang } from '../i18n';
+interface Props { lang: Lang; t: Dict }
+const { lang, t } = Astro.props;
+---
+<a class="logo" href={path(lang)} aria-label={t.nav.homeLink}><Wordmark aria-hidden="true" /></a>

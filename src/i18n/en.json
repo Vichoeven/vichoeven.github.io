@@ -1,0 +1,304 @@
+{
+  "locale": "en_GB",
+  "tagline": "Private Car Sourcing",
+  "meta": {
+    "home": { "title": "Vic Verhoeven Automotive | Private Car Sourcing in Belgium", "description": "Personal car sourcing for sports cars, youngtimers and collectible performance cars. Searched across Europe, screened with care. Based in Belgium." },
+    "services": { "title": "Services: Car Sourcing, Inspection, Logistics | Vic Verhoeven", "description": "Car sourcing from spec definition to purchase, independent pre-purchase inspection, and transport and Belgian registration support on request." },
+    "process": { "title": "Process: From Intake to Delivery | Vic Verhoeven Automotive", "description": "Five clear steps: intake, search across Europe, selection, inspection and negotiation, purchase and delivery." },
+    "specBuilder": { "title": "Spec Builder: Describe Your Car | Vic Verhoeven Automotive", "description": "Compose the car you have in mind: model, generation, colour, options and history. Send the spec as the start of your search." },
+    "about": { "title": "About Vic Verhoeven | Private Car Sourcing, Boortmeerbeek", "description": "A lifelong passion for cars and a methodical way of working. Vic Verhoeven applies that care to finding the exact car you are looking for." },
+    "faq": { "title": "Frequently Asked Questions | Vic Verhoeven Automotive", "description": "Fees, countries, timing, inspection, transport and registration: honest answers about private car sourcing." },
+    "contact": { "title": "Contact and Request | Vic Verhoeven Automotive", "description": "Tell me which car you are looking for. Send a request, message on WhatsApp or book an intake call." },
+    "thanks": { "title": "Thank You | Vic Verhoeven Automotive", "description": "Your request has been received." },
+    "privacy": { "title": "Privacy Policy | Vic Verhoeven Automotive", "description": "How Vic Verhoeven Automotive handles your personal data under the GDPR." },
+    "legal": { "title": "Legal Notice | Vic Verhoeven Automotive", "description": "Business details and legal information for Vic Verhoeven Automotive." }
+  },
+  "nav": {
+    "home": "Home",
+    "services": "Services",
+    "process": "Process",
+    "specBuilder": "Spec Builder",
+    "about": "About",
+    "faq": "FAQ",
+    "contact": "Contact",
+    "cta": "Start your search",
+    "menu": "Menu",
+    "main": "Main navigation",
+    "language": "Language",
+    "skip": "Skip to content",
+    "homeLink": "Vic Verhoeven Automotive, home"
+  },
+  "common": {
+    "whatsapp": "Message on WhatsApp",
+    "whatsappMessage": "Hi Vic, I'm looking for a specific car and would like to discuss it.",
+    "call": "Book an intake call",
+    "request": "Send a request",
+    "newTab": "opens in a new tab",
+    "photoTodo": "Photo to follow"
+  },
+  "finalCta": {
+    "label": "Begin",
+    "title": "Tell me what you're looking for",
+    "text": "Every search starts with a conversation. Choose whichever suits you."
+  },
+  "home": {
+    "hero": {
+      "label": "Private Car Sourcing · Belgium",
+      "title": "The exact car you have in mind. Found for you.",
+      "text": "Personal sourcing of specific sports cars, youngtimers and collectible performance cars across Europe. For the car you can't simply find on a marketplace.",
+      "secondary": "Message on WhatsApp"
+    },
+    "forWhom": {
+      "label": "For whom",
+      "title": "You know precisely what you want",
+      "text": "The generation, the colour, the options, the history. What you don't have is the time to work through hundreds of listings and verify every seller.",
+      "points": [
+        "An E46 M3 in a particular colour, with a manual gearbox.",
+        "An air-cooled 911, a 964 or 993, with a history that holds up.",
+        "A 997 Carrera S, or a recent 992 with exactly the right options."
+      ]
+    },
+    "servicesIntro": { "label": "Services", "title": "One search, handled with care", "link": "All services" },
+    "processIntro": { "label": "How it works", "title": "Five steps, no surprises", "link": "The process in detail" },
+    "examples": {
+      "label": "Examples of what we source",
+      "title": "The kind of search we take on",
+      "more": "We also search for",
+      "note": "These are examples of searches, not cars that are in stock or have been sold.",
+      "items": [
+        { "title": "Air-cooled Porsche 911", "text": "From the early cars to the 993, where condition and documentation matter most." },
+        { "title": "BMW M3 E30–E46", "text": "The right colour, gearbox and a traceable maintenance history." },
+        { "title": "Modern 911 with specific options", "text": "996 to 992, configured the way you would have ordered it." },
+        { "title": "AMG & RS youngtimers", "text": "Naturally aspirated and turbocharged, saloon or estate." },
+        { "title": "Boxster & Cayman", "text": "From the early 986 to the last 718 variants." },
+        { "title": "BMW M5 E39 & E60", "text": "Discreet saloons with a serious engine." },
+        { "title": "Classic Aston Martin", "text": "Grand tourers where provenance and restoration history decide the value." }
+      ]
+    },
+    "about": {
+      "label": "About",
+      "title": "Where details decide",
+      "text": "I first worked in the financial sector, where details matter. I now bring that same attention to finding the exact car my clients are looking for.",
+      "link": "More about Vic"
+    },
+    "testimonials": { "label": "Clients", "title": "In their words", "items": [] }
+  },
+  "services": {
+    "label": "Services",
+    "title": "Searching is the craft",
+    "intro": "Build your specification step by step. Anything not listed can be typed in.",
+    "headings": { "what": "What it is", "get": "What you get", "how": "How it works", "who": "For whom" },
+    "items": [
+      {
+        "id": "sourcing",
+        "label": "Core service",
+        "name": "Car Sourcing",
+        "summary": "I search, screen and select cars to your specification, check their history, deal with the seller, negotiate and guide you up to the purchase.",
+        "what": "A personal search for one specific car: yours. We define the specification together, after which I look across Europe, filter critically and only present what deserves your attention. You buy directly from the seller; I work for you on a fee basis.",
+        "get": [
+          "A written specification: generation, colour, options, mileage, history and budget",
+          "A market scan across Europe, including less obvious channels",
+          "A shortlist with an analysis per car: history, condition and price against the market",
+          "Contact with the seller handled for you, and negotiation on your behalf",
+          "Guidance up to and including the purchase"
+        ],
+        "how": [
+          "We define your specification and budget in an intake conversation",
+          "I scan the market and screen candidates, including their available history",
+          "I put questions to sellers and request documents and additional photos",
+          "You receive a shortlist and decide which car we pursue",
+          "I arrange an inspection, negotiate and guide the purchase"
+        ],
+        "who": "For enthusiasts and busy professionals who want a particular car and would rather not spend their evenings on listings, phone calls and sellers they cannot assess."
+      },
+      {
+        "id": "inspection",
+        "label": "Secondary service",
+        "name": "Pre-purchase Inspection",
+        "summary": "Found a car yourself? A trusted independent inspection partner examines it, coordinated by me.",
+        "what": "An independent look at a car you have found, before you commit. The inspection is carried out by a trusted independent partner; I coordinate it and help you read the result.",
+        "get": [
+          "An inspection by an independent specialist partner",
+          "A report with photos",
+          "A calm explanation of what the findings mean for your decision"
+        ],
+        "how": [
+          "You send me the listing and what you already know",
+          "I agree the inspection with the partner and the seller",
+          "You receive the report, and we discuss it together"
+        ],
+        "who": "For buyers who have already found their car and want certainty about what they are actually looking at."
+      },
+      {
+        "id": "logistics",
+        "label": "On request",
+        "name": "Logistics & Registration Support",
+        "summary": "Help with transport by car transporter and with Belgian registration, when you want it.",
+        "what": "Practical support after the purchase, only on request. Useful when the car is abroad and you prefer not to organise the journey and paperwork alone.",
+        "get": [
+          "Help arranging transport by car transporter",
+          "Guidance with the steps and documents for Belgian registration"
+        ],
+        "how": [
+          "Tell me during the intake or after the purchase that you would like support",
+          "We agree what you handle yourself and what I help with"
+        ],
+        "who": "For clients buying abroad who want the final stretch to be uncomplicated."
+      }
+    ]
+  },
+  "process": {
+    "label": "Process",
+    "title": "From first conversation to delivery",
+    "intro": "A clear sequence, so you always know where your search stands.",
+    "steps": [
+      { "title": "Intake conversation", "text": "A call or a meeting in which we define your exact specification and budget.", "detail": "By video call or in person. We also discuss what is essential, what is negotiable and how the fee works." },
+      { "title": "Search", "text": "A market scan across Europe, including the less obvious channels.", "detail": "Mainly Germany, the Netherlands and the rest of Europe: dealers, specialists, private sellers and networks." },
+      { "title": "Selection", "text": "A shortlist with a detailed analysis per car.", "detail": "History, condition and asking price compared with the market, with the open questions stated plainly." },
+      { "title": "Inspection & negotiation", "text": "An independent inspection, followed by negotiation with the seller.", "detail": "The findings determine whether we continue, renegotiate or walk away." },
+      { "title": "Purchase & delivery", "text": "Guidance with the purchase; transport and registration on request.", "detail": "You buy directly from the seller. I stay at your side until the car is yours." }
+    ]
+  },
+  "specBuilder": {
+    "label": "Spec Builder",
+    "title": "Describe the car you have in mind",
+    "intro": "Choose a model and watch its drawing take shape. Anything not listed can be typed in.",
+    "disclaimer": "Indicative only. Factory specifications vary by year and market; we confirm every detail during your intake.",
+    "noscript": "The Spec Builder needs JavaScript. You can also describe your car directly in the request form.",
+    "choose": "Choose…",
+    "other": "Other / not listed",
+    "otherInput": "Please describe",
+    "fields": {
+      "make": "Make",
+      "model": "Model / series",
+      "generation": "Generation / platform",
+      "body": "Body style",
+      "engine": "Engine / variant",
+      "gearbox": "Gearbox",
+      "colour": "Exterior colour",
+      "interior": "Interior",
+      "packages": "Packages / options",
+      "wishes": "Year, mileage, budget and history",
+      "yearFrom": "Year from",
+      "yearTo": "Year to",
+      "mileage": "Maximum mileage (km)",
+      "budget": "Budget range",
+      "history": "History wishes"
+    },
+    "packagesHint": "Choose a generation to see its options.",
+    "colourHint": "Colours follow the chosen generation. On-screen colours are approximations.",
+    "bodies": { "coupe": "Coupé", "convertible": "Convertible", "targa": "Targa", "saloon": "Saloon", "touring": "Touring / estate", "suv": "Off-roader / SUV" },
+    "history": ["Full service history", "Belgian first registration", "German first registration", "Accident-free", "Limited number of owners", "Original paintwork"],
+    "budgets": ["< €30k", "€30–60k", "€60–100k", "€100–200k", "€200k+"],
+    "sheet": "Spec sheet",
+    "empty": "Your choices will appear here.",
+    "silhouette": "Illustration of the chosen model in the chosen colour",
+    "drawingEmpty": "Choose a model to see its drawing",
+    "send": "Send this spec",
+    "sendWhatsapp": "Send via WhatsApp",
+    "reset": "Start over",
+    "whatsappIntro": "Hi Vic, this is the car I'm looking for:"
+  },
+  "terms": {},
+  "about": {
+    "label": "About",
+    "title": "Vic Verhoeven",
+    "lead": "Based in Boortmeerbeek, working in Flanders, Brussels and beyond.",
+    "portraitAlt": "Portrait of Vic Verhoeven",
+    "story": [
+      "I first worked in the financial sector, where details matter. I now bring that same attention to finding the exact car my clients are looking for.",
+      "There I was a first point of contact: I informed people and arranged their appointments with financial advisors. I learned to listen carefully, to ask the next question and to follow things up. That methodical way of working suits car sourcing well.",
+      "Cars have been a passion all my life. Sourcing brings the two together: the enthusiasm to understand why a particular generation, colour or option matters to you, and the discipline to check whether a specific car lives up to it."
+    ],
+    "valuesLabel": "What I stand for",
+    "values": [
+      { "title": "Precision", "text": "A specification is a specification. Details are checked, not assumed." },
+      { "title": "Discretion", "text": "Your search, your budget and your name are treated with care." },
+      { "title": "Honesty", "text": "If the right car isn't out there yet, I'll tell you and keep looking." }
+    ],
+    "region": { "label": "Region", "title": "Belgian base, European search", "text": "I am based in Boortmeerbeek and work with clients in Flanders, Brussels and beyond. Cars are sourced mainly from Germany, the Netherlands and the rest of Europe." }
+  },
+  "faq": {
+    "label": "FAQ",
+    "title": "Good questions to ask",
+    "items": [
+      { "q": "What does the service cost?", "a": "The fee depends on the search. We discuss it during the intake, and you have no obligations before we reach an agreement." },
+      { "q": "Which cars do you source?", "a": "Specific sports cars, youngtimers and collectible performance cars, from air-cooled Porsche to recent models with particular options. The service is not aimed at general budget used cars." },
+      { "q": "Which countries do you search in?", "a": "Mainly Germany and the Netherlands, and further across Europe when the specification calls for it." },
+      { "q": "How long does a search take?", "a": "That depends on how rare your specification is and on the market at that moment. Some searches take weeks, others several months. I cannot promise a date, but I will keep you informed." },
+      { "q": "Do I buy the car from you?", "a": "No. You buy directly from the seller. You only pay a fee to me for the sourcing work." },
+      { "q": "Who carries out the inspection?", "a": "A trusted independent inspection partner. I coordinate the appointment and go through the report with you." },
+      { "q": "Can you arrange transport and registration?", "a": "Yes, on request: help with transport by car transporter and with Belgian registration." },
+      { "q": "What if the car turns out not to be what was promised?", "a": "Screening, history checks and an inspection reduce that risk considerably, but no one can rule out every hidden defect. If a car does not match its description before the purchase, we renegotiate or walk away. After the purchase, your rights are towards the seller under the applicable law and your purchase agreement; I will help you with the communication." },
+      { "q": "Do you also work for clients outside Belgium?", "a": "That is possible. We look at it during the intake. Please note that registration support is focused on Belgium." },
+      { "q": "What do you need from me to start?", "a": "A first idea of the car, your budget range and your timing. The Spec Builder is a convenient way to put that together, but a short message is enough." }
+    ]
+  },
+  "contact": {
+    "label": "Contact",
+    "title": "Tell me what you're looking for",
+    "intro": "Describe the car as precisely or as loosely as you like. I reply personally.",
+    "asideTitle": "Prefer to talk?",
+    "emailLabel": "Email",
+    "regionLabel": "Region",
+    "region": "Boortmeerbeek, Belgium. Flanders, Brussels and beyond.",
+    "form": {
+      "name": "Name",
+      "email": "Email",
+      "phone": "Phone",
+      "optional": "optional",
+      "phoneHint": "Needed if you prefer WhatsApp or phone.",
+      "contactMethod": "Preferred contact",
+      "contactMethods": ["WhatsApp", "Phone", "Email", "Video call"],
+      "language": "Language",
+      "car": "Desired car",
+      "carHint": "Make, model, generation, colour, options, history…",
+      "budget": "Budget range",
+      "budgetOther": "Other / not sure yet",
+      "timing": "Timing",
+      "timings": ["As soon as possible", "Within 3 months", "No rush"],
+      "message": "Message",
+      "consent": "I agree that my details are processed to handle my request, as described in the",
+      "consentLink": "privacy policy",
+      "honeypot": "Leave this field empty",
+      "submit": "Send request"
+    }
+  },
+  "thanks": {
+    "label": "Request received",
+    "title": "Thank you.",
+    "text": "I'll get back to you personally within 24 hours on working days.",
+    "back": "Back to the home page"
+  },
+  "footer": {
+    "text": "Sourcing specific sports cars and youngtimers across Europe, from Boortmeerbeek, Belgium.",
+    "navigate": "Navigate",
+    "contact": "Contact",
+    "legal": "Legal notice",
+    "privacy": "Privacy policy",
+    "trademarks": "Brand and model names are used only to describe cars. Vic Verhoeven Automotive is not affiliated with any manufacturer."
+  },
+  "privacy": {
+    "title": "Privacy policy",
+    "updated": "Last updated: December 2026",
+    "sections": [
+      { "title": "Controller", "text": ["Vic Verhoeven (Vic Verhoeven Automotive), {address}, company number {companyNumber}. Questions about your data: {email}."] },
+      { "title": "Which data and why", "text": ["The request form collects your name, email address, optional phone number, preferred contact method, language, the car you are looking for, budget range, timing, your message and your consent.", "I use these data only to answer your request, hold an intake conversation and, if you wish, prepare and carry out an assignment. The legal bases are your consent and the steps taken at your request prior to a contract (Article 6(1)(a) and (b) GDPR). If we work together, accounting and tax obligations also apply (Article 6(1)(c))."] },
+      { "title": "How long data are kept", "text": ["If your request does not lead to an assignment, I delete it within 12 months after our last contact. If we work together, data needed for accounting and tax purposes are kept for as long as the law requires (as a rule up to ten years)."] },
+      { "title": "Processors and recipients", "text": ["The website is hosted by Netlify, Inc., which also receives and stores form submissions and forwards them to me by email. Netlify may process data in the United States, with appropriate safeguards such as standard contractual clauses. My email provider processes the messages I receive.", "Data are shared with others, such as an inspection partner or transporter, only when needed for your assignment and in consultation with you. They are never sold."] },
+      { "title": "Cookies and external services", "text": ["This website uses no tracking cookies and no analytics. Fonts are served from this site. The Spec Builder keeps your choices in your browser's session storage so they can be placed in the form; this is erased when you close the tab. The host may log technical data such as your IP address for security.", "If you follow a link to WhatsApp or Calendly, you leave this website and their own privacy policies apply."] },
+      { "title": "Your rights", "text": ["You may request access, rectification, erasure, restriction or portability of your data, object to processing, and withdraw your consent at any time. Write to {email}.", "You may also lodge a complaint with the Belgian Data Protection Authority, Drukpersstraat 35, 1000 Brussels, contact@apd-gba.be."] }
+    ]
+  },
+  "legal": {
+    "title": "Legal notice",
+    "details": { "business": "Business", "owner": "Owner and responsible publisher", "address": "Address", "companyNumber": "Company number", "email": "Email" },
+    "sections": [
+      { "title": "Hosting", "text": ["This website is hosted by Netlify, Inc. (netlify.com)."] },
+      { "title": "Content and liability", "text": ["The information on this website is general and indicative and does not constitute an offer. Specifications, including those in the Spec Builder, may differ by year and market. An assignment exists only after we have expressly agreed on it."] },
+      { "title": "Intellectual property and brands", "text": ["Texts, design and logo of this website may not be reused without permission. Brand and model names belong to their respective owners and are used only to describe cars. Vic Verhoeven Automotive is not affiliated with or endorsed by any manufacturer."] },
+      { "title": "Applicable law", "text": ["Belgian law applies to the use of this website."] }
+    ]
+  },
+  "notFound": { "title": "Page not found", "text": "This page does not exist or has moved.", "back": "Back to the home page" }
+}

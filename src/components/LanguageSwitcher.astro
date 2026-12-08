@@ -1,0 +1,12 @@
+---
+import { languages, path, type Dict, type Lang } from '../i18n';
+interface Props { lang: Lang; t: Dict; page: string }
+const { lang, t, page } = Astro.props;
+---
+<nav aria-label={t.nav.language}>
+  <ul class="langs">
+    {languages.map((l) => (
+      <li><a href={path(l, page)} lang={l} hreflang={l} aria-current={l === lang ? 'true' : undefined}>{l.toUpperCase()}</a></li>
+    ))}
+  </ul>
+</nav>

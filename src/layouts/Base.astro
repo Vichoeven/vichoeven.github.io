@@ -1,0 +1,66 @@
+---
+import '@fontsource-variable/inter';
+import '@fontsource-variable/cormorant-garamond';
+import '../styles/global.css';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import site from '../data/site.json';
+import { languages, path, type Dict, type Lang } from '../i18n';
+
+interface Props { lang: Lang; t: Dict; page: string; meta: { title: string; description: string }; noindex?: boolean }
+const { lang, t, page, meta, noindex = false } = Astro.props;
+const url = (p: string) => new URL(p, Astro.site).href;
+const filled = (v: string) => (v.startsWith('[') ? undefined : v);
+const schema = {
+  '@context': 'https://schema.org',
+  '@type': 'ProfessionalService',
+  name: site.name,
+  slogan: t.tagline,
+  description: t.meta.home.description,
+  url: url(path(lang)),
+  logo: url('/apple-touch-icon.png'),
+  image: url('/og.png'),
+  email: filled(site.email),
+  founder: { '@type': 'Person', name: site.owner },
+  address: { '@type': 'PostalAddress', streetAddress: filled(site.address), addressLocality: site.locality, addressCountry: 'BE' },
+  areaServed: ['Flanders', 'Brussels', 'Belgium', 'Europe'],
+  knowsLanguage: ['en', 'nl', 'fr'],
+};
+---
+<!doctype html>
+<html lang={lang === 'en' ? 'en' : `${lang}-BE`}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{meta.title}</title>
+    <meta name="description" content={meta.description} />
+    {noindex ? <meta name="robots" content="noindex" /> : (
+      <>
+        <link rel="canonical" href={url(path(lang, page))} />
+        {languages.map((l) => <link rel="alternate" hreflang={l} href={url(path(l, page))} />)}
+        <link rel="alternate" hreflang="x-default" href={url(path('en', page))} />
+      </>
+    )}
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content={site.name} />
+    <meta property="og:title" content={meta.title} />
+    <meta property="og:description" content={meta.description} />
+    <meta property="og:url" content={url(path(lang, page))} />
+    <meta property="og:image" content={url('/og.png')} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:locale" content={t.locale} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#0f1012" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <script is:inline>document.documentElement.classList.add('js');</script>
+    <script is:inline type="application/ld+json" set:html={JSON.stringify(schema)} />
+  </head>
+  <body>
+    <a class="skip" href="#main">{t.nav.skip}</a>
+    <Header lang={lang} t={t} page={page} />
+    <main id="main"><slot /></main>
+    <Footer lang={lang} t={t} page={page} />
+  </body>
+</html>

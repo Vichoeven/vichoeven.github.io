@@ -1,0 +1,136 @@
+---
+import CarSilhouette from './CarSilhouette.astro';
+import { CAR_DEFS } from '../scripts/draw';
+import cars from '../data/cars.json';
+import site from '../data/site.json';
+import { path, type Dict, type Lang } from '../i18n';
+interface Props { lang: Lang; t: Dict }
+const { lang, t } = Astro.props;
+const s = t.specBuilder;
+const terms = t.terms as Record<string, string>;
+const levels = ['make', 'model', 'generation', 'body', 'engine', 'gearbox'] as const;
+const data = { s, terms, whatsapp: site.whatsapp };
+---
+<noscript><p>{s.noscript} <a href={path(lang, 'contact')}>{t.common.request}</a></p></noscript>
+{site.showCarDrawings && <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs set:html={CAR_DEFS} /></svg>}
+<div class="builder">
+  <form class="steps form" autocomplete="off">
+    {levels.map((level, i) => (<>
+      <div class="field step">
+        <label for={`sb-${level}`}><span class="num">{i + 1}</span>{s.fields[level]}</label>
+        <select id={`sb-${level}`} data-level={level}></select>
+        <input class="other" id={`sb-${level}-other`} aria-label={`${s.fields[level]}: ${s.otherInput}`} placeholder={s.otherInput} hidden />
+      </div>
+      {/* On phones the sheet sits below the form, so the drawing also follows the model choice. */}
+      {site.showCarDrawings && level === 'model' && <div class="preview-inline after-model"><CarSilhouette label={s.silhouette} caption={s.drawingEmpty} /></div>}
+    </>))}
+
+    <fieldset class="step">
+      <legend><span class="num">7</span>{s.fields.colour}</legend>
+      {site.showCarDrawings && <div class="preview-inline"><CarSilhouette label={s.silhouette} caption={s.drawingEmpty} /></div>}
+      <p class="hint">{s.colourHint}</p>
+      <div class="swatches" id="sb-colours"></div>
+      <input class="other" id="sb-colour-other" aria-label={`${s.fields.colour}: ${s.otherInput}`} placeholder={s.otherInput} hidden />
+    </fieldset>
+
+    <div class="field step">
+      <label for="sb-interior"><span class="num">8</span>{s.fields.interior}</label>
+      <select id="sb-interior">
+        <option value="">{s.choose}</option>
+        {cars.interiors.map((x) => <option value={x}>{terms[x] ?? x}</option>)}
+        <option value="__other">{s.other}</option>
+      </select>
+      <input class="other" id="sb-interior-other" aria-label={`${s.fields.interior}: ${s.otherInput}`} placeholder={s.otherInput} hidden />
+    </div>
+
+    <fieldset class="step">
+      <legend><span class="num">9</span>{s.fields.packages}</legend>
+      <p class="hint" id="sb-packages-hint">{s.packagesHint}</p>
+      <div class="checks" id="sb-packages"></div>
+      <label class="check"><input type="checkbox" id="sb-package-more" /> {s.other}</label>
+      <input class="other" id="sb-package-other" aria-label={`${s.fields.packages}: ${s.otherInput}`} placeholder={s.otherInput} hidden />
+    </fieldset>
+
+    <fieldset class="step">
+      <legend><span class="num">10</span>{s.fields.wishes}</legend>
+      <div class="two">
+        <div class="field"><label for="sb-from">{s.fields.yearFrom}</label><input id="sb-from" type="number" min="1950" max="2030" inputmode="numeric" /></div>
+        <div class="field"><label for="sb-to">{s.fields.yearTo}</label><input id="sb-to" type="number" min="1950" max="2030" inputmode="numeric" /></div>
+        <div class="field"><label for="sb-mileage">{s.fields.mileage}</label><input id="sb-mileage" type="number" min="0" step="5000" inputmode="numeric" /></div>
+        <div class="field">
+          <label for="sb-budget">{s.fields.budget}</label>
+          <select id="sb-budget">
+            <option value="">{s.choose}</option>
+            {s.budgets.map((x) => <option value={x}>{x}</option>)}
+            <option value="__other">{s.other}</option>
+          </select>
+          <input class="other" id="sb-budget-other" aria-label={`${s.fields.budget}: ${s.otherInput}`} placeholder={s.otherInput} hidden />
+        </div>
+      </div>
+      <fieldset class="sub">
+        <legend>{s.fields.history}</legend>
+        <div class="checks">{s.history.map((x) => <label class="check"><input type="checkbox" name="history" value={x} /> {x}</label>)}</div>
+        <label class="check"><input type="checkbox" id="sb-history-more" /> {s.other}</label>
+        <input class="other" id="sb-history-other" aria-label={`${s.fields.history}: ${s.otherInput}`} placeholder={s.otherInput} hidden />
+      </fieldset>
+    </fieldset>
+  </form>
+
+  <aside class="sheet theme-graphite" aria-labelledby="sheet-title">
+    {site.showCarDrawings && <CarSilhouette label={s.silhouette} caption={s.drawingEmpty} />}
+    <div class="sheet-body">
+      <h2 id="sheet-title">{s.sheet}</h2>
+      <p class="muted" id="sb-empty">{s.empty}</p>
+      <dl id="sb-summary"></dl>
+      <div class="sheet-actions">
+        <a class="btn btn-primary" id="sb-send" href={path(lang, 'contact')}>{s.send}</a>
+        <a class="btn btn-secondary" id="sb-whatsapp" href={`https://wa.me/${site.whatsapp}`} target="_blank" rel="noopener">{s.sendWhatsapp}<span class="sr-only"> ({t.common.newTab})</span></a>
+        <button class="reset" id="sb-reset" type="button">{s.reset}</button>
+      </div>
+    </div>
+  </aside>
+</div>
+<p class="hint disclaimer">{s.disclaimer}</p>
+<script type="application/json" id="sb-data" is:inline set:html={JSON.stringify(data).replaceAll('<', '\\u003c')} />
+<script src="../scripts/spec-builder.ts"></script>
+
+<style is:global>
+  .builder { --car: #8c877c; display: grid; gap: 3rem; }
+  .builder .step { border: 0; border-top: 1px solid var(--line); padding: 1.25rem 0 0; margin: 0; min-width: 0; }
+  .builder .step > label:not(.check), .builder .step > legend { display: flex; align-items: center; gap: 0.75rem; font: 500 1.35rem/1.3 var(--serif); margin-bottom: 0.4rem; }
+  .builder .step > legend { float: left; width: 100%; }
+  .builder .step > legend ~ * { clear: both; }
+  .builder .num { flex: none; display: grid; place-items: center; width: 1.9rem; height: 1.9rem; border: 1px solid var(--accent); border-radius: 50%; font: 500 0.75rem var(--sans); color: var(--accent); }
+  .builder .other { margin-top: 0.6rem; }
+  .builder [hidden] { display: none !important; }
+  .builder .sub { border: 0; padding: 0; margin: 1.25rem 0 0; min-width: 0; }
+  .checks { display: grid; gap: 0.5rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, 14rem), 1fr)); margin-bottom: 0.5rem; }
+  .swatches { display: grid; gap: 0.5rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, 9.5rem), 1fr)); }
+  .swatch { display: flex; align-items: center; gap: 0.7rem; padding: 0.55rem 0.7rem; border: 1px solid var(--line); font-size: 0.85rem; line-height: 1.35; cursor: pointer; }
+  .swatch input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+  .swatch .chip { flex: none; width: 1.75rem; height: 1.75rem; border-radius: 50%; border: 1px solid rgb(15 16 18 / 0.35); }
+  .swatch:has(input:checked) { border-color: var(--fg); box-shadow: inset 0 0 0 1px var(--fg); }
+  .swatch:has(input:focus-visible) { outline: 2px solid var(--accent); outline-offset: 2px; }
+  .silhouette { margin: 0; background: linear-gradient(#e9e6de, #c9c5bb); padding: 1rem 0.75rem 0.6rem; }
+  .silhouette svg { display: block; width: 100%; height: auto; }
+  .car-name { margin-top: 0.4rem; text-align: center; font-size: 0.8rem; line-height: 1.4; color: var(--ink); }
+  .sheet { border-top: 2px solid var(--champagne); align-self: start; min-width: 0; }
+  .sheet-body { padding: 1.5rem; }
+  .sheet h2 { font-size: 1.8rem; }
+  .sheet dl { margin: 0 0 1.5rem; }
+  .sheet dl div { display: grid; grid-template-columns: 2fr 3fr; gap: 1rem; padding: 0.55rem 0; border-bottom: 1px solid var(--line); font-size: 0.9rem; }
+  .sheet dt { color: var(--muted); }
+  .sheet dd { margin: 0; }
+  .sheet-actions { display: grid; gap: 0.75rem; }
+  .reset { background: none; border: 0; color: var(--muted); font: inherit; font-size: 0.85rem; text-decoration: underline; cursor: pointer; padding: 0.5rem; }
+  .disclaimer { margin-top: 2rem; }
+  .preview-inline .silhouette { padding-block: 0.5rem; }
+  .preview-inline svg { max-height: 8rem; }
+  @media (min-width: 60rem) {
+    .builder { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); }
+    .sheet { position: sticky; top: 8.5rem; max-height: calc(100vh - 9.5rem); overflow-y: auto; }
+  }
+  .preview-inline { clear: both; margin-bottom: 0.75rem; position: sticky; top: 7.25rem; z-index: 1; }
+  .preview-inline.after-model { position: static; margin: 0; }
+  @media (min-width: 60rem) { .preview-inline { display: none; } }
+</style>

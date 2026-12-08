@@ -1,0 +1,23 @@
+---
+import Base from '../../layouts/Base.astro';
+import Section from '../../components/Section.astro';
+import Button from '../../components/Button.astro';
+import { path, useLang } from '../../i18n';
+export { getStaticPaths } from '../../i18n';
+const { lang, t } = useLang(Astro.params.lang);
+---
+<Base lang={lang} t={t} page="thank-you" meta={t.meta.thanks} noindex>
+  <div class="hero theme-ink">
+    <div class="container">
+      <span class="label">{t.thanks.label}</span>
+      <h1>{t.thanks.title}</h1>
+      <hr class="rule" />
+      <p class="lead">{t.thanks.text}</p>
+      <div class="actions"><Button href={path(lang)} variant="secondary">{t.thanks.back}</Button></div>
+    </div>
+  </div>
+</Base>
+<script>
+  import { clearSpec } from '../../scripts/spec';
+  clearSpec();
+</script>

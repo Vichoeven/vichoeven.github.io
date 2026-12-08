@@ -1,0 +1,77 @@
+---
+import { path, languages, useLang, type Dict, type Lang } from '../i18n';
+interface Props { lang: Lang; t: Dict }
+const { lang, t } = Astro.props;
+const f = t.contact.form;
+const en = useLang('en').t;
+// Submitted values stay English so every notification email reads the same; labels are translated.
+const pairs = (labels: string[], values: string[]) => labels.map((label, i) => ({ label, value: values[i] }));
+const languageNames = { en: 'English', nl: 'Nederlands', fr: 'Français' };
+---
+<form class="form" name="request" method="POST" action={path(lang, 'thank-you')} data-netlify="true" data-netlify-honeypot="bot-field">
+  <input type="hidden" name="form-name" value="request" />
+  <input type="hidden" name="subject" value="New car request — website" />
+  <input type="hidden" name="spec" id="spec" />
+  <p class="honeypot" aria-hidden="true"><label>{f.honeypot} <input name="bot-field" tabindex="-1" autocomplete="off" /></label></p>
+  <div class="two">
+    <div class="field"><label for="name">{f.name}</label><input id="name" name="name" autocomplete="name" required /></div>
+    <div class="field"><label for="email">{f.email}</label><input id="email" name="email" type="email" autocomplete="email" required /></div>
+    <div class="field">
+      <label for="phone">{f.phone} <span class="muted">({f.optional})</span></label>
+      <input id="phone" name="phone" type="tel" autocomplete="tel" aria-describedby="phone-hint" />
+      <p class="hint" id="phone-hint">{f.phoneHint}</p>
+    </div>
+    <div class="field">
+      <label for="contact_method">{f.contactMethod}</label>
+      <select id="contact_method" name="contact_method">
+        {pairs(f.contactMethods, en.contact.form.contactMethods).map((o) => <option value={o.value} selected={o.value === 'Email'}>{o.label}</option>)}
+      </select>
+    </div>
+    <div class="field">
+      <label for="language">{f.language}</label>
+      <select id="language" name="language">
+        {languages.map((l) => <option value={languageNames[l]} selected={l === lang}>{languageNames[l]}</option>)}
+      </select>
+    </div>
+    <div class="field">
+      <label for="timing">{f.timing}</label>
+      <select id="timing" name="timing">
+        {pairs(f.timings, en.contact.form.timings).map((o) => <option value={o.value}>{o.label}</option>)}
+      </select>
+    </div>
+  </div>
+  <div class="field">
+    <label for="desired_car">{f.car}</label>
+    <textarea id="desired_car" name="desired_car" rows="5" placeholder={f.carHint} required></textarea>
+  </div>
+  <div class="field">
+    <label for="budget">{f.budget}</label>
+    <select id="budget" name="budget">
+      <option value="">{t.specBuilder.choose}</option>
+      {pairs(t.specBuilder.budgets, en.specBuilder.budgets).map((o) => <option value={o.value}>{o.label}</option>)}
+      <option value="Other / not sure yet">{f.budgetOther}</option>
+    </select>
+  </div>
+  <div class="field"><label for="message">{f.message} <span class="muted">({f.optional})</span></label><textarea id="message" name="message" rows="5"></textarea></div>
+  <label class="check">
+    <input type="checkbox" name="consent" value="yes" required />
+    <span>{f.consent} <a href={path(lang, 'privacy')}>{f.consentLink}</a>.</span>
+  </label>
+  <div><button class="btn btn-primary" type="submit">{f.submit}</button></div>
+</form>
+<script>
+  import { readSpec } from '../scripts/spec';
+  const el = <T extends HTMLElement>(id: string) => document.getElementById(id) as T;
+  const saved = readSpec();
+  if (saved) {
+    el<HTMLTextAreaElement>('desired_car').value = saved.text;
+    el<HTMLInputElement>('spec').value = saved.text;
+    // Option 0 is the "Choose…" placeholder, so budget band i sits at index i + 1.
+    if (saved.budget !== null) el<HTMLSelectElement>('budget').selectedIndex = saved.budget + 1;
+  }
+  const method = el<HTMLSelectElement>('contact_method');
+  const phone = el<HTMLInputElement>('phone');
+  const sync = () => (phone.required = method.value === 'WhatsApp' || method.value === 'Phone');
+  method.addEventListener('change', sync);
+  sync();
+</script>

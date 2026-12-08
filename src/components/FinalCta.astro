@@ -1,0 +1,16 @@
+---
+import Section from './Section.astro';
+import Button from './Button.astro';
+import site from '../data/site.json';
+import { path, whatsappUrl, type Dict, type Lang } from '../i18n';
+interface Props { lang: Lang; t: Dict }
+const { lang, t } = Astro.props;
+---
+<Section theme="graphite" label={t.finalCta.label} title={t.finalCta.title}>
+  <p class="lead">{t.finalCta.text}</p>
+  <div class="actions">
+    <Button href={path(lang, 'contact')}>{t.common.request}</Button>
+    <Button href={whatsappUrl(t.common.whatsappMessage)} variant="secondary" external newTabLabel={t.common.newTab}>{t.common.whatsapp}</Button>
+    <Button href={site.calendlyUrl} variant="secondary" external newTabLabel={t.common.newTab}>{t.common.call}</Button>
+  </div>
+</Section>

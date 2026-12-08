@@ -1,0 +1,104 @@
+---
+import Base from '../../layouts/Base.astro';
+import Section from '../../components/Section.astro';
+import Button from '../../components/Button.astro';
+import Card from '../../components/Card.astro';
+import Photo from '../../components/Photo.astro';
+import FinalCta from '../../components/FinalCta.astro';
+import { path, useLang, whatsappUrl } from '../../i18n';
+export { getStaticPaths } from '../../i18n';
+const { lang, t } = useLang(Astro.params.lang);
+const h = t.home;
+// A search example gets a card once src/images/example-<n>.* exists; until then only its name is listed.
+const photos = Object.keys(import.meta.glob('../../images/example-*.{jpg,jpeg,png,webp,avif}')).map((f) => f.split('/').pop()!.replace(/\.\w+$/, ''));
+const examples = h.examples.items.map((e, i) => ({ ...e, photo: `example-${i + 1}` }));
+const shown = examples.filter((e) => photos.includes(e.photo));
+const listed = examples.filter((e) => !photos.includes(e.photo));
+---
+<Base lang={lang} t={t} page="" meta={t.meta.home}>
+  <div class="hero theme-ink">
+    <Photo name="hero" alt="" class="hero-photo" widths={[640, 1280, 1920]} sizes="100vw" priority />
+    <div class="container">
+      <span class="label">{h.hero.label}</span>
+      <h1>{h.hero.title}</h1>
+      <hr class="rule" />
+      <p class="lead">{h.hero.text}</p>
+      <div class="actions">
+        <Button href={path(lang, 'spec-builder')}>{t.nav.cta}</Button>
+        <Button href={whatsappUrl(t.common.whatsappMessage)} variant="secondary" external newTabLabel={t.common.newTab}>{h.hero.secondary}</Button>
+      </div>
+    </div>
+  </div>
+
+  <Section theme="ivory">
+    <div class="split">
+      <div>
+        <span class="label">{h.forWhom.label}</span>
+        <h2>{h.forWhom.title}</h2>
+        <p class="lead">{h.forWhom.text}</p>
+      </div>
+      <ul class="points">{h.forWhom.points.map((p) => <li>{p}</li>)}</ul>
+    </div>
+  </Section>
+
+  <Section label={h.servicesIntro.label} title={h.servicesIntro.title}>
+    <div class="services-grid">
+      {t.services.items.map((s, i) => (
+        <Card label={s.label} title={s.name} featured={i === 0} href={`${path(lang, 'services')}#${s.id}`}>
+          <p class="muted">{s.summary}</p>
+        </Card>
+      ))}
+    </div>
+    <a class="text-link" href={path(lang, 'services')}>{h.servicesIntro.link} →</a>
+  </Section>
+
+  <Section theme="ivory" label={h.processIntro.label} title={h.processIntro.title}>
+    <ol class="steps-short">
+      {t.process.steps.map((s) => <li><h3>{s.title}</h3><p class="muted">{s.text}</p></li>)}
+    </ol>
+    <a class="text-link" href={path(lang, 'process')}>{h.processIntro.link} →</a>
+  </Section>
+
+  <Section label={h.examples.label} title={h.examples.title}>
+    {shown.length > 0 && <div class="examples">
+      {shown.map((e) => (
+        <article>
+          <Photo name={e.photo} alt="" ratio="4 / 3" class="example-photo" sizes="(min-width: 56rem) 36rem, 100vw" />
+          <h3>{e.title}</h3>
+          <p>{e.text}</p>
+        </article>
+      ))}
+    </div>}
+    {listed.length > 0 && <>
+      {shown.length > 0 && <h3 class="example-more">{h.examples.more}</h3>}
+      <ul class="points example-names">{listed.map((e) => <li>{e.title}</li>)}</ul>
+    </>}
+    <p class="hint" style="margin-top:1.25rem">{h.examples.note}</p>
+  </Section>
+
+  <Section theme="ivory" label={h.about.label} title={h.about.title}>
+    <div class="split">
+      <Photo name="portrait" alt={t.about.portraitAlt} placeholder={t.common.photoTodo} />
+      <div class="narrow">
+        <p class="lead">{h.about.text}</p>
+        <a class="text-link" href={path(lang, 'about')}>{h.about.link} →</a>
+      </div>
+    </div>
+  </Section>
+
+  {/*
+    SOCIAL PROOF — switched off. Only publish real quotes you have permission to use.
+    1. Add them to "home.testimonials.items" in en.json, nl.json and fr.json:  { "quote": "…", "name": "…" }
+    2. Remove the comment markers around this block.
+
+    <Section label={h.testimonials.label} title={h.testimonials.title}>
+      <div class="grid">
+        {h.testimonials.items.map((item: { quote: string; name: string }) => (
+          <figure class="card"><blockquote>{item.quote}</blockquote><figcaption class="muted">{item.name}</figcaption></figure>
+        ))}
+      </div>
+    </Section>
+  */}
+
+  <FinalCta lang={lang} t={t} />
+</Base>

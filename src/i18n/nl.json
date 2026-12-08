@@ -1,0 +1,362 @@
+{
+  "locale": "nl_BE",
+  "tagline": "Private Car Sourcing",
+  "meta": {
+    "home": { "title": "Vic Verhoeven Automotive | Persoonlijke car sourcing in België", "description": "Persoonlijke zoektocht naar sportwagens, youngtimers en verzamelwaardige performancewagens. Gezocht in heel Europa, zorgvuldig gescreend." },
+    "services": { "title": "Diensten: sourcing, keuring, logistiek | Vic Verhoeven", "description": "Car sourcing van specificatie tot aankoop, onafhankelijke aankoopkeuring, en op vraag hulp bij transport en Belgische inschrijving." },
+    "process": { "title": "Werkwijze: van intake tot levering | Vic Verhoeven Automotive", "description": "Vijf heldere stappen: intake, zoektocht in Europa, selectie, keuring en onderhandeling, aankoop en levering." },
+    "specBuilder": { "title": "Spec Builder: beschrijf uw wagen | Vic Verhoeven Automotive", "description": "Stel de wagen samen die u voor ogen hebt: model, generatie, kleur, opties en historiek. Verstuur de specificatie als start van uw zoektocht." },
+    "about": { "title": "Over Vic Verhoeven | Car sourcing uit Boortmeerbeek", "description": "Een levenslange passie voor wagens en een methodische aanpak. Vic Verhoeven zoekt met die zorg naar precies uw wagen." },
+    "faq": { "title": "Veelgestelde vragen | Vic Verhoeven Automotive", "description": "Vergoeding, landen, timing, keuring, transport en inschrijving: eerlijke antwoorden over persoonlijke car sourcing." },
+    "contact": { "title": "Contact en aanvraag | Vic Verhoeven Automotive", "description": "Vertel welke wagen u zoekt. Verstuur een aanvraag, stuur een WhatsApp-bericht of plan een intakegesprek." },
+    "thanks": { "title": "Dank u | Vic Verhoeven Automotive", "description": "Uw aanvraag is goed ontvangen." },
+    "privacy": { "title": "Privacyverklaring | Vic Verhoeven Automotive", "description": "Hoe Vic Verhoeven Automotive met uw persoonsgegevens omgaat volgens de AVG." },
+    "legal": { "title": "Wettelijke vermeldingen | Vic Verhoeven Automotive", "description": "Ondernemingsgegevens en juridische informatie van Vic Verhoeven Automotive." }
+  },
+  "nav": {
+    "home": "Home",
+    "services": "Diensten",
+    "process": "Werkwijze",
+    "specBuilder": "Spec Builder",
+    "about": "Over Vic",
+    "faq": "FAQ",
+    "contact": "Contact",
+    "cta": "Start uw zoektocht",
+    "menu": "Menu",
+    "main": "Hoofdnavigatie",
+    "language": "Taal",
+    "skip": "Naar de inhoud",
+    "homeLink": "Vic Verhoeven Automotive, startpagina"
+  },
+  "common": {
+    "whatsapp": "Stuur een WhatsApp",
+    "whatsappMessage": "Dag Vic, ik zoek een specifieke wagen en zou dat graag met u bespreken.",
+    "call": "Plan een intakegesprek",
+    "request": "Verstuur een aanvraag",
+    "newTab": "opent in een nieuw tabblad",
+    "photoTodo": "Foto volgt"
+  },
+  "finalCta": {
+    "label": "Aan de slag",
+    "title": "Vertel mij wat u zoekt",
+    "text": "Elke zoektocht begint met een gesprek. Kies wat u het beste past."
+  },
+  "home": {
+    "hero": {
+      "label": "Private Car Sourcing · België",
+      "title": "Precies de wagen die u voor ogen hebt. Voor u gevonden.",
+      "text": "Persoonlijke sourcing van specifieke sportwagens, youngtimers en verzamelwaardige performancewagens in heel Europa. Voor de wagen die u niet zomaar op een zoekertjessite vindt.",
+      "secondary": "Stuur een WhatsApp"
+    },
+    "forWhom": {
+      "label": "Voor wie",
+      "title": "U weet precies wat u wilt",
+      "text": "De generatie, de kleur, de opties, de historiek. Wat ontbreekt, is de tijd om honderden zoekertjes door te nemen en elke verkoper na te gaan.",
+      "points": [
+        "Een E46 M3 in een welbepaalde kleur, met manuele versnellingsbak.",
+        "Een luchtgekoelde 911, een 964 of 993, met een historiek die klopt.",
+        "Een 997 Carrera S, of een recente 992 met precies de juiste opties."
+      ]
+    },
+    "servicesIntro": { "label": "Diensten", "title": "Eén zoektocht, met zorg begeleid", "link": "Alle diensten" },
+    "processIntro": { "label": "Werkwijze", "title": "Vijf stappen, zonder verrassingen", "link": "De werkwijze in detail" },
+    "examples": {
+      "label": "Voorbeelden van wat we zoeken",
+      "title": "Het soort zoektocht dat wij aannemen",
+      "more": "Ook deze wagens zoeken we",
+      "note": "Dit zijn voorbeelden van zoekopdrachten, geen wagens uit voorraad of verkochte wagens.",
+      "items": [
+        { "title": "Luchtgekoelde Porsche 911", "text": "Van de vroege modellen tot de 993, waar staat en documentatie het zwaarst wegen." },
+        { "title": "BMW M3 E30–E46", "text": "De juiste kleur, versnellingsbak en een traceerbare onderhoudshistoriek." },
+        { "title": "Moderne 911 met specifieke opties", "text": "Van 996 tot 992, samengesteld zoals u hem zelf besteld zou hebben." },
+        { "title": "AMG- & RS-youngtimers", "text": "Atmosferisch of met turbo, als berline of break." },
+        { "title": "Boxster & Cayman", "text": "Van de vroege 986 tot de laatste 718-varianten." },
+        { "title": "BMW M5 E39 & E60", "text": "Ingetogen berlines met een ernstige motor." },
+        { "title": "Klassieke Aston Martin", "text": "Gran turismo’s waar herkomst en restauratiehistoriek de waarde bepalen." }
+      ]
+    },
+    "about": {
+      "label": "Over Vic",
+      "title": "Waar details beslissen",
+      "text": "Ik werkte eerst in de financiële sector, waar details tellen. Diezelfde aandacht gebruik ik nu om precies de wagen te vinden die mijn klanten zoeken.",
+      "link": "Meer over Vic"
+    },
+    "testimonials": { "label": "Klanten", "title": "In hun woorden", "items": [] }
+  },
+  "services": {
+    "label": "Diensten",
+    "title": "Zoeken is het vak",
+    "intro": "Stel uw specificatie stap voor stap samen. Wat niet in de lijst staat, kunt u zelf invullen.",
+    "headings": { "what": "Wat het is", "get": "Wat u krijgt", "how": "Hoe het verloopt", "who": "Voor wie" },
+    "items": [
+      {
+        "id": "sourcing",
+        "label": "Kerndienst",
+        "name": "Car Sourcing",
+        "summary": "Ik zoek, screen en selecteer wagens volgens uw specificatie, ga de historiek na, voer het contact met de verkoper, onderhandel en begeleid u tot aan de aankoop.",
+        "what": "Een persoonlijke zoektocht naar één specifieke wagen: de uwe. We leggen samen de specificatie vast, waarna ik in heel Europa zoek, kritisch filter en enkel voorleg wat uw aandacht verdient. U koopt rechtstreeks bij de verkoper; ik werk voor u tegen een vergoeding.",
+        "get": [
+          "Een uitgeschreven specificatie: generatie, kleur, opties, kilometerstand, historiek en budget",
+          "Een marktscan in heel Europa, ook via minder voor de hand liggende kanalen",
+          "Een shortlist met een analyse per wagen: historiek, staat en prijs tegenover de markt",
+          "Het contact met de verkoper uit handen genomen en onderhandeling in uw naam",
+          "Begeleiding tot en met de aankoop"
+        ],
+        "how": [
+          "Tijdens een intakegesprek bepalen we uw specificatie en budget",
+          "Ik scan de markt en screen kandidaten, inclusief de beschikbare historiek",
+          "Ik stel verkopers de nodige vragen en vraag documenten en bijkomende foto's op",
+          "U ontvangt een shortlist en beslist voor welke wagen we gaan",
+          "Ik regel een keuring, onderhandel en begeleid de aankoop"
+        ],
+        "who": "Voor liefhebbers en drukbezette professionals die een welbepaalde wagen willen en hun avonden liever niet besteden aan zoekertjes, telefoontjes en verkopers die moeilijk in te schatten zijn."
+      },
+      {
+        "id": "inspection",
+        "label": "Aanvullende dienst",
+        "name": "Aankoopkeuring",
+        "summary": "Zelf een wagen gevonden? Een vertrouwde onafhankelijke keuringspartner onderzoekt hem, onder mijn coördinatie.",
+        "what": "Een onafhankelijke blik op een wagen die u zelf vond, vóór u zich verbindt. De keuring wordt uitgevoerd door een vertrouwde onafhankelijke partner; ik coördineer en help u het resultaat te lezen.",
+        "get": [
+          "Een keuring door een onafhankelijke gespecialiseerde partner",
+          "Een verslag met foto's",
+          "Een rustige toelichting bij wat de bevindingen betekenen voor uw beslissing"
+        ],
+        "how": [
+          "U bezorgt mij het zoekertje en wat u al weet",
+          "Ik stem de keuring af met de partner en de verkoper",
+          "U ontvangt het verslag en we overlopen het samen"
+        ],
+        "who": "Voor kopers die hun wagen al gevonden hebben en zekerheid willen over wat ze werkelijk voor zich hebben."
+      },
+      {
+        "id": "logistics",
+        "label": "Op aanvraag",
+        "name": "Hulp bij transport & inschrijving",
+        "summary": "Hulp bij transport per autotransporter en bij de Belgische inschrijving, wanneer u dat wenst.",
+        "what": "Praktische ondersteuning na de aankoop, uitsluitend op vraag. Handig wanneer de wagen in het buitenland staat en u de rit en de documenten liever niet alleen regelt.",
+        "get": [
+          "Hulp bij het regelen van transport per autotransporter",
+          "Begeleiding bij de stappen en documenten voor de Belgische inschrijving"
+        ],
+        "how": [
+          "Laat tijdens de intake of na de aankoop weten dat u ondersteuning wenst",
+          "We spreken af wat u zelf doet en waarbij ik help"
+        ],
+        "who": "Voor klanten die in het buitenland kopen en het laatste stuk eenvoudig willen houden."
+      }
+    ]
+  },
+  "process": {
+    "label": "Werkwijze",
+    "title": "Van eerste gesprek tot levering",
+    "intro": "Een duidelijke volgorde, zodat u altijd weet waar uw zoektocht staat.",
+    "steps": [
+      { "title": "Intakegesprek", "text": "Een videogesprek of ontmoeting waarin we uw exacte specificatie en budget bepalen.", "detail": "Via video of in levenden lijve. We bespreken ook wat essentieel is, waar ruimte zit en hoe de vergoeding werkt." },
+      { "title": "Zoektocht", "text": "Een marktscan in heel Europa, ook via minder voor de hand liggende kanalen.", "detail": "Vooral Duitsland, Nederland en de rest van Europa: handelaars, specialisten, particulieren en netwerken." },
+      { "title": "Selectie", "text": "Een shortlist met een gedetailleerde analyse per wagen.", "detail": "Historiek, staat en vraagprijs tegenover de markt, met de openstaande vragen duidelijk benoemd." },
+      { "title": "Keuring & onderhandeling", "text": "Een onafhankelijke keuring, gevolgd door onderhandeling met de verkoper.", "detail": "De bevindingen bepalen of we doorgaan, heronderhandelen of afhaken." },
+      { "title": "Aankoop & levering", "text": "Begeleiding bij de aankoop; transport en inschrijving op aanvraag.", "detail": "U koopt rechtstreeks bij de verkoper. Ik blijf aan uw zijde tot de wagen van u is." }
+    ]
+  },
+  "specBuilder": {
+    "label": "Spec Builder",
+    "title": "Beschrijf de wagen die u voor ogen hebt",
+    "intro": "Kies een model en bekijk meteen de tekening. Wat niet in de lijst staat, kunt u zelf invullen.",
+    "disclaimer": "Louter indicatief. Fabrieksspecificaties verschillen per bouwjaar en markt; we bevestigen elk detail tijdens uw intake.",
+    "noscript": "De Spec Builder heeft JavaScript nodig. U kunt uw wagen ook rechtstreeks in het aanvraagformulier beschrijven.",
+    "choose": "Kies…",
+    "other": "Andere / niet vermeld",
+    "otherInput": "Omschrijf kort",
+    "fields": {
+      "make": "Merk",
+      "model": "Model / reeks",
+      "generation": "Generatie / platform",
+      "body": "Koetswerk",
+      "engine": "Motor / uitvoering",
+      "gearbox": "Versnellingsbak",
+      "colour": "Koetswerkkleur",
+      "interior": "Interieur",
+      "packages": "Pakketten / opties",
+      "wishes": "Bouwjaar, kilometerstand, budget en historiek",
+      "yearFrom": "Bouwjaar vanaf",
+      "yearTo": "Bouwjaar tot",
+      "mileage": "Maximale kilometerstand (km)",
+      "budget": "Budgetklasse",
+      "history": "Wensen rond historiek"
+    },
+    "packagesHint": "Kies een generatie om de opties te zien.",
+    "colourHint": "De kleuren volgen de gekozen generatie. Schermkleuren zijn een benadering.",
+    "bodies": { "coupe": "Coupé", "convertible": "Cabrio", "targa": "Targa", "saloon": "Berline", "touring": "Touring / break", "suv": "Terreinwagen / SUV" },
+    "history": ["Volledige onderhoudshistoriek", "Eerste inschrijving in België", "Eerste inschrijving in Duitsland", "Ongevalvrij", "Beperkt aantal eigenaars", "Originele lak"],
+    "budgets": ["< €30k", "€30–60k", "€60–100k", "€100–200k", "€200k+"],
+    "sheet": "Specificatieblad",
+    "empty": "Uw keuzes verschijnen hier.",
+    "silhouette": "Tekening van het gekozen model in de gekozen kleur",
+    "drawingEmpty": "Kies een model om de tekening te zien",
+    "send": "Verstuur deze specificatie",
+    "sendWhatsapp": "Verstuur via WhatsApp",
+    "reset": "Opnieuw beginnen",
+    "whatsappIntro": "Dag Vic, dit is de wagen die ik zoek:"
+  },
+  "terms": {
+    "3 Series": "3 Reeks",
+    "5 Series": "5 Reeks",
+    "6 Series": "6 Reeks",
+    "7 Series": "7 Reeks",
+    "8 Series": "8 Reeks",
+    "C-Class": "C-Klasse",
+    "E-Class": "E-Klasse",
+    "S-Class": "S-Klasse",
+    "G-Class": "G-Klasse",
+    "Cruise control": "Cruisecontrol",
+    "Heated seats": "Verwarmde zetels",
+    "AMG Line package": "AMG Line-pakket",
+    "S line package": "S line-pakket",
+    "Manual": "Manueel",
+    "Automatic": "Automaat",
+    "Base": "Basisversie",
+    "Black leather": "Zwart leder",
+    "Tan or brown leather": "Cognac of bruin leder",
+    "Beige leather": "Beige leder",
+    "Grey leather": "Grijs leder",
+    "Red leather": "Rood leder",
+    "Blue leather": "Blauw leder",
+    "Leather and Alcantara": "Leder en Alcantara",
+    "Sports cloth": "Sportstof",
+    "Sunroof": "Schuifdak",
+    "Sports seats": "Sportzetels",
+    "Limited-slip differential": "Sperdifferentieel",
+    "Air conditioning": "Airconditioning",
+    "Sports suspension": "Sportonderstel",
+    "Sports exhaust": "Sportuitlaat",
+    "PASM sports suspension": "PASM-sportonderstel",
+    "Navigation": "Navigatie",
+    "BOSE sound system": "BOSE-geluidsinstallatie",
+    "Rear-axle steering": "Meesturende achteras",
+    "Front axle lift": "Liftsysteem vooras",
+    "Wind deflector": "Windscherm",
+    "Hardtop": "Hardtop",
+    "Harman Kardon sound system": "Harman Kardon-geluidsinstallatie",
+    "Adaptive suspension": "Adaptieve ophanging",
+    "M carbon-ceramic brakes": "M carbon-keramische remmen",
+    "Head-up display": "Head-up display",
+    "M carbon bucket seats": "M carbon kuipzetels",
+    "Carbon roof": "Carbon dak",
+    "M Sport package": "M Sport-pakket",
+    "Competition Package": "Competition-pakket",
+    "Xenon headlights": "Xenonkoplampen",
+    "Tow bar": "Trekhaak",
+    "Comfort seats": "Comfortzetels",
+    "Park distance control": "Parkeersensoren",
+    "Logic7 sound system": "Logic7-geluidsinstallatie",
+    "AMG Performance package": "AMG Performance-pakket",
+    "Panoramic roof": "Panoramisch dak",
+    "COMAND navigation": "COMAND-navigatie",
+    "Burmester sound system": "Burmester-geluidsinstallatie",
+    "Recaro sports seats": "Recaro-sportzetels",
+    "Bang & Olufsen sound system": "Bang & Olufsen-geluidsinstallatie",
+    "Carbon-ceramic brakes": "Carbon-keramische remmen"
+  },
+  "about": {
+    "label": "Over Vic",
+    "title": "Vic Verhoeven",
+    "lead": "Gevestigd in Boortmeerbeek, actief in Vlaanderen, Brussel en daarbuiten.",
+    "portraitAlt": "Portret van Vic Verhoeven",
+    "story": [
+      "Ik werkte eerst in de financiële sector, waar details tellen. Diezelfde aandacht gebruik ik nu om precies de wagen te vinden die mijn klanten zoeken.",
+      "Daar was ik een eerste aanspreekpunt: ik informeerde mensen en plande hun afspraken bij financieel adviseurs in. Ik leerde er goed luisteren, doorvragen en opvolgen. Die methodische aanpak past uitstekend bij car sourcing.",
+      "Wagens zijn mijn hele leven al een passie. In sourcing komen beide samen: het enthousiasme om te begrijpen waarom een bepaalde generatie, kleur of optie voor u telt, en de discipline om na te gaan of een concrete wagen dat ook waarmaakt."
+    ],
+    "valuesLabel": "Waar ik voor sta",
+    "values": [
+      { "title": "Precisie", "text": "Een specificatie is een specificatie. Details worden nagegaan, niet verondersteld." },
+      { "title": "Discretie", "text": "Uw zoektocht, uw budget en uw naam worden met zorg behandeld." },
+      { "title": "Eerlijkheid", "text": "Is de juiste wagen er nog niet, dan zeg ik u dat en zoek ik verder." }
+    ],
+    "region": { "label": "Regio", "title": "Belgische basis, Europese zoektocht", "text": "Ik ben gevestigd in Boortmeerbeek en werk voor klanten in Vlaanderen, Brussel en daarbuiten. Wagens zoek ik vooral in Duitsland, Nederland en de rest van Europa." }
+  },
+  "faq": {
+    "label": "FAQ",
+    "title": "Goede vragen om te stellen",
+    "items": [
+      { "q": "Wat kost de dienstverlening?", "a": "De vergoeding hangt af van de zoektocht. We bespreken ze tijdens de intake, en u bent tot niets verplicht vóór we tot een akkoord komen." },
+      { "q": "Welke wagens zoekt u?", "a": "Specifieke sportwagens, youngtimers en verzamelwaardige performancewagens, van luchtgekoelde Porsches tot recente modellen met welbepaalde opties. De dienst richt zich niet op doordeweekse budgettweedehandswagens." },
+      { "q": "In welke landen zoekt u?", "a": "Vooral in Duitsland en Nederland, en verder in Europa wanneer de specificatie daarom vraagt." },
+      { "q": "Hoelang duurt een zoektocht?", "a": "Dat hangt af van hoe zeldzaam uw specificatie is en van de markt op dat moment. Sommige zoektochten duren enkele weken, andere meerdere maanden. Een datum kan ik niet beloven, maar ik hou u op de hoogte." },
+      { "q": "Koop ik de wagen bij u?", "a": "Nee. U koopt rechtstreeks bij de verkoper. Aan mij betaalt u enkel een vergoeding voor het sourcingwerk." },
+      { "q": "Wie voert de keuring uit?", "a": "Een vertrouwde onafhankelijke keuringspartner. Ik coördineer de afspraak en overloop het verslag met u." },
+      { "q": "Kunt u transport en inschrijving regelen?", "a": "Ja, op aanvraag: hulp bij transport per autotransporter en bij de Belgische inschrijving." },
+      { "q": "Wat als de wagen niet blijkt te zijn wat beloofd werd?", "a": "Screening, controle van de historiek en een keuring beperken dat risico aanzienlijk, maar niemand kan elk verborgen gebrek uitsluiten. Stemt een wagen vóór de aankoop niet overeen met de beschrijving, dan heronderhandelen we of haken we af. Na de aankoop gelden uw rechten tegenover de verkoper, volgens het toepasselijke recht en uw koopovereenkomst; ik help u met de communicatie." },
+      { "q": "Werkt u ook voor klanten buiten België?", "a": "Dat kan. We bekijken het tijdens de intake. Houd er rekening mee dat de hulp bij inschrijving op België gericht is." },
+      { "q": "Wat hebt u van mij nodig om te starten?", "a": "Een eerste idee van de wagen, uw budgetklasse en uw timing. De Spec Builder is een handige manier om dat samen te brengen, maar een kort bericht volstaat." }
+    ]
+  },
+  "contact": {
+    "label": "Contact",
+    "title": "Vertel mij wat u zoekt",
+    "intro": "Beschrijf de wagen zo precies of zo ruim als u wilt. Ik antwoord u persoonlijk.",
+    "asideTitle": "Liever even praten?",
+    "emailLabel": "E-mail",
+    "regionLabel": "Regio",
+    "region": "Boortmeerbeek, België. Vlaanderen, Brussel en daarbuiten.",
+    "form": {
+      "name": "Naam",
+      "email": "E-mail",
+      "phone": "Telefoon",
+      "optional": "optioneel",
+      "phoneHint": "Nodig als u WhatsApp of telefoon verkiest.",
+      "contactMethod": "Voorkeur voor contact",
+      "contactMethods": ["WhatsApp", "Telefoon", "E-mail", "Videogesprek"],
+      "language": "Taal",
+      "car": "Gewenste wagen",
+      "carHint": "Merk, model, generatie, kleur, opties, historiek…",
+      "budget": "Budgetklasse",
+      "budgetOther": "Andere / nog niet zeker",
+      "timing": "Timing",
+      "timings": ["Zo snel mogelijk", "Binnen 3 maanden", "Geen haast"],
+      "message": "Bericht",
+      "consent": "Ik ga ermee akkoord dat mijn gegevens verwerkt worden om mijn aanvraag te behandelen, zoals beschreven in de",
+      "consentLink": "privacyverklaring",
+      "honeypot": "Laat dit veld leeg",
+      "submit": "Aanvraag versturen"
+    }
+  },
+  "thanks": {
+    "label": "Aanvraag ontvangen",
+    "title": "Dank u.",
+    "text": "Ik neem op werkdagen binnen de 24 uur persoonlijk contact met u op.",
+    "back": "Terug naar de startpagina"
+  },
+  "footer": {
+    "text": "Sourcing van specifieke sportwagens en youngtimers in heel Europa, vanuit Boortmeerbeek.",
+    "navigate": "Navigatie",
+    "contact": "Contact",
+    "legal": "Wettelijke vermeldingen",
+    "privacy": "Privacyverklaring",
+    "trademarks": "Merk- en modelnamen worden enkel gebruikt om wagens te beschrijven. Vic Verhoeven Automotive is niet verbonden aan een constructeur."
+  },
+  "privacy": {
+    "title": "Privacyverklaring",
+    "updated": "Laatst bijgewerkt: december 2026",
+    "sections": [
+      { "title": "Verwerkingsverantwoordelijke", "text": ["Vic Verhoeven (Vic Verhoeven Automotive), {address}, ondernemingsnummer {companyNumber}. Vragen over uw gegevens: {email}."] },
+      { "title": "Welke gegevens en waarom", "text": ["Het aanvraagformulier verzamelt uw naam, e-mailadres, optioneel telefoonnummer, voorkeur voor contact, taal, de gezochte wagen, budgetklasse, timing, uw bericht en uw toestemming.", "Ik gebruik deze gegevens enkel om uw aanvraag te beantwoorden, een intakegesprek te voeren en, als u dat wenst, een opdracht voor te bereiden en uit te voeren. De rechtsgronden zijn uw toestemming en de stappen op uw verzoek vóór het sluiten van een overeenkomst (artikel 6, lid 1, a en b AVG). Werken we samen, dan gelden ook boekhoudkundige en fiscale verplichtingen (artikel 6, lid 1, c)."] },
+      { "title": "Bewaartermijn", "text": ["Leidt uw aanvraag niet tot een opdracht, dan verwijder ik ze binnen 12 maanden na ons laatste contact. Werken we samen, dan worden de gegevens die nodig zijn voor boekhouding en fiscaliteit bewaard zolang de wet dat vereist (in de regel tot tien jaar)."] },
+      { "title": "Verwerkers en ontvangers", "text": ["De website wordt gehost door Netlify, Inc., dat ook de formulierinzendingen ontvangt, bewaart en per e-mail aan mij doorstuurt. Netlify kan gegevens in de Verenigde Staten verwerken, met passende waarborgen zoals modelcontractbepalingen. Mijn e-mailprovider verwerkt de berichten die ik ontvang.", "Gegevens worden enkel met anderen gedeeld, zoals een keuringspartner of transporteur, wanneer uw opdracht dat vereist en in overleg met u. Ze worden nooit verkocht."] },
+      { "title": "Cookies en externe diensten", "text": ["Deze website gebruikt geen trackingcookies en geen analytics. De lettertypes worden vanaf deze site geladen. De Spec Builder bewaart uw keuzes in de sessieopslag van uw browser, zodat ze in het formulier geplaatst kunnen worden; die wordt gewist wanneer u het tabblad sluit. De host kan technische gegevens, zoals uw IP-adres, loggen om veiligheidsredenen.", "Volgt u een link naar WhatsApp of Calendly, dan verlaat u deze website en gelden hun eigen privacyverklaringen."] },
+      { "title": "Uw rechten", "text": ["U kunt inzage, verbetering, wissing, beperking of overdracht van uw gegevens vragen, bezwaar maken tegen de verwerking en uw toestemming op elk moment intrekken. Schrijf naar {email}.", "U kunt ook klacht indienen bij de Gegevensbeschermingsautoriteit, Drukpersstraat 35, 1000 Brussel, contact@apd-gba.be."] }
+    ]
+  },
+  "legal": {
+    "title": "Wettelijke vermeldingen",
+    "details": { "business": "Onderneming", "owner": "Eigenaar en verantwoordelijke uitgever", "address": "Adres", "companyNumber": "Ondernemingsnummer", "email": "E-mail" },
+    "sections": [
+      { "title": "Hosting", "text": ["Deze website wordt gehost door Netlify, Inc. (netlify.com)."] },
+      { "title": "Inhoud en aansprakelijkheid", "text": ["De informatie op deze website is algemeen en indicatief en vormt geen aanbod. Specificaties, ook die in de Spec Builder, kunnen verschillen per bouwjaar en markt. Een opdracht ontstaat pas nadat we die uitdrukkelijk zijn overeengekomen."] },
+      { "title": "Intellectuele eigendom en merken", "text": ["Teksten, vormgeving en logo van deze website mogen niet zonder toestemming worden hergebruikt. Merk- en modelnamen behoren toe aan hun respectieve eigenaars en worden enkel gebruikt om wagens te beschrijven. Vic Verhoeven Automotive is niet verbonden aan of erkend door een constructeur."] },
+      { "title": "Toepasselijk recht", "text": ["Op het gebruik van deze website is het Belgische recht van toepassing."] }
+    ]
+  },
+  "notFound": { "title": "Pagina niet gevonden", "text": "Deze pagina bestaat niet of werd verplaatst.", "back": "Terug naar de startpagina" }
+}

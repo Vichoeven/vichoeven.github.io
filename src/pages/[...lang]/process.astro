@@ -1,0 +1,19 @@
+---
+import Base from '../../layouts/Base.astro';
+import PageHead from '../../components/PageHead.astro';
+import Section from '../../components/Section.astro';
+import Timeline from '../../components/Timeline.astro';
+import Photo from '../../components/Photo.astro';
+import FinalCta from '../../components/FinalCta.astro';
+import { useLang } from '../../i18n';
+export { getStaticPaths } from '../../i18n';
+const { lang, t } = useLang(Astro.params.lang);
+---
+<Base lang={lang} t={t} page="process" meta={t.meta.process}>
+  <PageHead label={t.process.label} title={t.process.title} intro={t.process.intro} />
+  <Section theme="ivory">
+    <Photo name="process" alt="" ratio="21 / 9" class="photo-wide" widths={[640, 1280, 1920]} sizes="(min-width: 75rem) 70rem, 100vw" placeholder={t.common.photoTodo} />
+    <Timeline steps={t.process.steps} />
+  </Section>
+  <FinalCta lang={lang} t={t} />
+</Base>

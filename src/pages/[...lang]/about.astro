@@ -1,0 +1,29 @@
+---
+import Base from '../../layouts/Base.astro';
+import PageHead from '../../components/PageHead.astro';
+import Section from '../../components/Section.astro';
+import Card from '../../components/Card.astro';
+import Photo from '../../components/Photo.astro';
+import FinalCta from '../../components/FinalCta.astro';
+import { useLang } from '../../i18n';
+export { getStaticPaths } from '../../i18n';
+const { lang, t } = useLang(Astro.params.lang);
+const a = t.about;
+---
+<Base lang={lang} t={t} page="about" meta={t.meta.about}>
+  <PageHead label={a.label} title={a.title} intro={a.lead} />
+  <Section theme="ivory">
+    <div class="split">
+      <Photo name="portrait" alt={a.portraitAlt} placeholder={t.common.photoTodo} />
+      <div class="prose">{a.story.map((p, i) => <p class={i === 0 ? 'lead' : undefined}>{p}</p>)}</div>
+    </div>
+  </Section>
+  <Section label={a.label} title={a.valuesLabel}>
+    <div class="grid">{a.values.map((v) => <Card title={v.title}><p class="muted">{v.text}</p></Card>)}</div>
+  </Section>
+  <Section theme="ivory" label={a.region.label} title={a.region.title}>
+    <Photo name="region" alt="" ratio="21 / 9" class="photo-wide" widths={[640, 1280, 1920]} sizes="(min-width: 75rem) 70rem, 100vw" placeholder={t.common.photoTodo} />
+    <p class="lead">{a.region.text}</p>
+  </Section>
+  <FinalCta lang={lang} t={t} />
+</Base>

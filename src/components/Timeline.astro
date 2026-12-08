@@ -1,0 +1,13 @@
+---
+interface Props { steps: { title: string; text: string; detail: string }[] }
+const { steps } = Astro.props;
+---
+<ol class="timeline">
+  {steps.map((step) => (
+    <li class="reveal">
+      <h2>{step.title}</h2>
+      <p>{step.text}</p>
+      <p class="muted">{step.detail}</p>
+    </li>
+  ))}
+</ol>

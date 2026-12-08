@@ -1,0 +1,14 @@
+---
+import Base from '../../layouts/Base.astro';
+import PageHead from '../../components/PageHead.astro';
+import Section from '../../components/Section.astro';
+import SpecBuilder from '../../components/SpecBuilder.astro';
+import { useLang } from '../../i18n';
+export { getStaticPaths } from '../../i18n';
+const { lang, t } = useLang(Astro.params.lang);
+const s = t.specBuilder;
+---
+<Base lang={lang} t={t} page="spec-builder" meta={t.meta.specBuilder}>
+  <PageHead label={s.label} title={s.title} intro={s.intro} />
+  <Section theme="ivory" still><SpecBuilder lang={lang} t={t} /></Section>
+</Base>

@@ -1,0 +1,11 @@
+---
+interface Props { label: string; title: string; intro?: string }
+const { label, title, intro } = Astro.props;
+---
+<div class="page-head theme-ink">
+  <div class="container">
+    <span class="label">{label}</span>
+    <h1>{title}</h1>
+    {intro && <p class="lead">{intro}</p>}
+  </div>
+</div>

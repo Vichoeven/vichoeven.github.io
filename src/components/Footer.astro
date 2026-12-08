@@ -1,0 +1,42 @@
+---
+import Logo from './Logo.astro';
+import LanguageSwitcher from './LanguageSwitcher.astro';
+import site from '../data/site.json';
+import { path, whatsappUrl, type Dict, type Lang } from '../i18n';
+interface Props { lang: Lang; t: Dict; page: string }
+const { lang, t, page } = Astro.props;
+const links = [
+  ['services', t.nav.services], ['process', t.nav.process], ['spec-builder', t.nav.specBuilder],
+  ['about', t.nav.about], ['faq', t.nav.faq], ['contact', t.nav.contact],
+];
+---
+<footer class="footer theme-ink">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <Logo lang={lang} t={t} />
+        <span class="label">{t.tagline}</span>
+        <p class="muted">{t.footer.text}</p>
+      </div>
+      <nav aria-label={t.footer.navigate}>
+        <span class="label">{t.footer.navigate}</span>
+        <ul>{links.map(([slug, label]) => <li><a href={path(lang, slug)}>{label}</a></li>)}</ul>
+      </nav>
+      <div>
+        <span class="label">{t.footer.contact}</span>
+        <ul>
+          <li><a href={`mailto:${site.email}`}>{site.email}</a></li>
+          <li><a href={whatsappUrl(t.common.whatsappMessage)} target="_blank" rel="noopener">WhatsApp<span class="sr-only"> ({t.common.newTab})</span></a></li>
+          <li><a href={site.calendlyUrl} target="_blank" rel="noopener">{t.common.call}<span class="sr-only"> ({t.common.newTab})</span></a></li>
+          <li class="muted">{t.contact.region}</li>
+        </ul>
+        <LanguageSwitcher lang={lang} t={t} page={page} />
+      </div>
+    </div>
+    <p class="hint">{t.footer.trademarks}</p>
+    <div class="footer-bottom">
+      <span>© {new Date().getFullYear()} {site.name}</span>
+      <span><a href={path(lang, 'privacy')}>{t.footer.privacy}</a> · <a href={path(lang, 'legal')}>{t.footer.legal}</a></span>
+    </div>
+  </div>
+</footer>
