@@ -1,8 +1,8 @@
 import cars from '../data/cars.json';
 import { drawCar } from './draw';
-import { OTHER, enginesFor, gearboxesFor, saveSpec, specText, type Generation } from './spec';
+import { OTHER, enginesFor, gearboxesFor, specText, type Generation } from './spec';
 
-const { s, terms, whatsapp } = JSON.parse(document.getElementById('sb-data')!.textContent!);
+const { s, terms, whatsapp, email } = JSON.parse(document.getElementById('sb-data')!.textContent!);
 const tr = (value: string): string => terms[value] ?? value;
 const $ = <T extends HTMLElement = HTMLInputElement>(id: string) => document.getElementById(id) as T;
 const root = document.querySelector<HTMLElement>('.builder')!;
@@ -147,20 +147,13 @@ function update() {
   $('sb-empty').hidden = Boolean(text);
   $<HTMLAnchorElement>('sb-whatsapp').href =
     `https://wa.me/${whatsapp}?text=${encodeURIComponent(`${s.whatsappIntro}\n\n${text}`)}`;
-}
-
-function save() {
-  const text = specText(
-    [...$('sb-summary').children].map((row) => [row.firstChild!.textContent!, row.lastChild!.textContent!]),
-  );
-  const budget = select('budget').selectedIndex;
-  if (text) saveSpec({ text, budget: budget > 0 ? budget - 1 : null });
+  $<HTMLAnchorElement>('sb-send').href =
+    `mailto:${email}?subject=${encodeURIComponent(s.emailSubject)}&body=${encodeURIComponent(`${s.whatsappIntro}\n\n${text}`)}`;
 }
 
 form.addEventListener('input', update);
 form.addEventListener('change', update);
 form.addEventListener('submit', (e) => e.preventDefault());
-$('sb-send').addEventListener('click', save);
 $('sb-reset').addEventListener('click', () => {
   form.reset();
   for (const level of ['make', 'model', 'generation', 'body', 'engine', 'gearbox']) select(level).value = '';

@@ -6,7 +6,8 @@
     "dev": "astro dev",
     "build": "astro build",
     "preview": "astro preview",
-    "check": "astro build && node scripts/check.mjs"
+    "check": "astro build && node scripts/check.mjs",
+    "deploy": "sh scripts/deploy.sh"
   },
   "dependencies": {
     "@fontsource-variable/cormorant-garamond": "^5.3.0",

@@ -8,8 +8,7 @@
     "specBuilder": { "title": "Spec Builder: Describe Your Car | Vic Verhoeven Automotive", "description": "Compose the car you have in mind: model, generation, colour, options and history. Send the spec as the start of your search." },
     "about": { "title": "About Vic Verhoeven | Private Car Sourcing, Boortmeerbeek", "description": "A lifelong passion for cars and a methodical way of working. Vic Verhoeven applies that care to finding the exact car you are looking for." },
     "faq": { "title": "Frequently Asked Questions | Vic Verhoeven Automotive", "description": "Fees, countries, timing, inspection, transport and registration: honest answers about private car sourcing." },
-    "contact": { "title": "Contact and Request | Vic Verhoeven Automotive", "description": "Tell me which car you are looking for. Send a request, message on WhatsApp or book an intake call." },
-    "thanks": { "title": "Thank You | Vic Verhoeven Automotive", "description": "Your request has been received." },
+    "contact": { "title": "Contact and Request | Vic Verhoeven Automotive", "description": "Tell me which car you are looking for. Send an email or a WhatsApp message." },
     "privacy": { "title": "Privacy Policy | Vic Verhoeven Automotive", "description": "How Vic Verhoeven Automotive handles your personal data under the GDPR." },
     "legal": { "title": "Legal Notice | Vic Verhoeven Automotive", "description": "Business details and legal information for Vic Verhoeven Automotive." }
   },
@@ -164,7 +163,7 @@
     "title": "Describe the car you have in mind",
     "intro": "Choose a model and watch its drawing take shape. Anything not listed can be typed in.",
     "disclaimer": "Indicative only. Factory specifications vary by year and market; we confirm every detail during your intake.",
-    "noscript": "The Spec Builder needs JavaScript. You can also describe your car directly in the request form.",
+    "noscript": "The Spec Builder needs JavaScript. You can also describe your car directly by email or on WhatsApp.",
     "choose": "Choose…",
     "other": "Other / not listed",
     "otherInput": "Please describe",
@@ -194,7 +193,7 @@
     "empty": "Your choices will appear here.",
     "silhouette": "Illustration of the chosen model in the chosen colour",
     "drawingEmpty": "Choose a model to see its drawing",
-    "send": "Send this spec",
+    "send": "Send by email",
     "sendWhatsapp": "Send via WhatsApp",
     "reset": "Start over",
     "whatsappIntro": "Hi Vic, this is the car I'm looking for:"
@@ -238,37 +237,11 @@
     "label": "Contact",
     "title": "Tell me what you're looking for",
     "intro": "Describe the car as precisely or as loosely as you like. I reply personally.",
-    "asideTitle": "Prefer to talk?",
     "emailLabel": "Email",
     "regionLabel": "Region",
     "region": "Boortmeerbeek, Belgium. Flanders, Brussels and beyond.",
-    "form": {
-      "name": "Name",
-      "email": "Email",
-      "phone": "Phone",
-      "optional": "optional",
-      "phoneHint": "Needed if you prefer WhatsApp or phone.",
-      "contactMethod": "Preferred contact",
-      "contactMethods": ["WhatsApp", "Phone", "Email", "Video call"],
-      "language": "Language",
-      "car": "Desired car",
-      "carHint": "Make, model, generation, colour, options, history…",
-      "budget": "Budget range",
-      "budgetOther": "Other / not sure yet",
-      "timing": "Timing",
-      "timings": ["As soon as possible", "Within 3 months", "No rush"],
-      "message": "Message",
-      "consent": "I agree that my details are processed to handle my request, as described in the",
-      "consentLink": "privacy policy",
-      "honeypot": "Leave this field empty",
-      "submit": "Send request"
-    }
-  },
-  "thanks": {
-    "label": "Request received",
-    "title": "Thank you.",
-    "text": "I'll get back to you personally within 24 hours on working days.",
-    "back": "Back to the home page"
+    "emailButton": "Send an email",
+    "emailSubject": "Car request"
   },
   "footer": {
     "text": "Sourcing specific sports cars and youngtimers across Europe, from Boortmeerbeek, Belgium.",
@@ -283,10 +256,10 @@
     "updated": "Last updated: December 2026",
     "sections": [
       { "title": "Controller", "text": ["Vic Verhoeven (Vic Verhoeven Automotive), {address}, company number {companyNumber}. Questions about your data: {email}."] },
-      { "title": "Which data and why", "text": ["The request form collects your name, email address, optional phone number, preferred contact method, language, the car you are looking for, budget range, timing, your message and your consent.", "I use these data only to answer your request, hold an intake conversation and, if you wish, prepare and carry out an assignment. The legal bases are your consent and the steps taken at your request prior to a contract (Article 6(1)(a) and (b) GDPR). If we work together, accounting and tax obligations also apply (Article 6(1)(c))."] },
+      { "title": "Which data and why", "text": ["If you send me an email or WhatsApp message, I receive your email address or phone number, your name and what you tell me, such as the car you are looking for, your budget and your timing.", "I use these data only to answer your request, hold an intake conversation and, if you wish, prepare and carry out an assignment. The legal bases are your consent and the steps taken at your request prior to a contract (Article 6(1)(a) and (b) GDPR). If we work together, accounting and tax obligations also apply (Article 6(1)(c))."] },
       { "title": "How long data are kept", "text": ["If your request does not lead to an assignment, I delete it within 12 months after our last contact. If we work together, data needed for accounting and tax purposes are kept for as long as the law requires (as a rule up to ten years)."] },
-      { "title": "Processors and recipients", "text": ["The website is hosted by Netlify, Inc., which also receives and stores form submissions and forwards them to me by email. Netlify may process data in the United States, with appropriate safeguards such as standard contractual clauses. My email provider processes the messages I receive.", "Data are shared with others, such as an inspection partner or transporter, only when needed for your assignment and in consultation with you. They are never sold."] },
-      { "title": "Cookies and external services", "text": ["This website uses no tracking cookies and no analytics. Fonts are served from this site. The Spec Builder keeps your choices in your browser's session storage so they can be placed in the form; this is erased when you close the tab. The host may log technical data such as your IP address for security.", "If you follow a link to WhatsApp or Calendly, you leave this website and their own privacy policies apply."] },
+      { "title": "Processors and recipients", "text": ["The website is hosted through GitHub Pages (GitHub, Inc.), which may process technical data such as your IP address, including in the United States. My email provider and WhatsApp process the messages I receive.", "Data are shared with others, such as an inspection partner or transporter, only when needed for your assignment and in consultation with you. They are never sold."] },
+      { "title": "Cookies and external services", "text": ["This website uses no tracking cookies and no analytics. Fonts are served from this site. The host may log technical data such as your IP address for security.", "If you follow a link to WhatsApp or Calendly, you leave this website and their own privacy policies apply."] },
       { "title": "Your rights", "text": ["You may request access, rectification, erasure, restriction or portability of your data, object to processing, and withdraw your consent at any time. Write to {email}.", "You may also lodge a complaint with the Belgian Data Protection Authority, Drukpersstraat 35, 1000 Brussels, contact@apd-gba.be."] }
     ]
   },
@@ -294,7 +267,7 @@
     "title": "Legal notice",
     "details": { "business": "Business", "owner": "Owner and responsible publisher", "address": "Address", "companyNumber": "Company number", "email": "Email" },
     "sections": [
-      { "title": "Hosting", "text": ["This website is hosted by Netlify, Inc. (netlify.com)."] },
+      { "title": "Hosting", "text": ["This website is hosted through GitHub Pages (GitHub, Inc.)."] },
       { "title": "Content and liability", "text": ["The information on this website is general and indicative and does not constitute an offer. Specifications, including those in the Spec Builder, may differ by year and market. An assignment exists only after we have expressly agreed on it."] },
       { "title": "Intellectual property and brands", "text": ["Texts, design and logo of this website may not be reused without permission. Brand and model names belong to their respective owners and are used only to describe cars. Vic Verhoeven Automotive is not affiliated with or endorsed by any manufacturer."] },
       { "title": "Applicable law", "text": ["Belgian law applies to the use of this website."] }

@@ -1,7 +1,7 @@
 # Vic Verhoeven Automotive — website
 
 Statische website (Astro) in drie talen: Engels (`/`), Nederlands (`/nl/`) en Frans (`/fr/`).
-Hosting op Netlify (gratis), formulier via Netlify Forms. Geen trackingcookies, geen analytics.
+Hosting op GitHub Pages (gratis), contact via e-mail en WhatsApp (geen formulier). Geen trackingcookies, geen analytics.
 
 ## 1. Lokaal draaien
 
@@ -22,8 +22,6 @@ Open daarna http://localhost:4321.
 | `npm run build` | bouwt de site in `dist/` |
 | `npm run preview` | toont de gebouwde site |
 | `npm run check` | bouwt en controleert vertalingen, autodata, links, SEO-tags en contrast |
-
-Het formulier verstuurt lokaal niets: Netlify verwerkt het pas op de online versie.
 
 ## 2. Nog in te vullen (placeholders)
 
@@ -46,48 +44,37 @@ Verder nog zelf te doen:
 - kleuren, motoren en bouwjaren in `src/data/cars.json` nakijken en per generatie `"verified": true` zetten;
 - privacyverklaring en wettelijke vermeldingen nalezen (vooral de bewaartermijn van 12 maanden), liefst met juridisch advies.
 
-## 3. Online zetten met Netlify (via GitHub)
+## 3. Online zetten met GitHub Pages
 
-1. Maak een gratis account op [github.com](https://github.com) en een nieuwe, lege (private) repository.
-2. Zet het project erin (vervang de URL door die van jouw repository):
+De repository heet `vichoeven.github.io` en is publiek (gratis Pages werkt enkel met een publieke repository).
+De site staat dan op **https://vichoeven.github.io**.
 
-```bash
-git init -b main
-```
-
-```bash
-git add . && git commit -m "Website"
-```
+1. Eenmalig: in GitHub → **Settings → Pages → Build and deployment → Source: Deploy from a branch**, branch `gh-pages`, map `/ (root)`.
+2. Publiceren doe je met één opdracht. Ze bouwt de site, voert `npm run check` uit en zet het resultaat op de branch `gh-pages`. Mislukt de check, dan wordt er niets gepubliceerd.
 
 ```bash
-git remote add origin https://github.com/JOUW-NAAM/vic-verhoeven-automotive.git
+npm run deploy
 ```
 
-```bash
-git push -u origin main
-```
+3. Bewaar je wijzigingen ook in de code met `git add -A && git commit -m "Wijziging" && git push`. Een `git push` alleen publiceert de site dus niet.
 
-3. Maak een gratis account op [netlify.com](https://www.netlify.com) en kies **Add new project → Import an existing project → GitHub**.
-4. Kies de repository. Build-instellingen komen automatisch uit `netlify.toml` (`npm run build`, map `dist`).
-5. Klik **Deploy**. Elke volgende `git push` publiceert automatisch.
+Let op:
 
-## 4. Formulier en e-mailmeldingen
+- Alles in de repository, ook foto's en teksten, is publiek zichtbaar. Zet geen privégegevens in de code.
+- GitHub Pages is niet bedoeld als gratis hosting voor een online zaak. De site verkoopt niets rechtstreeks, maar GitHub kan het beleid wijzigen. Houd een alternatief (bv. Netlify of Cloudflare Pages) achter de hand.
+- Het contact loopt via e-mail en WhatsApp. Een formulier kan later terugkomen met een externe formulierdienst; pas dan ook de privacyverklaring aan.
 
-1. In Netlify: **Forms → Enable form detection**.
-2. Daarna **opnieuw deployen** (Deploys → Trigger deploy). Zonder deze stap wordt het formulier niet herkend.
-3. Meldingen: **Project configuration → Notifications → Emails and webhooks → Form submission notifications → Add notification → Email notification**. Kies formulier `request` en vul je e-mailadres in.
-4. Test op de live site: verstuur een aanvraag en controleer of de mail aankomt (kijk ook in spam).
+## 4. Eigen domein koppelen
 
-Het veld `spec` bevat de volledige specificatie uit de Spec Builder. Het veld `bot-field` is de honeypot tegen spam.
-Controleer de limieten van het gratis plan op netlify.com/pricing.
+1. Koop het domein (bv. bij GoDaddy).
+2. Vul `domain` in `src/data/site.json` in (zonder `https://`, bv. `jouwnaam.be`) en maak het bestand `public/CNAME` met enkel dat domein erin.
+3. Push. In GitHub → **Settings → Pages → Custom domain**: vul het domein in en zet **Enforce HTTPS** aan.
+4. Bij je registrar (DNS): vier A-records voor het hoofddomein naar `185.199.108.153`, `185.199.109.153`, `185.199.110.153` en `185.199.111.153`, en een CNAME voor `www` naar `vichoeven.github.io`. Controleer deze adressen in de [GitHub-documentatie](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/managing-a-custom-domain-for-your-github-pages-site).
+5. HTTPS wordt automatisch geregeld, maar kan na het koppelen even duren.
 
-## 5. Eigen domein koppelen
+## 5. Beveiligingsheaders
 
-1. Koop het domein bij een registrar (bv. Combell, Gandi, TransIP).
-2. In Netlify: **Domain management → Add a domain** en vul het domein in.
-3. Volg de DNS-instructies die Netlify toont: ofwel Netlify DNS gebruiken (nameservers aanpassen), ofwel bij je registrar een A-/ALIAS-record voor het hoofddomein en een CNAME voor `www` instellen.
-4. HTTPS wordt automatisch geregeld (Let's Encrypt).
-5. Vul `domain` in `src/data/site.json` in en push opnieuw, zodat canonical-links, sitemap en deelafbeelding kloppen.
+GitHub Pages laat geen eigen HTTP-headers toe. Wil je ze (bv. `X-Frame-Options`), kies dan een host die dat wel kan.
 
 ## 6. Foto's wisselen
 
@@ -153,8 +140,7 @@ Opbouw: merk → `models` → `generations`. Een nieuwe generatie:
 
 ## 9. Statistieken (optioneel, niet ingebouwd)
 
-Wil je later cijfers zonder cookies: [Netlify Analytics](https://www.netlify.com/products/analytics/) of
-[Plausible](https://plausible.io) (beide betalend). Pas dan ook de privacyverklaring aan.
+Wil je later cijfers zonder cookies: [Plausible](https://plausible.io) (betalend). Pas dan ook de privacyverklaring aan.
 
 ## Structuur en design
 

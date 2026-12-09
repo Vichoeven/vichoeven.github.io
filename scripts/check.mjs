@@ -74,7 +74,6 @@ for (const [fg, bg] of [
 // Built pages.
 const pages = readdirSync('dist', { recursive: true }).filter((f) => f.endsWith('.html'));
 const titles = new Set(), descriptions = new Set();
-const fieldNames = new Set();
 for (const file of pages) {
   const html = readFileSync(`dist/${file}`, 'utf8');
   const lang = file.startsWith('nl/') ? 'nl-BE' : file.startsWith('fr/') ? 'fr-BE' : 'en';
@@ -86,17 +85,11 @@ for (const file of pages) {
   assert.ok(!descriptions.has(description) || file === '404.html', `${file}: duplicate description`);
   titles.add(title); descriptions.add(description);
   if (!html.includes('content="noindex"')) assert.equal(html.match(/hreflang="[a-z-]+" href="http/g)?.length, 4, `${file}: hreflang`);
-  for (const [, href] of html.matchAll(/(?:href|action)="(\/[^"]*)"/g)) {
+  for (const [, href] of html.matchAll(/href="(\/[^"]*)"/g)) {
     const [target, anchor] = href.split('#');
     const out = `dist${target.endsWith('/') ? `${target}index.html` : target}`;
     assert.ok(existsSync(out), `${file}: broken link ${href}`);
     if (anchor) assert.ok(readFileSync(out, 'utf8').includes(`id="${anchor}"`), `${file}: missing anchor ${href}`);
   }
-  if (file.endsWith('contact/index.html')) {
-    assert.match(html, /<form[^>]*name="request"[^>]*data-netlify="true"[^>]*data-netlify-honeypot="bot-field"/, `${file}: Netlify form`);
-    const form = html.slice(html.indexOf('<form'), html.indexOf('</form>'));
-    fieldNames.add([...form.matchAll(/<(?:input|select|textarea)[^>]*? name="([^"]+)"/g)].map((m) => m[1]).join());
-  }
 }
-assert.equal(fieldNames.size, 1, 'form fields differ between languages');
-console.log(`✓ checks passed (${pages.length} pages; form fields: ${[...fieldNames][0]})`);
+console.log(`✓ checks passed (${pages.length} pages)`);

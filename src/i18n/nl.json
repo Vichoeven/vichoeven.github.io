@@ -8,8 +8,7 @@
     "specBuilder": { "title": "Spec Builder: beschrijf uw wagen | Vic Verhoeven Automotive", "description": "Stel de wagen samen die u voor ogen hebt: model, generatie, kleur, opties en historiek. Verstuur de specificatie als start van uw zoektocht." },
     "about": { "title": "Over Vic Verhoeven | Car sourcing uit Boortmeerbeek", "description": "Een levenslange passie voor wagens en een methodische aanpak. Vic Verhoeven zoekt met die zorg naar precies uw wagen." },
     "faq": { "title": "Veelgestelde vragen | Vic Verhoeven Automotive", "description": "Vergoeding, landen, timing, keuring, transport en inschrijving: eerlijke antwoorden over persoonlijke car sourcing." },
-    "contact": { "title": "Contact en aanvraag | Vic Verhoeven Automotive", "description": "Vertel welke wagen u zoekt. Verstuur een aanvraag, stuur een WhatsApp-bericht of plan een intakegesprek." },
-    "thanks": { "title": "Dank u | Vic Verhoeven Automotive", "description": "Uw aanvraag is goed ontvangen." },
+    "contact": { "title": "Contact en aanvraag | Vic Verhoeven Automotive", "description": "Vertel welke wagen u zoekt. Stuur een e-mail of een WhatsApp-bericht." },
     "privacy": { "title": "Privacyverklaring | Vic Verhoeven Automotive", "description": "Hoe Vic Verhoeven Automotive met uw persoonsgegevens omgaat volgens de AVG." },
     "legal": { "title": "Wettelijke vermeldingen | Vic Verhoeven Automotive", "description": "Ondernemingsgegevens en juridische informatie van Vic Verhoeven Automotive." }
   },
@@ -164,7 +163,7 @@
     "title": "Beschrijf de wagen die u voor ogen hebt",
     "intro": "Kies een model en bekijk meteen de tekening. Wat niet in de lijst staat, kunt u zelf invullen.",
     "disclaimer": "Louter indicatief. Fabrieksspecificaties verschillen per bouwjaar en markt; we bevestigen elk detail tijdens uw intake.",
-    "noscript": "De Spec Builder heeft JavaScript nodig. U kunt uw wagen ook rechtstreeks in het aanvraagformulier beschrijven.",
+    "noscript": "De Spec Builder heeft JavaScript nodig. U kunt uw wagen ook rechtstreeks per e-mail of via WhatsApp beschrijven.",
     "choose": "Kies…",
     "other": "Andere / niet vermeld",
     "otherInput": "Omschrijf kort",
@@ -194,7 +193,7 @@
     "empty": "Uw keuzes verschijnen hier.",
     "silhouette": "Tekening van het gekozen model in de gekozen kleur",
     "drawingEmpty": "Kies een model om de tekening te zien",
-    "send": "Verstuur deze specificatie",
+    "send": "Verstuur per e-mail",
     "sendWhatsapp": "Verstuur via WhatsApp",
     "reset": "Opnieuw beginnen",
     "whatsappIntro": "Dag Vic, dit is de wagen die ik zoek:"
@@ -296,37 +295,11 @@
     "label": "Contact",
     "title": "Vertel mij wat u zoekt",
     "intro": "Beschrijf de wagen zo precies of zo ruim als u wilt. Ik antwoord u persoonlijk.",
-    "asideTitle": "Liever even praten?",
     "emailLabel": "E-mail",
     "regionLabel": "Regio",
     "region": "Boortmeerbeek, België. Vlaanderen, Brussel en daarbuiten.",
-    "form": {
-      "name": "Naam",
-      "email": "E-mail",
-      "phone": "Telefoon",
-      "optional": "optioneel",
-      "phoneHint": "Nodig als u WhatsApp of telefoon verkiest.",
-      "contactMethod": "Voorkeur voor contact",
-      "contactMethods": ["WhatsApp", "Telefoon", "E-mail", "Videogesprek"],
-      "language": "Taal",
-      "car": "Gewenste wagen",
-      "carHint": "Merk, model, generatie, kleur, opties, historiek…",
-      "budget": "Budgetklasse",
-      "budgetOther": "Andere / nog niet zeker",
-      "timing": "Timing",
-      "timings": ["Zo snel mogelijk", "Binnen 3 maanden", "Geen haast"],
-      "message": "Bericht",
-      "consent": "Ik ga ermee akkoord dat mijn gegevens verwerkt worden om mijn aanvraag te behandelen, zoals beschreven in de",
-      "consentLink": "privacyverklaring",
-      "honeypot": "Laat dit veld leeg",
-      "submit": "Aanvraag versturen"
-    }
-  },
-  "thanks": {
-    "label": "Aanvraag ontvangen",
-    "title": "Dank u.",
-    "text": "Ik neem op werkdagen binnen de 24 uur persoonlijk contact met u op.",
-    "back": "Terug naar de startpagina"
+    "emailButton": "Stuur een e-mail",
+    "emailSubject": "Aanvraag wagen"
   },
   "footer": {
     "text": "Sourcing van specifieke sportwagens en youngtimers in heel Europa, vanuit Boortmeerbeek.",
@@ -341,10 +314,10 @@
     "updated": "Laatst bijgewerkt: december 2026",
     "sections": [
       { "title": "Verwerkingsverantwoordelijke", "text": ["Vic Verhoeven (Vic Verhoeven Automotive), {address}, ondernemingsnummer {companyNumber}. Vragen over uw gegevens: {email}."] },
-      { "title": "Welke gegevens en waarom", "text": ["Het aanvraagformulier verzamelt uw naam, e-mailadres, optioneel telefoonnummer, voorkeur voor contact, taal, de gezochte wagen, budgetklasse, timing, uw bericht en uw toestemming.", "Ik gebruik deze gegevens enkel om uw aanvraag te beantwoorden, een intakegesprek te voeren en, als u dat wenst, een opdracht voor te bereiden en uit te voeren. De rechtsgronden zijn uw toestemming en de stappen op uw verzoek vóór het sluiten van een overeenkomst (artikel 6, lid 1, a en b AVG). Werken we samen, dan gelden ook boekhoudkundige en fiscale verplichtingen (artikel 6, lid 1, c)."] },
+      { "title": "Welke gegevens en waarom", "text": ["Stuurt u mij een e-mail of WhatsApp-bericht, dan ontvang ik uw e-mailadres of telefoonnummer, uw naam en wat u mij meedeelt, zoals de gezochte wagen, uw budget en uw timing.", "Ik gebruik deze gegevens enkel om uw aanvraag te beantwoorden, een intakegesprek te voeren en, als u dat wenst, een opdracht voor te bereiden en uit te voeren. De rechtsgronden zijn uw toestemming en de stappen op uw verzoek vóór het sluiten van een overeenkomst (artikel 6, lid 1, a en b AVG). Werken we samen, dan gelden ook boekhoudkundige en fiscale verplichtingen (artikel 6, lid 1, c)."] },
       { "title": "Bewaartermijn", "text": ["Leidt uw aanvraag niet tot een opdracht, dan verwijder ik ze binnen 12 maanden na ons laatste contact. Werken we samen, dan worden de gegevens die nodig zijn voor boekhouding en fiscaliteit bewaard zolang de wet dat vereist (in de regel tot tien jaar)."] },
-      { "title": "Verwerkers en ontvangers", "text": ["De website wordt gehost door Netlify, Inc., dat ook de formulierinzendingen ontvangt, bewaart en per e-mail aan mij doorstuurt. Netlify kan gegevens in de Verenigde Staten verwerken, met passende waarborgen zoals modelcontractbepalingen. Mijn e-mailprovider verwerkt de berichten die ik ontvang.", "Gegevens worden enkel met anderen gedeeld, zoals een keuringspartner of transporteur, wanneer uw opdracht dat vereist en in overleg met u. Ze worden nooit verkocht."] },
-      { "title": "Cookies en externe diensten", "text": ["Deze website gebruikt geen trackingcookies en geen analytics. De lettertypes worden vanaf deze site geladen. De Spec Builder bewaart uw keuzes in de sessieopslag van uw browser, zodat ze in het formulier geplaatst kunnen worden; die wordt gewist wanneer u het tabblad sluit. De host kan technische gegevens, zoals uw IP-adres, loggen om veiligheidsredenen.", "Volgt u een link naar WhatsApp of Calendly, dan verlaat u deze website en gelden hun eigen privacyverklaringen."] },
+      { "title": "Verwerkers en ontvangers", "text": ["De website wordt gehost via GitHub Pages (GitHub, Inc.), dat technische gegevens, zoals uw IP-adres, ook in de Verenigde Staten kan verwerken. Mijn e-mailprovider en WhatsApp verwerken de berichten die ik ontvang.", "Gegevens worden enkel met anderen gedeeld, zoals een keuringspartner of transporteur, wanneer uw opdracht dat vereist en in overleg met u. Ze worden nooit verkocht."] },
+      { "title": "Cookies en externe diensten", "text": ["Deze website gebruikt geen trackingcookies en geen analytics. De lettertypes worden vanaf deze site geladen. De host kan technische gegevens, zoals uw IP-adres, loggen om veiligheidsredenen.", "Volgt u een link naar WhatsApp of Calendly, dan verlaat u deze website en gelden hun eigen privacyverklaringen."] },
       { "title": "Uw rechten", "text": ["U kunt inzage, verbetering, wissing, beperking of overdracht van uw gegevens vragen, bezwaar maken tegen de verwerking en uw toestemming op elk moment intrekken. Schrijf naar {email}.", "U kunt ook klacht indienen bij de Gegevensbeschermingsautoriteit, Drukpersstraat 35, 1000 Brussel, contact@apd-gba.be."] }
     ]
   },
@@ -352,7 +325,7 @@
     "title": "Wettelijke vermeldingen",
     "details": { "business": "Onderneming", "owner": "Eigenaar en verantwoordelijke uitgever", "address": "Adres", "companyNumber": "Ondernemingsnummer", "email": "E-mail" },
     "sections": [
-      { "title": "Hosting", "text": ["Deze website wordt gehost door Netlify, Inc. (netlify.com)."] },
+      { "title": "Hosting", "text": ["Deze website wordt gehost via GitHub Pages (GitHub, Inc.)."] },
       { "title": "Inhoud en aansprakelijkheid", "text": ["De informatie op deze website is algemeen en indicatief en vormt geen aanbod. Specificaties, ook die in de Spec Builder, kunnen verschillen per bouwjaar en markt. Een opdracht ontstaat pas nadat we die uitdrukkelijk zijn overeengekomen."] },
       { "title": "Intellectuele eigendom en merken", "text": ["Teksten, vormgeving en logo van deze website mogen niet zonder toestemming worden hergebruikt. Merk- en modelnamen behoren toe aan hun respectieve eigenaars en worden enkel gebruikt om wagens te beschrijven. Vic Verhoeven Automotive is niet verbonden aan of erkend door een constructeur."] },
       { "title": "Toepasselijk recht", "text": ["Op het gebruik van deze website is het Belgische recht van toepassing."] }

@@ -2,7 +2,6 @@
 import Base from '../../layouts/Base.astro';
 import PageHead from '../../components/PageHead.astro';
 import Section from '../../components/Section.astro';
-import RequestForm from '../../components/RequestForm.astro';
 import Button from '../../components/Button.astro';
 import site from '../../data/site.json';
 import { useLang, whatsappUrl } from '../../i18n';
@@ -13,22 +12,17 @@ const c = t.contact;
 <Base lang={lang} t={t} page="contact" meta={t.meta.contact}>
   <PageHead label={c.label} title={c.title} intro={c.intro} />
   <Section theme="ivory" still>
-    <div class="contact-grid">
-      <RequestForm lang={lang} t={t} />
-      <aside>
-        <h2>{c.asideTitle}</h2>
-        <div class="aside-block">
-          <Button href={whatsappUrl(t.common.whatsappMessage)} external newTabLabel={t.common.newTab}>{t.common.whatsapp}</Button>
-          {!site.calendlyUrl.startsWith('[') && <Button href={site.calendlyUrl} variant="secondary" external newTabLabel={t.common.newTab}>{t.common.call}</Button>}
-        </div>
-        <div class="aside-block"><span class="label">{c.emailLabel}</span><a href={`mailto:${site.email}`}>{site.email}</a></div>
-        <div class="aside-block"><span class="label">{c.regionLabel}</span>{c.region}</div>
-      </aside>
+    <div class="contact-options">
+      <div class="aside-block">
+        <Button href={`mailto:${site.email}?subject=${encodeURIComponent(c.emailSubject)}`}>{c.emailButton}</Button>
+        <Button href={whatsappUrl(t.common.whatsappMessage)} variant="secondary" external newTabLabel={t.common.newTab}>{t.common.whatsapp}</Button>
+        {!site.calendlyUrl.startsWith('[') && <Button href={site.calendlyUrl} variant="secondary" external newTabLabel={t.common.newTab}>{t.common.call}</Button>}
+      </div>
+      <div class="aside-block"><span class="label">{c.emailLabel}</span><a href={`mailto:${site.email}`}>{site.email}</a></div>
+      <div class="aside-block"><span class="label">{c.regionLabel}</span>{c.region}</div>
     </div>
   </Section>
 </Base>
 <style>
-  .contact-grid { display: grid; gap: 4rem; }
-  @media (min-width: 60rem) { .contact-grid { grid-template-columns: 3fr 2fr; } }
-  aside h2 { font-size: 1.8rem; }
+  .contact-options { max-width: 30rem; }
 </style>

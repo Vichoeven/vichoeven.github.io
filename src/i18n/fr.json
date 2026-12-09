@@ -8,8 +8,7 @@
     "specBuilder": { "title": "Configurateur : décrivez votre voiture | Vic Verhoeven", "description": "Composez la voiture que vous avez en tête : modèle, génération, couleur, options et historique. Envoyez la fiche pour lancer la recherche." },
     "about": { "title": "À propos de Vic Verhoeven | Recherche de voitures", "description": "Une passion de toujours pour l'automobile et une approche méthodique pour trouver exactement la voiture que vous cherchez." },
     "faq": { "title": "Questions fréquentes | Vic Verhoeven Automotive", "description": "Honoraires, pays, délais, expertise, transport et immatriculation : des réponses franches sur la recherche de voitures." },
-    "contact": { "title": "Contact et demande | Vic Verhoeven Automotive", "description": "Dites-moi quelle voiture vous cherchez. Envoyez une demande, un message WhatsApp ou réservez un entretien." },
-    "thanks": { "title": "Merci | Vic Verhoeven Automotive", "description": "Votre demande a bien été reçue." },
+    "contact": { "title": "Contact et demande | Vic Verhoeven Automotive", "description": "Dites-moi quelle voiture vous cherchez. Envoyez un e-mail ou un message WhatsApp." },
     "privacy": { "title": "Politique de confidentialité | Vic Verhoeven Automotive", "description": "Comment Vic Verhoeven Automotive traite vos données personnelles conformément au RGPD." },
     "legal": { "title": "Mentions légales | Vic Verhoeven Automotive", "description": "Coordonnées de l'entreprise et informations juridiques de Vic Verhoeven Automotive." }
   },
@@ -164,7 +163,7 @@
     "title": "Décrivez la voiture que vous avez en tête",
     "intro": "Choisissez un modèle et découvrez son dessin. Ce qui n'est pas proposé peut être saisi librement.",
     "disclaimer": "À titre indicatif uniquement. Les spécifications d'usine varient selon l'année et le marché ; chaque détail est confirmé lors de l'entretien.",
-    "noscript": "Le configurateur nécessite JavaScript. Vous pouvez aussi décrire votre voiture directement dans le formulaire de demande.",
+    "noscript": "Le configurateur nécessite JavaScript. Vous pouvez aussi décrire votre voiture directement par e-mail ou via WhatsApp.",
     "choose": "Choisir…",
     "other": "Autre / non répertorié",
     "otherInput": "Précisez",
@@ -194,7 +193,7 @@
     "empty": "Vos choix apparaîtront ici.",
     "silhouette": "Dessin du modèle choisi dans la couleur choisie",
     "drawingEmpty": "Choisissez un modèle pour voir son dessin",
-    "send": "Envoyer cette fiche",
+    "send": "Envoyer par e-mail",
     "sendWhatsapp": "Envoyer via WhatsApp",
     "reset": "Recommencer",
     "whatsappIntro": "Bonjour Vic, voici la voiture que je cherche :"
@@ -296,37 +295,11 @@
     "label": "Contact",
     "title": "Dites-moi ce que vous cherchez",
     "intro": "Décrivez la voiture aussi précisément ou aussi librement que vous le souhaitez. Je vous réponds personnellement.",
-    "asideTitle": "Vous préférez échanger de vive voix ?",
     "emailLabel": "E-mail",
     "regionLabel": "Région",
     "region": "Boortmeerbeek, Belgique. Flandre, Bruxelles et au-delà.",
-    "form": {
-      "name": "Nom",
-      "email": "E-mail",
-      "phone": "Téléphone",
-      "optional": "facultatif",
-      "phoneHint": "Nécessaire si vous préférez WhatsApp ou le téléphone.",
-      "contactMethod": "Mode de contact préféré",
-      "contactMethods": ["WhatsApp", "Téléphone", "E-mail", "Visioconférence"],
-      "language": "Langue",
-      "car": "Voiture recherchée",
-      "carHint": "Marque, modèle, génération, couleur, options, historique…",
-      "budget": "Fourchette de budget",
-      "budgetOther": "Autre / pas encore défini",
-      "timing": "Calendrier",
-      "timings": ["Dès que possible", "Dans les 3 mois", "Sans urgence"],
-      "message": "Message",
-      "consent": "J'accepte que mes données soient traitées pour donner suite à ma demande, comme décrit dans la",
-      "consentLink": "politique de confidentialité",
-      "honeypot": "Laissez ce champ vide",
-      "submit": "Envoyer la demande"
-    }
-  },
-  "thanks": {
-    "label": "Demande reçue",
-    "title": "Merci.",
-    "text": "Je vous recontacte personnellement dans les 24 heures les jours ouvrables.",
-    "back": "Retour à l'accueil"
+    "emailButton": "Envoyer un e-mail",
+    "emailSubject": "Demande de voiture"
   },
   "footer": {
     "text": "Recherche de sportives et de youngtimers précises dans toute l'Europe, depuis Boortmeerbeek.",
@@ -341,10 +314,10 @@
     "updated": "Dernière mise à jour : décembre 2026",
     "sections": [
       { "title": "Responsable du traitement", "text": ["Vic Verhoeven (Vic Verhoeven Automotive), {address}, numéro d'entreprise {companyNumber}. Questions sur vos données : {email}."] },
-      { "title": "Quelles données et pourquoi", "text": ["Le formulaire de demande recueille votre nom, votre adresse e-mail, votre numéro de téléphone (facultatif), votre mode de contact préféré, la langue, la voiture recherchée, la fourchette de budget, le calendrier, votre message et votre consentement.", "J'utilise ces données uniquement pour répondre à votre demande, mener un entretien et, si vous le souhaitez, préparer et exécuter une mission. Les bases juridiques sont votre consentement et les mesures précontractuelles prises à votre demande (article 6, paragraphe 1, a et b du RGPD). Si nous travaillons ensemble, des obligations comptables et fiscales s'appliquent également (article 6, paragraphe 1, c)."] },
+      { "title": "Quelles données et pourquoi", "text": ["Si vous m'envoyez un e-mail ou un message WhatsApp, je reçois votre adresse e-mail ou votre numéro de téléphone, votre nom et ce que vous m'indiquez, comme la voiture recherchée, votre budget et votre calendrier.", "J'utilise ces données uniquement pour répondre à votre demande, mener un entretien et, si vous le souhaitez, préparer et exécuter une mission. Les bases juridiques sont votre consentement et les mesures précontractuelles prises à votre demande (article 6, paragraphe 1, a et b du RGPD). Si nous travaillons ensemble, des obligations comptables et fiscales s'appliquent également (article 6, paragraphe 1, c)."] },
       { "title": "Durée de conservation", "text": ["Si votre demande ne débouche pas sur une mission, je la supprime dans les 12 mois suivant notre dernier contact. Si nous travaillons ensemble, les données nécessaires à la comptabilité et à la fiscalité sont conservées aussi longtemps que la loi l'exige (en règle générale jusqu'à dix ans)."] },
-      { "title": "Sous-traitants et destinataires", "text": ["Le site est hébergé par Netlify, Inc., qui reçoit et conserve également les formulaires et me les transmet par e-mail. Netlify peut traiter des données aux États-Unis, avec des garanties appropriées telles que des clauses contractuelles types. Mon fournisseur de messagerie traite les messages que je reçois.", "Les données ne sont partagées avec d'autres, comme un partenaire d'expertise ou un transporteur, que si votre mission l'exige et en concertation avec vous. Elles ne sont jamais vendues."] },
-      { "title": "Cookies et services externes", "text": ["Ce site n'utilise ni cookies de suivi ni outils d'analyse. Les polices sont chargées depuis ce site. Le configurateur conserve vos choix dans le stockage de session de votre navigateur afin de les reporter dans le formulaire ; il est effacé à la fermeture de l'onglet. L'hébergeur peut journaliser des données techniques, comme votre adresse IP, pour des raisons de sécurité.", "Si vous suivez un lien vers WhatsApp ou Calendly, vous quittez ce site et leurs propres politiques de confidentialité s'appliquent."] },
+      { "title": "Sous-traitants et destinataires", "text": ["Le site est hébergé via GitHub Pages (GitHub, Inc.), qui peut traiter des données techniques, comme votre adresse IP, y compris aux États-Unis. Mon fournisseur de messagerie et WhatsApp traitent les messages que je reçois.", "Les données ne sont partagées avec d'autres, comme un partenaire d'expertise ou un transporteur, que si votre mission l'exige et en concertation avec vous. Elles ne sont jamais vendues."] },
+      { "title": "Cookies et services externes", "text": ["Ce site n'utilise ni cookies de suivi ni outils d'analyse. Les polices sont chargées depuis ce site. L'hébergeur peut journaliser des données techniques, comme votre adresse IP, pour des raisons de sécurité.", "Si vous suivez un lien vers WhatsApp ou Calendly, vous quittez ce site et leurs propres politiques de confidentialité s'appliquent."] },
       { "title": "Vos droits", "text": ["Vous pouvez demander l'accès, la rectification, l'effacement, la limitation ou la portabilité de vos données, vous opposer au traitement et retirer votre consentement à tout moment. Écrivez à {email}.", "Vous pouvez aussi introduire une réclamation auprès de l'Autorité de protection des données, rue de la Presse 35, 1000 Bruxelles, contact@apd-gba.be."] }
     ]
   },
@@ -352,7 +325,7 @@
     "title": "Mentions légales",
     "details": { "business": "Entreprise", "owner": "Titulaire et éditeur responsable", "address": "Adresse", "companyNumber": "Numéro d'entreprise", "email": "E-mail" },
     "sections": [
-      { "title": "Hébergement", "text": ["Ce site est hébergé par Netlify, Inc. (netlify.com)."] },
+      { "title": "Hébergement", "text": ["Ce site est hébergé via GitHub Pages (GitHub, Inc.)."] },
       { "title": "Contenu et responsabilité", "text": ["Les informations de ce site sont générales et indicatives et ne constituent pas une offre. Les spécifications, y compris celles du configurateur, peuvent varier selon l'année et le marché. Une mission n'existe qu'après un accord exprès entre nous."] },
       { "title": "Propriété intellectuelle et marques", "text": ["Les textes, la présentation et le logo de ce site ne peuvent être réutilisés sans autorisation. Les noms de marques et de modèles appartiennent à leurs propriétaires respectifs et servent uniquement à décrire des voitures. Vic Verhoeven Automotive n'est ni affilié à un constructeur ni approuvé par celui-ci."] },
       { "title": "Droit applicable", "text": ["Le droit belge s'applique à l'utilisation de ce site."] }

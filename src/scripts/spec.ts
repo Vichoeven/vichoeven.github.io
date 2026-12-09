@@ -1,4 +1,4 @@
-// Pure Spec Builder logic, shared by the builder, the request form and scripts/check.mjs.
+// Pure Spec Builder logic, shared by the builder and scripts/check.mjs.
 export const OTHER = '__other';
 
 export type Engine = string | { name: string; bodies?: string[]; gearboxes?: string[] };
@@ -21,17 +21,3 @@ export function gearboxesFor(gen: Generation, engine: string) {
 
 export const specText = (rows: [string, string][]) =>
   rows.filter(([, value]) => value).map(([label, value]) => `${label}: ${value}`).join('\n');
-
-// The spec travels from the builder to the form in sessionStorage: no cookies, gone when the tab closes.
-const KEY = 'vv-spec';
-export interface SavedSpec { text: string; budget: number | null }
-
-export function saveSpec(spec: SavedSpec) {
-  try { sessionStorage.setItem(KEY, JSON.stringify(spec)); } catch { /* storage blocked */ }
-}
-export function readSpec(): SavedSpec | null {
-  try { return JSON.parse(sessionStorage.getItem(KEY) ?? 'null'); } catch { return null; }
-}
-export function clearSpec() {
-  try { sessionStorage.removeItem(KEY); } catch { /* storage blocked */ }
-}

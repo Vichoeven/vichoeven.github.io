@@ -9,7 +9,7 @@ const { lang, t } = Astro.props;
 const s = t.specBuilder;
 const terms = t.terms as Record<string, string>;
 const levels = ['make', 'model', 'generation', 'body', 'engine', 'gearbox'] as const;
-const data = { s, terms, whatsapp: site.whatsapp };
+const data = { s: { ...s, emailSubject: t.contact.emailSubject }, terms, whatsapp: site.whatsapp, email: site.email };
 ---
 <noscript><p>{s.noscript} <a href={path(lang, 'contact')}>{t.common.request}</a></p></noscript>
 {site.showCarDrawings && <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs set:html={CAR_DEFS} /></svg>}
@@ -83,7 +83,7 @@ const data = { s, terms, whatsapp: site.whatsapp };
       <p class="muted" id="sb-empty">{s.empty}</p>
       <dl id="sb-summary"></dl>
       <div class="sheet-actions">
-        <a class="btn btn-primary" id="sb-send" href={path(lang, 'contact')}>{s.send}</a>
+        <a class="btn btn-primary" id="sb-send" href={`mailto:${site.email}`}>{s.send}</a>
         <a class="btn btn-secondary" id="sb-whatsapp" href={`https://wa.me/${site.whatsapp}`} target="_blank" rel="noopener">{s.sendWhatsapp}<span class="sr-only"> ({t.common.newTab})</span></a>
         <button class="reset" id="sb-reset" type="button">{s.reset}</button>
       </div>

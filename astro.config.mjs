@@ -7,7 +7,7 @@ if (open.length) console.warn(`\n⚠ Still to fill in (src/data/site.json): ${op
 if (site.showPhotoPlaceholders) console.warn('⚠ Empty photo slots are visible (showPhotoPlaceholders in src/data/site.json)\n');
 
 export default defineConfig({
-  // Falls back to the Netlify URL until the domain is filled in.
+  // Falls back to the URL env var (set in scripts/deploy.sh) until the domain is filled in.
   site: filled(site.domain) ? `https://${site.domain}` : process.env.URL || 'https://example.com',
   trailingSlash: 'always',
   compressHTML: true,

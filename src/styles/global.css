@@ -201,7 +201,6 @@ input[type='checkbox'], input[type='radio'] { width: 1.15rem; height: 1.15rem; a
 .check input { margin-top: 0.3rem; }
 .two { display: grid; gap: 1.25rem; }
 @media (min-width: 36rem) { .two { grid-template-columns: 1fr 1fr; } }
-.honeypot { position: absolute; left: -9999px; }
 .aside-block { border-top: 1px solid var(--line); padding-block: 1.5rem; }
 .aside-block .btn { width: 100%; margin-bottom: 0.75rem; }
 
