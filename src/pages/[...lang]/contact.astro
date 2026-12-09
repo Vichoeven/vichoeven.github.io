@@ -19,7 +19,7 @@ const c = t.contact;
         <h2>{c.asideTitle}</h2>
         <div class="aside-block">
           <Button href={whatsappUrl(t.common.whatsappMessage)} external newTabLabel={t.common.newTab}>{t.common.whatsapp}</Button>
-          <Button href={site.calendlyUrl} variant="secondary" external newTabLabel={t.common.newTab}>{t.common.call}</Button>
+          {!site.calendlyUrl.startsWith('[') && <Button href={site.calendlyUrl} variant="secondary" external newTabLabel={t.common.newTab}>{t.common.call}</Button>}
         </div>
         <div class="aside-block"><span class="label">{c.emailLabel}</span><a href={`mailto:${site.email}`}>{site.email}</a></div>
         <div class="aside-block"><span class="label">{c.regionLabel}</span>{c.region}</div>

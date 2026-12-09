@@ -27,7 +27,7 @@ const links = [
         <ul>
           <li><a href={`mailto:${site.email}`}>{site.email}</a></li>
           <li><a href={whatsappUrl(t.common.whatsappMessage)} target="_blank" rel="noopener">WhatsApp<span class="sr-only"> ({t.common.newTab})</span></a></li>
-          <li><a href={site.calendlyUrl} target="_blank" rel="noopener">{t.common.call}<span class="sr-only"> ({t.common.newTab})</span></a></li>
+          {!site.calendlyUrl.startsWith('[') && <li><a href={site.calendlyUrl} target="_blank" rel="noopener">{t.common.call}<span class="sr-only"> ({t.common.newTab})</span></a></li>}
           <li class="muted">{t.contact.region}</li>
         </ul>
         <LanguageSwitcher lang={lang} t={t} page={page} />

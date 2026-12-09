@@ -11,6 +11,6 @@ const { lang, t } = Astro.props;
   <div class="actions">
     <Button href={path(lang, 'contact')}>{t.common.request}</Button>
     <Button href={whatsappUrl(t.common.whatsappMessage)} variant="secondary" external newTabLabel={t.common.newTab}>{t.common.whatsapp}</Button>
-    <Button href={site.calendlyUrl} variant="secondary" external newTabLabel={t.common.newTab}>{t.common.call}</Button>
+    {!site.calendlyUrl.startsWith('[') && <Button href={site.calendlyUrl} variant="secondary" external newTabLabel={t.common.newTab}>{t.common.call}</Button>}
   </div>
 </Section>
