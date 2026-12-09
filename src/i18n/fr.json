@@ -260,7 +260,7 @@
   "about": {
     "label": "À propos",
     "title": "Vic Verhoeven",
-    "lead": "Établi à Boortmeerbeek, actif en Flandre, à Bruxelles et au-delà.",
+    "lead": "Établi à Boortmeerbeek, au service de clients dans toute la Belgique, avec une recherche dans toute l'Europe.",
     "portraitAlt": "Portrait de Vic Verhoeven",
     "story": [
       "J'ai d'abord travaillé dans le secteur financier, où les détails comptent. J'apporte aujourd'hui la même attention à la recherche de la voiture exacte que veulent mes clients.",
@@ -273,7 +273,7 @@
       { "title": "Discrétion", "text": "Votre recherche, votre budget et votre nom sont traités avec soin." },
       { "title": "Franchise", "text": "Si la bonne voiture n'est pas encore là, je vous le dis et je continue à chercher." }
     ],
-    "region": { "label": "Région", "title": "Ancrage belge, recherche européenne", "text": "Établi à Boortmeerbeek, je travaille avec des clients en Flandre, à Bruxelles et au-delà. Les voitures proviennent principalement d'Allemagne, des Pays-Bas et du reste de l'Europe." }
+    "region": { "label": "Région", "title": "Ancrage belge, recherche européenne", "text": "Établi à Boortmeerbeek, je travaille avec des clients dans toute la Belgique. Je cherche d'abord en Belgique, puis en Allemagne, aux Pays-Bas et dans le reste de l'Europe." }
   },
   "faq": {
     "label": "FAQ",
@@ -281,13 +281,13 @@
     "items": [
       { "q": "Combien coûte le service ?", "a": "Les honoraires dépendent de la recherche. Nous en parlons lors de l'entretien et vous n'êtes tenu à rien avant que nous ne nous soyons mis d'accord." },
       { "q": "Quelles voitures recherchez-vous ?", "a": "Des sportives précises, des youngtimers et des voitures performantes de collection, de la Porsche à refroidissement par air aux modèles récents avec des options particulières. Le service ne s'adresse pas à la recherche d'une occasion ordinaire à petit budget." },
-      { "q": "Dans quels pays cherchez-vous ?", "a": "Principalement en Allemagne et aux Pays-Bas, et plus largement en Europe lorsque le cahier des charges l'exige." },
+      { "q": "Dans quels pays cherchez-vous ?", "a": "D'abord en Belgique, puis principalement en Allemagne et aux Pays-Bas, et plus largement en Europe lorsque le cahier des charges l'exige." },
       { "q": "Combien de temps dure une recherche ?", "a": "Cela dépend de la rareté de vos critères et du marché du moment. Certaines recherches prennent quelques semaines, d'autres plusieurs mois. Je ne peux pas promettre de date, mais je vous tiens informé." },
       { "q": "Est-ce à vous que j'achète la voiture ?", "a": "Non. Vous achetez directement au vendeur. Vous ne me versez que des honoraires pour le travail de recherche." },
       { "q": "Qui réalise l'expertise ?", "a": "Un partenaire d'expertise indépendant et de confiance. Je coordonne le rendez-vous et parcours le rapport avec vous." },
       { "q": "Pouvez-vous organiser le transport et l'immatriculation ?", "a": "Oui, sur demande : une aide pour le transport par porte-voitures et pour l'immatriculation en Belgique." },
       { "q": "Et si la voiture ne correspond pas à ce qui était promis ?", "a": "La sélection, la vérification de l'historique et une expertise réduisent fortement ce risque, mais personne ne peut exclure tout vice caché. Si une voiture ne correspond pas à sa description avant l'achat, nous renégocions ou nous renonçons. Après l'achat, vos droits s'exercent envers le vendeur, selon le droit applicable et votre contrat de vente ; je vous aide dans les échanges." },
-      { "q": "Travaillez-vous aussi pour des clients hors de Belgique ?", "a": "C'est possible. Nous l'examinons lors de l'entretien. Notez que l'aide à l'immatriculation concerne la Belgique." },
+      { "q": "Gérez-vous aussi l'importation et travaillez-vous pour des clients hors de Belgique ?", "a": "Oui. Beaucoup de voitures que je trouve se trouvent à l'étranger, et je vous aide pour l'importation en Belgique : transport et immatriculation belge, sur demande. Pour les clients hors de Belgique, nous examinons les possibilités lors de l'entretien. Notez que l'aide à l'immatriculation concerne la Belgique." },
       { "q": "De quoi avez-vous besoin pour commencer ?", "a": "Une première idée de la voiture, votre fourchette de budget et votre calendrier. Le configurateur est un moyen pratique de les réunir, mais un court message suffit." }
     ]
   },
@@ -297,7 +297,7 @@
     "intro": "Décrivez la voiture aussi précisément ou aussi librement que vous le souhaitez. Je vous réponds personnellement.",
     "emailLabel": "E-mail",
     "regionLabel": "Région",
-    "region": "Boortmeerbeek, Belgique. Flandre, Bruxelles et au-delà.",
+    "region": "Boortmeerbeek, Belgique. Clients dans toute la Belgique, recherche dans toute l'Europe.",
     "emailButton": "Envoyer un e-mail",
     "emailSubject": "Demande de voiture"
   },

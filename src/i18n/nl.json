@@ -260,7 +260,7 @@
   "about": {
     "label": "Over Vic",
     "title": "Vic Verhoeven",
-    "lead": "Gevestigd in Boortmeerbeek, actief in Vlaanderen, Brussel en daarbuiten.",
+    "lead": "Gevestigd in Boortmeerbeek, voor klanten in heel België en met een zoektocht in heel Europa.",
     "portraitAlt": "Portret van Vic Verhoeven",
     "story": [
       "Ik werkte eerst in de financiële sector, waar details tellen. Diezelfde aandacht gebruik ik nu om precies de wagen te vinden die mijn klanten zoeken.",
@@ -273,7 +273,7 @@
       { "title": "Discretie", "text": "Uw zoektocht, uw budget en uw naam worden met zorg behandeld." },
       { "title": "Eerlijkheid", "text": "Is de juiste wagen er nog niet, dan zeg ik u dat en zoek ik verder." }
     ],
-    "region": { "label": "Regio", "title": "Belgische basis, Europese zoektocht", "text": "Ik ben gevestigd in Boortmeerbeek en werk voor klanten in Vlaanderen, Brussel en daarbuiten. Wagens zoek ik vooral in Duitsland, Nederland en de rest van Europa." }
+    "region": { "label": "Regio", "title": "Belgische basis, Europese zoektocht", "text": "Ik ben gevestigd in Boortmeerbeek en werk voor klanten in heel België. Ik zoek eerst in België, daarna in Duitsland, Nederland en de rest van Europa." }
   },
   "faq": {
     "label": "FAQ",
@@ -281,13 +281,13 @@
     "items": [
       { "q": "Wat kost de dienstverlening?", "a": "De vergoeding hangt af van de zoektocht. We bespreken ze tijdens de intake, en u bent tot niets verplicht vóór we tot een akkoord komen." },
       { "q": "Welke wagens zoekt u?", "a": "Specifieke sportwagens, youngtimers en verzamelwaardige performancewagens, van luchtgekoelde Porsches tot recente modellen met welbepaalde opties. De dienst richt zich niet op doordeweekse budgettweedehandswagens." },
-      { "q": "In welke landen zoekt u?", "a": "Vooral in Duitsland en Nederland, en verder in Europa wanneer de specificatie daarom vraagt." },
+      { "q": "In welke landen zoekt u?", "a": "Eerst in België, daarna vooral in Duitsland en Nederland, en verder in Europa wanneer de specificatie daarom vraagt." },
       { "q": "Hoelang duurt een zoektocht?", "a": "Dat hangt af van hoe zeldzaam uw specificatie is en van de markt op dat moment. Sommige zoektochten duren enkele weken, andere meerdere maanden. Een datum kan ik niet beloven, maar ik hou u op de hoogte." },
       { "q": "Koop ik de wagen bij u?", "a": "Nee. U koopt rechtstreeks bij de verkoper. Aan mij betaalt u enkel een vergoeding voor het sourcingwerk." },
       { "q": "Wie voert de keuring uit?", "a": "Een vertrouwde onafhankelijke keuringspartner. Ik coördineer de afspraak en overloop het verslag met u." },
       { "q": "Kunt u transport en inschrijving regelen?", "a": "Ja, op aanvraag: hulp bij transport per autotransporter en bij de Belgische inschrijving." },
       { "q": "Wat als de wagen niet blijkt te zijn wat beloofd werd?", "a": "Screening, controle van de historiek en een keuring beperken dat risico aanzienlijk, maar niemand kan elk verborgen gebrek uitsluiten. Stemt een wagen vóór de aankoop niet overeen met de beschrijving, dan heronderhandelen we of haken we af. Na de aankoop gelden uw rechten tegenover de verkoper, volgens het toepasselijke recht en uw koopovereenkomst; ik help u met de communicatie." },
-      { "q": "Werkt u ook voor klanten buiten België?", "a": "Dat kan. We bekijken het tijdens de intake. Houd er rekening mee dat de hulp bij inschrijving op België gericht is." },
+      { "q": "Doet u ook import en werkt u voor klanten buiten België?", "a": "Ja. Veel wagens die ik vind staan in het buitenland, en ik help bij de invoer naar België: transport en Belgische inschrijving, op aanvraag. Voor klanten buiten België bekijken we de mogelijkheden tijdens de intake. Houd er rekening mee dat de hulp bij inschrijving op België gericht is." },
       { "q": "Wat hebt u van mij nodig om te starten?", "a": "Een eerste idee van de wagen, uw budgetklasse en uw timing. De Spec Builder is een handige manier om dat samen te brengen, maar een kort bericht volstaat." }
     ]
   },
@@ -297,7 +297,7 @@
     "intro": "Beschrijf de wagen zo precies of zo ruim als u wilt. Ik antwoord u persoonlijk.",
     "emailLabel": "E-mail",
     "regionLabel": "Regio",
-    "region": "Boortmeerbeek, België. Vlaanderen, Brussel en daarbuiten.",
+    "region": "Boortmeerbeek, België. Klanten in heel België, zoektocht in heel Europa.",
     "emailButton": "Stuur een e-mail",
     "emailSubject": "Aanvraag wagen"
   },
