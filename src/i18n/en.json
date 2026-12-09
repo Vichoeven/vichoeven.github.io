@@ -202,7 +202,7 @@
   "about": {
     "label": "About",
     "title": "Vic Verhoeven",
-    "lead": "Based in Boortmeerbeek, serving clients across Belgium and sourcing across Europe.",
+    "lead": "Based in Boortmeerbeek, sourcing cars across Europe for clients in Belgium and abroad.",
     "portraitAlt": "Portrait of Vic Verhoeven",
     "story": [
       "I first worked in the financial sector, where details matter. I now bring that same attention to finding the exact car my clients are looking for.",
@@ -215,7 +215,7 @@
       { "title": "Discretion", "text": "Your search, your budget and your name are treated with care." },
       { "title": "Honesty", "text": "If the right car isn't out there yet, I'll tell you and keep looking." }
     ],
-    "region": { "label": "Region", "title": "Belgian base, European search", "text": "I am based in Boortmeerbeek and work with clients across Belgium. I search first in Belgium, then in Germany, the Netherlands and the rest of Europe." }
+    "region": { "label": "Region", "title": "Belgian base, European search", "text": "I am based in Boortmeerbeek and work for clients in Belgium and abroad. I search first in Belgium, then in Germany, the Netherlands and the rest of Europe." }
   },
   "faq": {
     "label": "FAQ",
@@ -229,7 +229,7 @@
       { "q": "Who carries out the inspection?", "a": "A trusted independent inspection partner. I coordinate the appointment and go through the report with you." },
       { "q": "Can you arrange transport and registration?", "a": "Yes, on request: help with transport by car transporter and with Belgian registration." },
       { "q": "What if the car turns out not to be what was promised?", "a": "Screening, history checks and an inspection reduce that risk considerably, but no one can rule out every hidden defect. If a car does not match its description before the purchase, we renegotiate or walk away. After the purchase, your rights are towards the seller under the applicable law and your purchase agreement; I will help you with the communication." },
-      { "q": "Do you also handle imports and work for clients outside Belgium?", "a": "Yes. Many of the cars I find are abroad, and I help with the import into Belgium: transport and Belgian registration, on request. For clients outside Belgium we look at the options during the intake. Please note that registration support is focused on Belgium." },
+      { "q": "Do you also handle imports and work for clients outside Belgium?", "a": "Yes. Many of the cars I find are abroad, and I help with the import into Belgium: transport and Belgian registration, on request. I also source for clients outside Belgium. Please note that registration support is focused on Belgium." },
       { "q": "What do you need from me to start?", "a": "A first idea of the car, your budget range and your timing. The Spec Builder is a convenient way to put that together, but a short message is enough." }
     ]
   },
@@ -239,7 +239,7 @@
     "intro": "Describe the car as precisely or as loosely as you like. I reply personally.",
     "emailLabel": "Email",
     "regionLabel": "Region",
-    "region": "Boortmeerbeek, Belgium. Clients across Belgium, sourcing across Europe.",
+    "region": "Boortmeerbeek, Belgium. Clients in Belgium and abroad, sourcing across Europe.",
     "emailButton": "Send an email",
     "emailSubject": "Car request"
   },
