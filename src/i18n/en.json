@@ -85,7 +85,7 @@
   "services": {
     "label": "Services",
     "title": "Searching is the craft",
-    "intro": "Build your specification step by step. Anything not listed can be typed in.",
+    "intro": "I find the car for you and, if you wish, also help with the inspection, transport and registration.",
     "headings": { "what": "What it is", "get": "What you get", "how": "How it works", "who": "For whom" },
     "items": [
       {
@@ -161,7 +161,7 @@
   "specBuilder": {
     "label": "Spec Builder",
     "title": "Describe the car you have in mind",
-    "intro": "Choose a model and watch its drawing take shape. Anything not listed can be typed in.",
+    "intro": "Build your specification step by step. Anything not listed can be typed in.",
     "disclaimer": "Indicative only. Factory specifications vary by year and market; I confirm every detail during your intake.",
     "noscript": "The Spec Builder needs JavaScript. You can also describe your car directly by email or on WhatsApp.",
     "choose": "Choose…",

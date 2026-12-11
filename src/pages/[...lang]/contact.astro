@@ -3,6 +3,7 @@ import Base from '../../layouts/Base.astro';
 import PageHead from '../../components/PageHead.astro';
 import Section from '../../components/Section.astro';
 import Button from '../../components/Button.astro';
+import Photo from '../../components/Photo.astro';
 import site from '../../data/site.json';
 import { useLang, whatsappUrl } from '../../i18n';
 export { getStaticPaths } from '../../i18n';
@@ -12,14 +13,17 @@ const c = t.contact;
 <Base lang={lang} t={t} page="contact" meta={t.meta.contact}>
   <PageHead label={c.label} title={c.title} intro={c.intro} />
   <Section theme="ivory" still>
-    <div class="contact-options">
-      <div class="aside-block">
-        <Button href={`mailto:${site.email}?subject=${encodeURIComponent(c.emailSubject)}`}>{c.emailButton}</Button>
-        <Button href={whatsappUrl(t.common.whatsappMessage)} variant="secondary" external newTabLabel={t.common.newTab}>{t.common.whatsapp}</Button>
-        {!site.calendlyUrl.startsWith('[') && <Button href={site.calendlyUrl} variant="secondary" external newTabLabel={t.common.newTab}>{t.common.call}</Button>}
+    <div class="split">
+      <div class="contact-options">
+        <div class="aside-block">
+          <Button href={`mailto:${site.email}?subject=${encodeURIComponent(c.emailSubject)}`}>{c.emailButton}</Button>
+          <Button href={whatsappUrl(t.common.whatsappMessage)} variant="secondary" external newTabLabel={t.common.newTab}>{t.common.whatsapp}</Button>
+          {!site.calendlyUrl.startsWith('[') && <Button href={site.calendlyUrl} variant="secondary" external newTabLabel={t.common.newTab}>{t.common.call}</Button>}
+        </div>
+        <div class="aside-block"><span class="label">{c.emailLabel}</span><a href={`mailto:${site.email}`}>{site.email}</a></div>
+        <div class="aside-block"><span class="label">{c.regionLabel}</span>{c.region}</div>
       </div>
-      <div class="aside-block"><span class="label">{c.emailLabel}</span><a href={`mailto:${site.email}`}>{site.email}</a></div>
-      <div class="aside-block"><span class="label">{c.regionLabel}</span>{c.region}</div>
+      <Photo name="portrait" alt={t.about.portraitAlt} />
     </div>
   </Section>
 </Base>

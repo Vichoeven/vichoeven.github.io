@@ -85,7 +85,7 @@
   "services": {
     "label": "Diensten",
     "title": "Zoeken is het vak",
-    "intro": "Stel uw specificatie stap voor stap samen. Wat niet in de lijst staat, kunt u zelf invullen.",
+    "intro": "Ik zoek de wagen voor u, en help wanneer u dat wenst ook met de keuring, het transport en de inschrijving.",
     "headings": { "what": "Wat het is", "get": "Wat u krijgt", "how": "Hoe het verloopt", "who": "Voor wie" },
     "items": [
       {
@@ -161,7 +161,7 @@
   "specBuilder": {
     "label": "Spec Builder",
     "title": "Beschrijf de wagen die u voor ogen hebt",
-    "intro": "Kies een model en bekijk meteen de tekening. Wat niet in de lijst staat, kunt u zelf invullen.",
+    "intro": "Stel uw specificatie stap voor stap samen. Wat niet in de lijst staat, kunt u zelf invullen.",
     "disclaimer": "Louter indicatief. Fabrieksspecificaties verschillen per bouwjaar en markt; ik bevestig elk detail tijdens uw intake.",
     "noscript": "De Spec Builder heeft JavaScript nodig. U kunt uw wagen ook rechtstreeks per e-mail of via WhatsApp beschrijven.",
     "choose": "Kies…",

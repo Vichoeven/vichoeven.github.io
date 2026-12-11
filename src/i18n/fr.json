@@ -85,7 +85,7 @@
   "services": {
     "label": "Services",
     "title": "La recherche est un métier",
-    "intro": "Composez votre spécification étape par étape. Ce qui n'est pas proposé peut être saisi librement.",
+    "intro": "Je cherche la voiture pour vous et, si vous le souhaitez, je vous aide aussi pour l'expertise, le transport et l'immatriculation.",
     "headings": { "what": "De quoi il s'agit", "get": "Ce que vous recevez", "how": "Comment cela se déroule", "who": "Pour qui" },
     "items": [
       {
@@ -161,7 +161,7 @@
   "specBuilder": {
     "label": "Configurateur",
     "title": "Décrivez la voiture que vous avez en tête",
-    "intro": "Choisissez un modèle et découvrez son dessin. Ce qui n'est pas proposé peut être saisi librement.",
+    "intro": "Composez votre spécification étape par étape. Ce qui n'est pas proposé peut être saisi librement.",
     "disclaimer": "À titre indicatif uniquement. Les spécifications d'usine varient selon l'année et le marché ; chaque détail est confirmé lors de l'entretien.",
     "noscript": "Le configurateur nécessite JavaScript. Vous pouvez aussi décrire votre voiture directement par e-mail ou via WhatsApp.",
     "choose": "Choisir…",

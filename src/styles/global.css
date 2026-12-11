@@ -110,11 +110,11 @@ a:hover { color: var(--accent); }
 /* ---------- Header ---------- */
 .header { position: sticky; top: 0; z-index: 20; border-bottom: 1px solid var(--line); }
 .topbar { display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding-block: 0.15rem; border-bottom: 1px solid rgb(140 135 124 / 0.2); }
-.mainbar { display: grid; grid-template-columns: 1fr minmax(0, max-content) auto; align-items: center; gap: 0.75rem; padding-block: 0.7rem; }
+.mainbar { display: grid; grid-template-columns: 1fr minmax(0, max-content) auto; align-items: center; gap: 0.5rem; padding-block: 0.5rem; }
 .logo { display: block; justify-self: start; color: var(--ivory); line-height: 0; }
 .logo:hover { color: var(--champagne); }
-.logo svg { width: clamp(7rem, 32vw, 12.5rem); height: auto; }
-.header .btn { min-height: 2.75rem; padding: 0.4rem 0.6rem; font-size: 0.68rem; letter-spacing: 0.08em; max-width: 9rem; }
+.logo svg { width: clamp(6.75rem, 28vw, 12.5rem); height: auto; }
+.header .btn { min-height: 2.75rem; padding: 0.4rem 0.5rem; font-size: 0.68rem; letter-spacing: 0.04em; }
 .icon-link { display: grid; place-items: center; width: 2.75rem; height: 2.75rem; color: var(--champagne); }
 .menu-btn { display: none; width: 2.75rem; height: 2.75rem; padding: 0; background: none; border: 1px solid var(--line); color: var(--ivory); cursor: pointer; }
 .nav { order: 1; grid-column: 1 / -1; }
@@ -122,6 +122,9 @@ a:hover { color: var(--accent); }
 .nav a { display: block; padding: 0.7rem 0; text-decoration: none; font-size: 0.9rem; }
 .nav a[aria-current='page'] { color: var(--champagne); }
 @media (max-width: 74.99rem) {
+  /* The language row scrolls away; only the logo row stays on screen. It returns for keyboard focus. */
+  .header { top: calc(-3.05rem - 1px); }
+  .header:has(.topbar :focus-visible) { top: 0; }
   .js .menu-btn { display: grid; place-items: center; }
   .js .nav:not(.open) { display: none; }
   .nav:not(.open) { margin-top: -0.75rem; }
@@ -134,7 +137,7 @@ a:hover { color: var(--accent); }
   .logo { margin-right: auto; }
   .nav { order: 0; }
   .nav ul { display: flex; gap: 1.5rem; }
-  .header .btn { max-width: none; padding-inline: 1.25rem; }
+  .header .btn { padding-inline: 1.25rem; letter-spacing: 0.08em; }
 }
 .langs { display: flex; list-style: none; margin: 0; padding: 0; }
 .langs li + li::before { content: '·'; color: var(--stone); }
