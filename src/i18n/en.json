@@ -60,9 +60,9 @@
     "servicesIntro": { "label": "Services", "title": "One search, handled with care", "link": "All services" },
     "processIntro": { "label": "How it works", "title": "Five steps, no surprises", "link": "The process in detail" },
     "examples": {
-      "label": "Examples of what we source",
-      "title": "The kind of search we take on",
-      "more": "We also search for",
+      "label": "Examples of what I source",
+      "title": "The kind of search I take on",
+      "more": "I also search for",
       "note": "These are examples of searches, not cars that are in stock or have been sold.",
       "items": [
         { "title": "Air-cooled Porsche 911", "text": "From the early cars to the 993, where condition and documentation matter most." },
@@ -93,7 +93,7 @@
         "label": "Core service",
         "name": "Car Sourcing",
         "summary": "I search, screen and select cars to your specification, check their history, deal with the seller, negotiate and guide you up to the purchase.",
-        "what": "A personal search for one specific car: yours. We define the specification together, after which I look across Europe, filter critically and only present what deserves your attention. You buy directly from the seller; I work for you on a fee basis.",
+        "what": "A personal search for one specific car: yours. I define the specification with you, after which I look across Europe, filter critically and only present what deserves your attention. You buy directly from the seller; I work for you on a fee basis.",
         "get": [
           "A written specification: generation, colour, options, mileage, history and budget",
           "A market scan across Europe, including less obvious channels",
@@ -102,10 +102,10 @@
           "Guidance up to and including the purchase"
         ],
         "how": [
-          "We define your specification and budget in an intake conversation",
+          "I define your specification and budget with you in an intake conversation",
           "I scan the market and screen candidates, including their available history",
           "I put questions to sellers and request documents and additional photos",
-          "You receive a shortlist and decide which car we pursue",
+          "You receive a shortlist and decide which car I pursue",
           "I arrange an inspection, negotiate and guide the purchase"
         ],
         "who": "For enthusiasts and busy professionals who want a particular car and would rather not spend their evenings on listings, phone calls and sellers they cannot assess."
@@ -124,7 +124,7 @@
         "how": [
           "You send me the listing and what you already know",
           "I agree the inspection with the partner and the seller",
-          "You receive the report, and we discuss it together"
+          "You receive the report, and I go through it with you"
         ],
         "who": "For buyers who have already found their car and want certainty about what they are actually looking at."
       },
@@ -140,7 +140,7 @@
         ],
         "how": [
           "Tell me during the intake or after the purchase that you would like support",
-          "We agree what you handle yourself and what I help with"
+          "I agree with you what you handle yourself and what I help with"
         ],
         "who": "For clients buying abroad who want the final stretch to be uncomplicated."
       }
@@ -151,10 +151,10 @@
     "title": "From first conversation to delivery",
     "intro": "A clear sequence, so you always know where your search stands.",
     "steps": [
-      { "title": "Intake conversation", "text": "A call or a meeting in which we define your exact specification and budget.", "detail": "By video call or in person. We also discuss what is essential, what is negotiable and how the fee works." },
+      { "title": "Intake conversation", "text": "A call or a meeting in which I define your exact specification and budget with you.", "detail": "By video call or in person. I also go over what is essential, what is negotiable and how the fee works." },
       { "title": "Search", "text": "A market scan across Europe, including the less obvious channels.", "detail": "Mainly Germany, the Netherlands and the rest of Europe: dealers, specialists, private sellers and networks." },
       { "title": "Selection", "text": "A shortlist with a detailed analysis per car.", "detail": "History, condition and asking price compared with the market, with the open questions stated plainly." },
-      { "title": "Inspection & negotiation", "text": "An independent inspection, followed by negotiation with the seller.", "detail": "The findings determine whether we continue, renegotiate or walk away." },
+      { "title": "Inspection & negotiation", "text": "An independent inspection, followed by negotiation with the seller.", "detail": "The findings determine whether I continue, renegotiate or walk away." },
       { "title": "Purchase & delivery", "text": "Guidance with the purchase; transport and registration on request.", "detail": "You buy directly from the seller. I stay at your side until the car is yours." }
     ]
   },
@@ -162,7 +162,7 @@
     "label": "Spec Builder",
     "title": "Describe the car you have in mind",
     "intro": "Choose a model and watch its drawing take shape. Anything not listed can be typed in.",
-    "disclaimer": "Indicative only. Factory specifications vary by year and market; we confirm every detail during your intake.",
+    "disclaimer": "Indicative only. Factory specifications vary by year and market; I confirm every detail during your intake.",
     "noscript": "The Spec Builder needs JavaScript. You can also describe your car directly by email or on WhatsApp.",
     "choose": "Choose…",
     "other": "Other / not listed",
@@ -221,14 +221,14 @@
     "label": "FAQ",
     "title": "Good questions to ask",
     "items": [
-      { "q": "What does the service cost?", "a": "The fee depends on the search. We discuss it during the intake, and you have no obligations before we reach an agreement." },
+      { "q": "What does the service cost?", "a": "The fee depends on the search. I discuss it with you during the intake, and you have no obligations until you agree to it." },
       { "q": "Which cars do you source?", "a": "Specific sports cars, youngtimers and collectible performance cars, from air-cooled Porsche to recent models with particular options. The service is not aimed at general budget used cars." },
       { "q": "Which countries do you search in?", "a": "Belgium first, then mainly Germany and the Netherlands, and further across Europe when the specification calls for it." },
       { "q": "How long does a search take?", "a": "That depends on how rare your specification is and on the market at that moment. Some searches take weeks, others several months. I cannot promise a date, but I will keep you informed." },
       { "q": "Do I buy the car from you?", "a": "No. You buy directly from the seller. You only pay a fee to me for the sourcing work." },
       { "q": "Who carries out the inspection?", "a": "A trusted independent inspection partner. I coordinate the appointment and go through the report with you." },
       { "q": "Can you arrange transport and registration?", "a": "Yes, on request: help with transport by car transporter and with Belgian registration." },
-      { "q": "What if the car turns out not to be what was promised?", "a": "Screening, history checks and an inspection reduce that risk considerably, but no one can rule out every hidden defect. If a car does not match its description before the purchase, we renegotiate or walk away. After the purchase, your rights are towards the seller under the applicable law and your purchase agreement; I will help you with the communication." },
+      { "q": "What if the car turns out not to be what was promised?", "a": "Screening, history checks and an inspection reduce that risk considerably, but no one can rule out every hidden defect. If a car does not match its description before the purchase, I renegotiate for you or advise you to walk away. After the purchase, your rights are towards the seller under the applicable law and your purchase agreement; I will help you with the communication." },
       { "q": "Do you also handle imports and work for clients outside Belgium?", "a": "Yes. Many of the cars I find are abroad, and I help with the import into Belgium: transport and Belgian registration, on request. I also source for clients outside Belgium. Please note that registration support is focused on Belgium." },
       { "q": "What do you need from me to start?", "a": "A first idea of the car, your budget range and your timing. The Spec Builder is a convenient way to put that together, but a short message is enough." }
     ]
@@ -256,8 +256,8 @@
     "updated": "Last updated: December 2026",
     "sections": [
       { "title": "Controller", "text": ["Vic Verhoeven (Vic Verhoeven Automotive), {address}, company number {companyNumber}. Questions about your data: {email}."] },
-      { "title": "Which data and why", "text": ["If you send me an email or WhatsApp message, I receive your email address or phone number, your name and what you tell me, such as the car you are looking for, your budget and your timing.", "I use these data only to answer your request, hold an intake conversation and, if you wish, prepare and carry out an assignment. The legal bases are your consent and the steps taken at your request prior to a contract (Article 6(1)(a) and (b) GDPR). If we work together, accounting and tax obligations also apply (Article 6(1)(c))."] },
-      { "title": "How long data are kept", "text": ["If your request does not lead to an assignment, I delete it within 12 months after our last contact. If we work together, data needed for accounting and tax purposes are kept for as long as the law requires (as a rule up to ten years)."] },
+      { "title": "Which data and why", "text": ["If you send me an email or WhatsApp message, I receive your email address or phone number, your name and what you tell me, such as the car you are looking for, your budget and your timing.", "I use these data only to answer your request, hold an intake conversation and, if you wish, prepare and carry out an assignment. The legal bases are your consent and the steps taken at your request prior to a contract (Article 6(1)(a) and (b) GDPR). If you give me an assignment, accounting and tax obligations also apply (Article 6(1)(c))."] },
+      { "title": "How long data are kept", "text": ["If your request does not lead to an assignment, I delete it within 12 months after the last contact. If you give me an assignment, data needed for accounting and tax purposes are kept for as long as the law requires (as a rule up to ten years)."] },
       { "title": "Processors and recipients", "text": ["The website is hosted through GitHub Pages (GitHub, Inc.), which may process technical data such as your IP address, including in the United States. My email provider and WhatsApp process the messages I receive.", "Data are shared with others, such as an inspection partner or transporter, only when needed for your assignment and in consultation with you. They are never sold."] },
       { "title": "Cookies and external services", "text": ["This website uses no tracking cookies and no analytics. Fonts are served from this site. The host may log technical data such as your IP address for security.", "If you follow a link to WhatsApp or Calendly, you leave this website and their own privacy policies apply."] },
       { "title": "Your rights", "text": ["You may request access, rectification, erasure, restriction or portability of your data, object to processing, and withdraw your consent at any time. Write to {email}.", "You may also lodge a complaint with the Belgian Data Protection Authority, Drukpersstraat 35, 1000 Brussels, contact@apd-gba.be."] }
@@ -268,7 +268,7 @@
     "details": { "business": "Business", "owner": "Owner and responsible publisher", "address": "Address", "companyNumber": "Company number", "email": "Email" },
     "sections": [
       { "title": "Hosting", "text": ["This website is hosted through GitHub Pages (GitHub, Inc.)."] },
-      { "title": "Content and liability", "text": ["The information on this website is general and indicative and does not constitute an offer. Specifications, including those in the Spec Builder, may differ by year and market. An assignment exists only after we have expressly agreed on it."] },
+      { "title": "Content and liability", "text": ["The information on this website is general and indicative and does not constitute an offer. Specifications, including those in the Spec Builder, may differ by year and market. An assignment exists only after you and I have expressly agreed on it."] },
       { "title": "Intellectual property and brands", "text": ["Texts, design and logo of this website may not be reused without permission. Brand and model names belong to their respective owners and are used only to describe cars. Vic Verhoeven Automotive is not affiliated with or endorsed by any manufacturer."] },
       { "title": "Applicable law", "text": ["Belgian law applies to the use of this website."] }
     ]

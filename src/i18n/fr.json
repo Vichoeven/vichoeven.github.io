@@ -61,8 +61,8 @@
     "processIntro": { "label": "Déroulement", "title": "Cinq étapes, sans surprises", "link": "Le déroulement en détail" },
     "examples": {
       "label": "Exemples de recherches",
-      "title": "Le type de recherche que nous menons",
-      "more": "Nous recherchons aussi",
+      "title": "Le type de recherche que je mène",
+      "more": "Je recherche aussi",
       "note": "Il s'agit d'exemples de recherches, et non de voitures en stock ou vendues.",
       "items": [
         { "title": "Porsche 911 à refroidissement par air", "text": "Des premiers modèles à la 993, où l'état et les documents comptent avant tout." },
@@ -93,7 +93,7 @@
         "label": "Service principal",
         "name": "Recherche de voiture",
         "summary": "Je cherche, filtre et sélectionne les voitures selon votre cahier des charges, vérifie leur historique, échange avec le vendeur, négocie et vous accompagne jusqu'à l'achat.",
-        "what": "Une recherche personnelle pour une voiture précise : la vôtre. Nous définissons ensemble le cahier des charges, puis je cherche dans toute l'Europe, je filtre avec un œil critique et je ne vous présente que ce qui mérite votre attention. Vous achetez directement au vendeur ; je travaille pour vous moyennant des honoraires.",
+        "what": "Une recherche personnelle pour une voiture précise : la vôtre. Je définis avec vous le cahier des charges, puis je cherche dans toute l'Europe, je filtre avec un œil critique et je ne vous présente que ce qui mérite votre attention. Vous achetez directement au vendeur ; je travaille pour vous moyennant des honoraires.",
         "get": [
           "Un cahier des charges écrit : génération, couleur, options, kilométrage, historique et budget",
           "Une exploration du marché dans toute l'Europe, y compris par des canaux moins évidents",
@@ -124,7 +124,7 @@
         "how": [
           "Vous m'envoyez l'annonce et ce que vous savez déjà",
           "Je conviens de l'expertise avec le partenaire et le vendeur",
-          "Vous recevez le rapport et nous le parcourons ensemble"
+          "Vous recevez le rapport et je le parcours avec vous"
         ],
         "who": "Pour les acheteurs qui ont déjà trouvé leur voiture et veulent savoir précisément ce qu'ils ont devant eux."
       },
@@ -140,7 +140,7 @@
         ],
         "how": [
           "Signalez lors de l'entretien ou après l'achat que vous souhaitez être aidé",
-          "Nous convenons de ce que vous gérez vous-même et de ce que je prends en charge avec vous"
+          "Je conviens avec vous de ce que vous gérez vous-même et de ce que je prends en charge"
         ],
         "who": "Pour les clients qui achètent à l'étranger et souhaitent une dernière étape sans complications."
       }
@@ -151,10 +151,10 @@
     "title": "Du premier échange à la livraison",
     "intro": "Un enchaînement clair, pour que vous sachiez toujours où en est votre recherche.",
     "steps": [
-      { "title": "Entretien initial", "text": "Un appel ou une rencontre pour définir vos critères exacts et votre budget.", "detail": "En visioconférence ou en personne. Nous voyons aussi ce qui est indispensable, ce qui est négociable et le fonctionnement des honoraires." },
+      { "title": "Entretien initial", "text": "Un appel ou une rencontre pour définir vos critères exacts et votre budget.", "detail": "En visioconférence ou en personne. Je vois aussi avec vous ce qui est indispensable, ce qui est négociable et le fonctionnement des honoraires." },
       { "title": "Recherche", "text": "Une exploration du marché dans toute l'Europe, y compris par des canaux moins évidents.", "detail": "Principalement l'Allemagne, les Pays-Bas et le reste de l'Europe : marchands, spécialistes, particuliers et réseaux." },
       { "title": "Sélection", "text": "Une présélection avec une analyse détaillée de chaque voiture.", "detail": "Historique, état et prix demandé face au marché, avec les questions encore ouvertes clairement énoncées." },
-      { "title": "Expertise et négociation", "text": "Une expertise indépendante, suivie de la négociation avec le vendeur.", "detail": "Les constats déterminent si nous poursuivons, renégocions ou renonçons." },
+      { "title": "Expertise et négociation", "text": "Une expertise indépendante, suivie de la négociation avec le vendeur.", "detail": "Les constats déterminent si je poursuis, renégocie ou renonce." },
       { "title": "Achat et livraison", "text": "Accompagnement à l'achat ; transport et immatriculation sur demande.", "detail": "Vous achetez directement au vendeur. Je reste à vos côtés jusqu'à ce que la voiture soit vôtre." }
     ]
   },
@@ -279,14 +279,14 @@
     "label": "FAQ",
     "title": "Les bonnes questions",
     "items": [
-      { "q": "Combien coûte le service ?", "a": "Les honoraires dépendent de la recherche. Nous en parlons lors de l'entretien et vous n'êtes tenu à rien avant que nous ne nous soyons mis d'accord." },
+      { "q": "Combien coûte le service ?", "a": "Les honoraires dépendent de la recherche. J'en parle avec vous lors de l'entretien et vous n'êtes tenu à rien avant d'avoir donné votre accord." },
       { "q": "Quelles voitures recherchez-vous ?", "a": "Des sportives précises, des youngtimers et des voitures performantes de collection, de la Porsche à refroidissement par air aux modèles récents avec des options particulières. Le service ne s'adresse pas à la recherche d'une occasion ordinaire à petit budget." },
       { "q": "Dans quels pays cherchez-vous ?", "a": "D'abord en Belgique, puis principalement en Allemagne et aux Pays-Bas, et plus largement en Europe lorsque le cahier des charges l'exige." },
       { "q": "Combien de temps dure une recherche ?", "a": "Cela dépend de la rareté de vos critères et du marché du moment. Certaines recherches prennent quelques semaines, d'autres plusieurs mois. Je ne peux pas promettre de date, mais je vous tiens informé." },
       { "q": "Est-ce à vous que j'achète la voiture ?", "a": "Non. Vous achetez directement au vendeur. Vous ne me versez que des honoraires pour le travail de recherche." },
       { "q": "Qui réalise l'expertise ?", "a": "Un partenaire d'expertise indépendant et de confiance. Je coordonne le rendez-vous et parcours le rapport avec vous." },
       { "q": "Pouvez-vous organiser le transport et l'immatriculation ?", "a": "Oui, sur demande : une aide pour le transport par porte-voitures et pour l'immatriculation en Belgique." },
-      { "q": "Et si la voiture ne correspond pas à ce qui était promis ?", "a": "La sélection, la vérification de l'historique et une expertise réduisent fortement ce risque, mais personne ne peut exclure tout vice caché. Si une voiture ne correspond pas à sa description avant l'achat, nous renégocions ou nous renonçons. Après l'achat, vos droits s'exercent envers le vendeur, selon le droit applicable et votre contrat de vente ; je vous aide dans les échanges." },
+      { "q": "Et si la voiture ne correspond pas à ce qui était promis ?", "a": "La sélection, la vérification de l'historique et une expertise réduisent fortement ce risque, mais personne ne peut exclure tout vice caché. Si une voiture ne correspond pas à sa description avant l'achat, je renégocie pour vous ou je vous conseille de renoncer. Après l'achat, vos droits s'exercent envers le vendeur, selon le droit applicable et votre contrat de vente ; je vous aide dans les échanges." },
       { "q": "Gérez-vous aussi l'importation et travaillez-vous pour des clients hors de Belgique ?", "a": "Oui. Beaucoup de voitures que je trouve se trouvent à l'étranger, et je vous aide pour l'importation en Belgique : transport et immatriculation belge, sur demande. Je cherche aussi pour des clients hors de Belgique. Notez que l'aide à l'immatriculation concerne la Belgique." },
       { "q": "De quoi avez-vous besoin pour commencer ?", "a": "Une première idée de la voiture, votre fourchette de budget et votre calendrier. Le configurateur est un moyen pratique de les réunir, mais un court message suffit." }
     ]
@@ -314,8 +314,8 @@
     "updated": "Dernière mise à jour : décembre 2026",
     "sections": [
       { "title": "Responsable du traitement", "text": ["Vic Verhoeven (Vic Verhoeven Automotive), {address}, numéro d'entreprise {companyNumber}. Questions sur vos données : {email}."] },
-      { "title": "Quelles données et pourquoi", "text": ["Si vous m'envoyez un e-mail ou un message WhatsApp, je reçois votre adresse e-mail ou votre numéro de téléphone, votre nom et ce que vous m'indiquez, comme la voiture recherchée, votre budget et votre calendrier.", "J'utilise ces données uniquement pour répondre à votre demande, mener un entretien et, si vous le souhaitez, préparer et exécuter une mission. Les bases juridiques sont votre consentement et les mesures précontractuelles prises à votre demande (article 6, paragraphe 1, a et b du RGPD). Si nous travaillons ensemble, des obligations comptables et fiscales s'appliquent également (article 6, paragraphe 1, c)."] },
-      { "title": "Durée de conservation", "text": ["Si votre demande ne débouche pas sur une mission, je la supprime dans les 12 mois suivant notre dernier contact. Si nous travaillons ensemble, les données nécessaires à la comptabilité et à la fiscalité sont conservées aussi longtemps que la loi l'exige (en règle générale jusqu'à dix ans)."] },
+      { "title": "Quelles données et pourquoi", "text": ["Si vous m'envoyez un e-mail ou un message WhatsApp, je reçois votre adresse e-mail ou votre numéro de téléphone, votre nom et ce que vous m'indiquez, comme la voiture recherchée, votre budget et votre calendrier.", "J'utilise ces données uniquement pour répondre à votre demande, mener un entretien et, si vous le souhaitez, préparer et exécuter une mission. Les bases juridiques sont votre consentement et les mesures précontractuelles prises à votre demande (article 6, paragraphe 1, a et b du RGPD). Si vous me confiez une mission, des obligations comptables et fiscales s'appliquent également (article 6, paragraphe 1, c)."] },
+      { "title": "Durée de conservation", "text": ["Si votre demande ne débouche pas sur une mission, je la supprime dans les 12 mois suivant le dernier contact. Si vous me confiez une mission, les données nécessaires à la comptabilité et à la fiscalité sont conservées aussi longtemps que la loi l'exige (en règle générale jusqu'à dix ans)."] },
       { "title": "Sous-traitants et destinataires", "text": ["Le site est hébergé via GitHub Pages (GitHub, Inc.), qui peut traiter des données techniques, comme votre adresse IP, y compris aux États-Unis. Mon fournisseur de messagerie et WhatsApp traitent les messages que je reçois.", "Les données ne sont partagées avec d'autres, comme un partenaire d'expertise ou un transporteur, que si votre mission l'exige et en concertation avec vous. Elles ne sont jamais vendues."] },
       { "title": "Cookies et services externes", "text": ["Ce site n'utilise ni cookies de suivi ni outils d'analyse. Les polices sont chargées depuis ce site. L'hébergeur peut journaliser des données techniques, comme votre adresse IP, pour des raisons de sécurité.", "Si vous suivez un lien vers WhatsApp ou Calendly, vous quittez ce site et leurs propres politiques de confidentialité s'appliquent."] },
       { "title": "Vos droits", "text": ["Vous pouvez demander l'accès, la rectification, l'effacement, la limitation ou la portabilité de vos données, vous opposer au traitement et retirer votre consentement à tout moment. Écrivez à {email}.", "Vous pouvez aussi introduire une réclamation auprès de l'Autorité de protection des données, rue de la Presse 35, 1000 Bruxelles, contact@apd-gba.be."] }
@@ -326,7 +326,7 @@
     "details": { "business": "Entreprise", "owner": "Titulaire et éditeur responsable", "address": "Adresse", "companyNumber": "Numéro d'entreprise", "email": "E-mail" },
     "sections": [
       { "title": "Hébergement", "text": ["Ce site est hébergé via GitHub Pages (GitHub, Inc.)."] },
-      { "title": "Contenu et responsabilité", "text": ["Les informations de ce site sont générales et indicatives et ne constituent pas une offre. Les spécifications, y compris celles du configurateur, peuvent varier selon l'année et le marché. Une mission n'existe qu'après un accord exprès entre nous."] },
+      { "title": "Contenu et responsabilité", "text": ["Les informations de ce site sont générales et indicatives et ne constituent pas une offre. Les spécifications, y compris celles du configurateur, peuvent varier selon l'année et le marché. Une mission n'existe qu'après un accord exprès entre vous et moi."] },
       { "title": "Propriété intellectuelle et marques", "text": ["Les textes, la présentation et le logo de ce site ne peuvent être réutilisés sans autorisation. Les noms de marques et de modèles appartiennent à leurs propriétaires respectifs et servent uniquement à décrire des voitures. Vic Verhoeven Automotive n'est ni affilié à un constructeur ni approuvé par celui-ci."] },
       { "title": "Droit applicable", "text": ["Le droit belge s'applique à l'utilisation de ce site."] }
     ]
