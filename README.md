@@ -154,7 +154,7 @@ src/
   scripts/           logica van de Spec Builder en het tekenen van de wagens
   images/            eigen foto's
   styles/global.css  design system (kleuren, typografie, componenten)
-public/              favicon, deelafbeelding (og.png)
+public/              favicon, deelafbeelding (og.jpg)
 ```
 
 - Kleuren: Ink `#0F1012`, Graphite `#1A1C1F`, Ivory `#F3F0E8`, Stone `#8C877C`, Champagne `#B89B6A`.

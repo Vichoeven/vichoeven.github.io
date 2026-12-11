@@ -175,6 +175,8 @@ a:hover { color: var(--accent); }
 .photo img { width: 100%; height: auto; display: block; }
 .photo-crop img { aspect-ratio: var(--ratio); object-fit: cover; }
 .photo-wide { margin-bottom: 3rem; }
+/* On desktop a full-width photo would push the text off screen. */
+@media (min-width: 56rem) { .photo-wide img { max-height: min(45vh, 26rem); } }
 .example-photo { margin-bottom: 1.25rem; }
 .split > :only-child { grid-column: 1 / -1; }
 /* Portrait: without a cap it fills half the page and grows taller than the screen. */

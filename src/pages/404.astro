@@ -3,13 +3,19 @@ import Base from '../layouts/Base.astro';
 import Button from '../components/Button.astro';
 import { path, useLang } from '../i18n';
 const { lang, t } = useLang(undefined);
+// GitHub Pages serves this one page for every wrong URL, so it speaks all three languages.
+const others = ['nl', 'fr'].map((l) => useLang(l));
 ---
 <Base lang={lang} t={t} page="" meta={{ title: `${t.notFound.title} | Vic Verhoeven Automotive`, description: t.notFound.text }} noindex>
   <div class="hero theme-ink">
     <div class="container">
       <h1>{t.notFound.title}</h1>
       <p class="lead">{t.notFound.text}</p>
-      <div class="actions"><Button href={path(lang)}>{t.notFound.back}</Button></div>
+      {others.map((o) => <p class="lead" lang={`${o.lang}-BE`}>{o.t.notFound.text}</p>)}
+      <div class="actions">
+        <Button href={path(lang)}>{t.notFound.back}</Button>
+        {others.map((o) => <span lang={`${o.lang}-BE`}><Button href={path(o.lang)} variant="secondary">{o.t.notFound.back}</Button></span>)}
+      </div>
     </div>
   </div>
 </Base>
