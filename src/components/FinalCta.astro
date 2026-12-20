@@ -6,7 +6,7 @@ import { path, whatsappUrl, type Dict, type Lang } from '../i18n';
 interface Props { lang: Lang; t: Dict }
 const { lang, t } = Astro.props;
 ---
-<Section theme="graphite" label={t.finalCta.label} title={t.finalCta.title}>
+<Section theme="graphite" class="final-cta" label={t.finalCta.label} title={t.finalCta.title}>
   <p class="lead">{t.finalCta.text}</p>
   <div class="actions">
     <Button href={path(lang, 'contact')}>{t.common.request}</Button>

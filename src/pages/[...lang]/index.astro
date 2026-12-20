@@ -21,7 +21,6 @@ const listed = examples.filter((e) => !photos.includes(e.photo));
     <div class="container">
       <span class="label">{h.hero.label}</span>
       <h1>{h.hero.title}</h1>
-      <hr class="rule" />
       <p class="lead">{h.hero.text}</p>
       <div class="actions">
         <Button href={path(lang, 'spec-builder')}>{t.nav.cta}</Button>
@@ -39,12 +38,14 @@ const listed = examples.filter((e) => !photos.includes(e.photo));
       </div>
       <ul class="points">{h.forWhom.points.map((p) => <li>{p}</li>)}</ul>
     </div>
+    <p class="statement">{h.forWhom.more}</p>
   </Section>
 
   <Section label={h.servicesIntro.label} title={h.servicesIntro.title}>
     <div class="services-grid">
       {t.services.items.map((s, i) => (
         <Card label={s.label} title={s.name} featured={i === 0} href={`${path(lang, 'services')}#${s.id}`}>
+          <Photo name={`service-${s.id}`} alt="" class="card-photo" widths={[640, 1280, 1920]} sizes="(min-width: 56rem) 50vw, 100vw" />
           <p class="muted">{s.summary}</p>
         </Card>
       ))}

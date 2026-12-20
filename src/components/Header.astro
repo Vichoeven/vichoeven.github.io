@@ -12,10 +12,6 @@ const links = [
 ];
 ---
 <header class="header theme-ink">
-  <div class="container topbar">
-    <LanguageSwitcher lang={lang} t={t} page={page} />
-    <a class="icon-link" href={whatsappUrl(t.common.whatsappMessage)} target="_blank" rel="noopener" aria-label={`${t.common.whatsapp} (${t.common.newTab})`}><WhatsAppIcon /></a>
-  </div>
   <div class="container mainbar">
     <Logo lang={lang} t={t} />
     <nav class="nav" id="nav" aria-label={t.nav.main}>
@@ -23,9 +19,13 @@ const links = [
         {links.map(([slug, label]) => <li><a href={path(lang, slug)} aria-current={slug === page ? 'page' : undefined}>{label}</a></li>)}
       </ul>
     </nav>
+    <div class="extras">
+      <LanguageSwitcher lang={lang} t={t} page={page} />
+      <a class="icon-link" href={whatsappUrl(t.common.whatsappMessage)} target="_blank" rel="noopener" aria-label={`${t.common.whatsapp} (${t.common.newTab})`}><WhatsAppIcon /></a>
+    </div>
     <Button href={path(lang, 'spec-builder')}>{t.nav.cta}</Button>
     <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav" aria-label={t.nav.menu}>
-      <svg viewBox="0 0 24 24" width="22" height="22" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 7h18M3 12h18M3 17h18" /></svg>
+      <svg viewBox="0 0 24 24" width="22" height="22" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 9h16M4 15h16" /></svg>
     </button>
   </div>
 </header>

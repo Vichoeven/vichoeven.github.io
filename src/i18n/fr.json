@@ -49,6 +49,7 @@
     },
     "forWhom": {
       "label": "Pour qui",
+      "more": "Ce ne sont que des exemples, pas un catalogue. Quelle que soit la voiture d'exception que vous avez en tête, quels que soient la marque, le modèle ou l'année, je me mets à sa recherche.",
       "title": "Vous savez précisément ce que vous voulez",
       "text": "La génération, la couleur, les options, l'historique. Ce qui vous manque, c'est le temps de parcourir des centaines d'annonces et de vérifier chaque vendeur.",
       "points": [

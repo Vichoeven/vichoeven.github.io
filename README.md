@@ -157,7 +157,7 @@ src/
 public/              favicon, deelafbeelding (og.jpg)
 ```
 
-- Kleuren: Ink `#0F1012`, Graphite `#1A1C1F`, Ivory `#F3F0E8`, Stone `#8C877C`, Champagne `#B89B6A`.
+- Kleuren: Ink `#000000`, Graphite `#1D1D1F`, Ivory `#F5F5F7`, Stone `#86868B`, Champagne `#B89B6A`.
   Voor tekst op ivoor gebruiken we donkerdere tinten van Stone en Champagne (WCAG AA).
-- Typografie: Cormorant Garamond (titels), Inter (tekst), zelf gehost.
+- Typografie: Inter, zelf gehost.
 - Logo: `src/assets/logo.svg`, monogram `public/favicon.svg`.

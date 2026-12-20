@@ -97,7 +97,7 @@ const data = { s: { ...s, emailSubject: t.contact.emailSubject }, terms, whatsap
 <style is:global>
   .builder { --car: #8c877c; display: grid; gap: 3rem; }
   .builder .step { border: 0; border-top: 1px solid var(--line); padding: 1.25rem 0 0; margin: 0; min-width: 0; }
-  .builder .step > label:not(.check), .builder .step > legend { display: flex; align-items: center; gap: 0.75rem; font: 500 1.35rem/1.3 var(--serif); margin-bottom: 0.4rem; }
+  .builder .step > label:not(.check), .builder .step > legend { display: flex; align-items: center; gap: 0.75rem; font: 500 1.35rem/1.3 var(--sans); margin-bottom: 0.4rem; }
   .builder .step > legend { float: left; width: 100%; }
   .builder .step > legend ~ * { clear: both; }
   .builder .num { flex: none; display: grid; place-items: center; width: 1.9rem; height: 1.9rem; border: 1px solid var(--accent); border-radius: 50%; font: 500 0.75rem var(--sans); color: var(--accent); }
@@ -106,15 +106,15 @@ const data = { s: { ...s, emailSubject: t.contact.emailSubject }, terms, whatsap
   .builder .sub { border: 0; padding: 0; margin: 1.25rem 0 0; min-width: 0; }
   .checks { display: grid; gap: 0.5rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, 14rem), 1fr)); margin-bottom: 0.5rem; }
   .swatches { display: grid; gap: 0.5rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, 9.5rem), 1fr)); }
-  .swatch { display: flex; align-items: center; gap: 0.7rem; padding: 0.55rem 0.7rem; border: 1px solid var(--line); font-size: 0.85rem; line-height: 1.35; cursor: pointer; }
+  .swatch { display: flex; align-items: center; gap: 0.7rem; padding: 0.55rem 0.7rem; border: 1px solid var(--line); border-radius: 0.85rem; font-size: 0.85rem; line-height: 1.35; cursor: pointer; }
   .swatch input { position: absolute; opacity: 0; width: 1px; height: 1px; }
   .swatch .chip { flex: none; width: 1.75rem; height: 1.75rem; border-radius: 50%; border: 1px solid rgb(15 16 18 / 0.35); }
   .swatch:has(input:checked) { border-color: var(--fg); box-shadow: inset 0 0 0 1px var(--fg); }
   .swatch:has(input:focus-visible) { outline: 2px solid var(--accent); outline-offset: 2px; }
-  .silhouette { margin: 0; background: linear-gradient(#e9e6de, #c9c5bb); padding: 1rem 0.75rem 0.6rem; }
+  .silhouette { margin: 0; border-radius: 1rem; background: linear-gradient(#e9e6de, #c9c5bb); padding: 1rem 0.75rem 0.6rem; }
   .silhouette svg { display: block; width: 100%; height: auto; }
   .car-name { margin-top: 0.4rem; text-align: center; font-size: 0.8rem; line-height: 1.4; color: var(--ink); }
-  .sheet { border-top: 2px solid var(--champagne); align-self: start; min-width: 0; }
+  .sheet { border-radius: var(--radius); overflow: hidden; align-self: start; min-width: 0; }
   .sheet-body { padding: 1.5rem; }
   .sheet h2 { font-size: 1.8rem; }
   .sheet dl { margin: 0 0 1.5rem; }
@@ -128,9 +128,9 @@ const data = { s: { ...s, emailSubject: t.contact.emailSubject }, terms, whatsap
   .preview-inline svg { max-height: 8rem; }
   @media (min-width: 60rem) {
     .builder { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); }
-    .sheet { position: sticky; top: 8.5rem; max-height: calc(100vh - 9.5rem); overflow-y: auto; }
+    .sheet { position: sticky; top: 5.5rem; max-height: calc(100vh - 6.5rem); overflow-y: auto; }
   }
-  .preview-inline { clear: both; margin-bottom: 0.75rem; position: sticky; top: 7.25rem; z-index: 1; }
+  .preview-inline { clear: both; margin-bottom: 0.75rem; position: sticky; top: 4.5rem; z-index: 1; }
   .preview-inline.after-model { position: static; margin: 0; }
   @media (min-width: 60rem) { .preview-inline { display: none; } }
 </style>
