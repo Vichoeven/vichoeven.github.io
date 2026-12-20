@@ -173,7 +173,7 @@ a:hover { color: var(--accent); }
   background: linear-gradient(to top, rgb(0 0 0 / 0.94) 0%, rgb(0 0 0 / 0.6) 38%, rgb(0 0 0 / 0.15) 72%, rgb(0 0 0 / 0.45) 100%); }
 .hero-photo { position: absolute; inset: 0; z-index: -2; }
 .hero .hero-photo img { border-radius: 0; }
-.hero .hero-photo picture, .hero .hero-photo img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 60% 40%; }
+.hero .hero-photo picture, .hero .hero-photo img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 72% 40%; }
 .hero h1 { font-size: clamp(2.5rem, 6.2vw, 5rem); max-width: 17ch; margin-bottom: 0.4em; }
 .hero .lead { color: rgb(245 245 247 / 0.82); }
 .hero .container { padding-top: 6rem; }
@@ -272,6 +272,10 @@ input[type='checkbox'], input[type='radio'] { width: 1.15rem; height: 1.15rem; a
     .header { animation: header-glass linear both; animation-timeline: scroll(root); animation-range: 0 160px; }
     .reveal, .card, .steps-short li, .examples article, .points li, .detail-grid > div { animation: reveal linear both; animation-timeline: view(); animation-range: entry 0px entry 220px; }
     .hero-photo img { animation: zoom linear both; animation-timeline: scroll(root); animation-range: 0 100vh; }
+  }
+}
+@media (prefers-reduced-motion: no-preference) and (min-width: 56rem) {
+  @supports (animation-timeline: scroll()) {
     .hero .container { animation: fade-out linear both; animation-timeline: scroll(root); animation-range: 0 70vh; }
   }
 }
@@ -284,3 +288,18 @@ input[type='checkbox'], input[type='radio'] { width: 1.15rem; height: 1.15rem; a
 @keyframes rise { from { opacity: 0; translate: 0 1.5rem; } }
 @keyframes zoom { to { transform: scale(1.15); } }
 @keyframes fade-out { to { opacity: 0; translate: 0 -3rem; } }
+
+/* ---------- Phones: show photos whole instead of as a dark background ---------- */
+@media (max-width: 55.99rem) {
+  .hero { display: block; min-height: 0; padding: 0 0 3rem; }
+  .hero::after { display: none; }
+  .hero-photo { position: relative; inset: auto; z-index: auto; overflow: hidden; aspect-ratio: 4 / 3; }
+  .hero-photo::after { content: ''; position: absolute; inset: 0; background: linear-gradient(to bottom, rgb(0 0 0 / 0.2) 0%, transparent 35%, var(--ink) 100%); }
+  .hero .container { position: relative; padding-top: 0; margin-top: -1.5rem; }
+  .card:has(.card-photo) { min-height: 0; display: block; }
+  .card-photo { position: relative; inset: auto; z-index: auto; aspect-ratio: 16 / 10; margin: 1.25rem calc(-1 * clamp(1.75rem, 3vw, 2.75rem)) 1.5rem; }
+  .card-photo::after { display: none; }
+  .card:has(.card-photo) .muted { color: var(--muted); }
+  .card:has(.card-photo) .label { color: var(--muted); }
+  .photo-wide.photo-crop img { aspect-ratio: 3 / 2; }
+}
