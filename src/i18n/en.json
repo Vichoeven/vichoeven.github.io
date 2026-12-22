@@ -36,32 +36,23 @@
     "photoTodo": "Photo to follow"
   },
   "finalCta": {
-    "label": "Begin",
     "title": "Tell me what you're looking for",
     "text": "Every search starts with a conversation. Choose whichever suits you."
   },
   "home": {
     "hero": {
-      "label": "Private Car Sourcing · Belgium",
       "title": "The exact car you have in mind. Found for you.",
-      "text": "Personal sourcing of specific sports cars, youngtimers and collectible performance cars across Europe. For the car you can't simply find on a marketplace.",
+      "text": "Sports cars, youngtimers and collectibles, personally sourced across Europe.",
       "secondary": "Message on WhatsApp"
     },
     "forWhom": {
-      "label": "For whom",
-      "more": "These are examples, not a catalogue. Whatever special car you have in mind, whatever the make, model or year, I will go and look for it.",
+      "more": "Any make, any model, any year. If it is a special car, I will go looking for it.",
       "title": "You know precisely what you want",
-      "text": "The generation, the colour, the options, the history. What you don't have is the time to work through hundreds of listings and verify every seller.",
-      "points": [
-        "An E46 M3 in a particular colour, with a manual gearbox.",
-        "An air-cooled 911, a 964 or 993, with a history that holds up.",
-        "A 997 Carrera S, or a recent 992 with exactly the right options."
-      ]
+      "text": "The generation, the colour, the options, the history. What you don't have is the time to work through hundreds of listings and verify every seller."
     },
-    "servicesIntro": { "label": "Services", "title": "One search, handled with care", "link": "All services" },
-    "processIntro": { "label": "How it works", "title": "Five steps, no surprises", "link": "The process in detail" },
+    "servicesIntro": { "title": "One search, handled with care" },
+    "processIntro": { "title": "Five steps, no surprises", "link": "The process in detail" },
     "examples": {
-      "label": "Examples of what I source",
       "title": "The kind of search I take on",
       "more": "I also search for",
       "note": "These are examples of searches, not cars that are in stock or have been sold.",
@@ -76,7 +67,6 @@
       ]
     },
     "about": {
-      "label": "About",
       "title": "Where details decide",
       "text": "I first worked in the financial sector, where details matter. I now bring that same attention to finding the exact car my clients are looking for.",
       "link": "More about Vic"
@@ -84,7 +74,6 @@
     "testimonials": { "label": "Clients", "title": "In their words", "items": [] }
   },
   "services": {
-    "label": "Services",
     "title": "Searching is the craft",
     "intro": "I find the car for you and, if you wish, also help with the inspection, transport and registration.",
     "headings": { "what": "What it is", "get": "What you get", "how": "How it works", "who": "For whom" },
@@ -148,7 +137,6 @@
     ]
   },
   "process": {
-    "label": "Process",
     "title": "From first conversation to delivery",
     "intro": "A clear sequence, so you always know where your search stands.",
     "steps": [
@@ -160,7 +148,6 @@
     ]
   },
   "specBuilder": {
-    "label": "Spec Builder",
     "title": "Describe the car you have in mind",
     "intro": "Build your specification step by step. Anything not listed can be typed in.",
     "disclaimer": "Indicative only. Factory specifications vary by year and market; I confirm every detail during your intake.",
@@ -201,7 +188,6 @@
   },
   "terms": {},
   "about": {
-    "label": "About",
     "title": "Vic Verhoeven",
     "lead": "Based in Boortmeerbeek, sourcing cars across Europe for clients in Belgium and abroad.",
     "portraitAlt": "Portrait of Vic Verhoeven",
@@ -216,10 +202,9 @@
       { "title": "Discretion", "text": "Your search, your budget and your name are treated with care." },
       { "title": "Honesty", "text": "If the right car isn't out there yet, I'll tell you and keep looking." }
     ],
-    "region": { "label": "Region", "title": "Belgian base, European search", "text": "I am based in Boortmeerbeek and work for clients in Belgium and abroad. I search first in Belgium, then in Germany, the Netherlands and the rest of Europe." }
+    "region": { "title": "Belgian base, European search", "text": "I am based in Boortmeerbeek and work for clients in Belgium and abroad. I search first in Belgium, then in Germany, the Netherlands and the rest of Europe." }
   },
   "faq": {
-    "label": "FAQ",
     "title": "Good questions to ask",
     "items": [
       { "q": "What does the service cost?", "a": "The fee depends on the search. I discuss it with you during the intake, and you have no obligations until you agree to it." },
@@ -235,7 +220,6 @@
     ]
   },
   "contact": {
-    "label": "Contact",
     "title": "Tell me what you're looking for",
     "intro": "Describe the car as precisely or as loosely as you like. I reply personally.",
     "emailLabel": "Email",

@@ -36,32 +36,23 @@
     "photoTodo": "Photo à venir"
   },
   "finalCta": {
-    "label": "Commencer",
     "title": "Dites-moi ce que vous cherchez",
     "text": "Chaque recherche commence par une conversation. Choisissez la formule qui vous convient."
   },
   "home": {
     "hero": {
-      "label": "Private Car Sourcing · Belgique",
       "title": "La voiture exacte que vous avez en tête. Trouvée pour vous.",
-      "text": "Recherche personnalisée de sportives, de youngtimers et de voitures performantes de collection dans toute l'Europe. Pour la voiture qu'on ne trouve pas simplement sur un site d'annonces.",
+      "text": "Sportives, youngtimers et voitures de collection, recherchées pour vous dans toute l'Europe.",
       "secondary": "Écrire sur WhatsApp"
     },
     "forWhom": {
-      "label": "Pour qui",
-      "more": "Ce ne sont que des exemples, pas un catalogue. Quelle que soit la voiture d'exception que vous avez en tête, quels que soient la marque, le modèle ou l'année, je me mets à sa recherche.",
+      "more": "Toutes marques, tous modèles, toutes années. Si c'est une voiture d'exception, je pars à sa recherche.",
       "title": "Vous savez précisément ce que vous voulez",
-      "text": "La génération, la couleur, les options, l'historique. Ce qui vous manque, c'est le temps de parcourir des centaines d'annonces et de vérifier chaque vendeur.",
-      "points": [
-        "Une M3 E46 dans une teinte bien précise, en boîte manuelle.",
-        "Une 911 à refroidissement par air, 964 ou 993, à l'historique solide.",
-        "Une 997 Carrera S, ou une 992 récente avec exactement les bonnes options."
-      ]
+      "text": "La génération, la couleur, les options, l'historique. Ce qui vous manque, c'est le temps de parcourir des centaines d'annonces et de vérifier chaque vendeur."
     },
-    "servicesIntro": { "label": "Services", "title": "Une recherche, menée avec soin", "link": "Tous les services" },
-    "processIntro": { "label": "Déroulement", "title": "Cinq étapes, sans surprises", "link": "Le déroulement en détail" },
+    "servicesIntro": { "title": "Une recherche, menée avec soin" },
+    "processIntro": { "title": "Cinq étapes, sans surprises", "link": "Le déroulement en détail" },
     "examples": {
-      "label": "Exemples de recherches",
       "title": "Le type de recherche que je mène",
       "more": "Je recherche aussi",
       "note": "Il s'agit d'exemples de recherches, et non de voitures en stock ou vendues.",
@@ -76,7 +67,6 @@
       ]
     },
     "about": {
-      "label": "À propos",
       "title": "Là où les détails décident",
       "text": "J'ai d'abord travaillé dans le secteur financier, où les détails comptent. J'apporte aujourd'hui la même attention à la recherche de la voiture exacte que veulent mes clients.",
       "link": "En savoir plus sur Vic"
@@ -84,7 +74,6 @@
     "testimonials": { "label": "Clients", "title": "Ils en parlent", "items": [] }
   },
   "services": {
-    "label": "Services",
     "title": "La recherche est un métier",
     "intro": "Je cherche la voiture pour vous et, si vous le souhaitez, je vous aide aussi pour l'expertise, le transport et l'immatriculation.",
     "headings": { "what": "De quoi il s'agit", "get": "Ce que vous recevez", "how": "Comment cela se déroule", "who": "Pour qui" },
@@ -148,7 +137,6 @@
     ]
   },
   "process": {
-    "label": "Déroulement",
     "title": "Du premier échange à la livraison",
     "intro": "Un enchaînement clair, pour que vous sachiez toujours où en est votre recherche.",
     "steps": [
@@ -160,7 +148,6 @@
     ]
   },
   "specBuilder": {
-    "label": "Configurateur",
     "title": "Décrivez la voiture que vous avez en tête",
     "intro": "Composez votre spécification étape par étape. Ce qui n'est pas proposé peut être saisi librement.",
     "disclaimer": "À titre indicatif uniquement. Les spécifications d'usine varient selon l'année et le marché ; chaque détail est confirmé lors de l'entretien.",
@@ -259,7 +246,6 @@
     "Carbon-ceramic brakes": "Freins carbone-céramique"
   },
   "about": {
-    "label": "À propos",
     "title": "Vic Verhoeven",
     "lead": "Établi à Boortmeerbeek, à la recherche de voitures dans toute l'Europe pour des clients en Belgique et à l'étranger.",
     "portraitAlt": "Portrait de Vic Verhoeven",
@@ -274,10 +260,9 @@
       { "title": "Discrétion", "text": "Votre recherche, votre budget et votre nom sont traités avec soin." },
       { "title": "Franchise", "text": "Si la bonne voiture n'est pas encore là, je vous le dis et je continue à chercher." }
     ],
-    "region": { "label": "Région", "title": "Ancrage belge, recherche européenne", "text": "Établi à Boortmeerbeek, je travaille avec des clients en Belgique et à l'étranger. Je cherche d'abord en Belgique, puis en Allemagne, aux Pays-Bas et dans le reste de l'Europe." }
+    "region": { "title": "Ancrage belge, recherche européenne", "text": "Établi à Boortmeerbeek, je travaille avec des clients en Belgique et à l'étranger. Je cherche d'abord en Belgique, puis en Allemagne, aux Pays-Bas et dans le reste de l'Europe." }
   },
   "faq": {
-    "label": "FAQ",
     "title": "Les bonnes questions",
     "items": [
       { "q": "Combien coûte le service ?", "a": "Les honoraires dépendent de la recherche. J'en parle avec vous lors de l'entretien et vous n'êtes tenu à rien avant d'avoir donné votre accord." },
@@ -293,7 +278,6 @@
     ]
   },
   "contact": {
-    "label": "Contact",
     "title": "Dites-moi ce que vous cherchez",
     "intro": "Décrivez la voiture aussi précisément ou aussi librement que vous le souhaitez. Je vous réponds personnellement.",
     "emailLabel": "E-mail",

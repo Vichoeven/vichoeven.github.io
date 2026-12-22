@@ -6,6 +6,8 @@ import WhatsAppIcon from './WhatsAppIcon.astro';
 import { path, whatsappUrl, type Dict, type Lang } from '../i18n';
 interface Props { lang: Lang; t: Dict; page: string }
 const { lang, t, page } = Astro.props;
+// The logo already links home and the button to the Spec Builder, so on wide screens the bar leaves those two out.
+const menuOnly = ['', 'spec-builder'];
 const links = [
   ['', t.nav.home], ['services', t.nav.services], ['process', t.nav.process], ['spec-builder', t.nav.specBuilder],
   ['about', t.nav.about], ['faq', t.nav.faq], ['contact', t.nav.contact],
@@ -16,7 +18,7 @@ const links = [
     <Logo lang={lang} t={t} />
     <nav class="nav" id="nav" aria-label={t.nav.main}>
       <ul>
-        {links.map(([slug, label]) => <li><a href={path(lang, slug)} aria-current={slug === page ? 'page' : undefined}>{label}</a></li>)}
+        {links.map(([slug, label]) => <li class={menuOnly.includes(slug) ? 'menu-only' : undefined}><a href={path(lang, slug)} aria-current={slug === page ? 'page' : undefined}>{label}</a></li>)}
       </ul>
     </nav>
     <div class="extras">

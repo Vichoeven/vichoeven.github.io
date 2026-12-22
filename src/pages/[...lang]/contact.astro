@@ -11,22 +11,21 @@ const { lang, t } = useLang(Astro.params.lang);
 const c = t.contact;
 ---
 <Base lang={lang} t={t} page="contact" meta={t.meta.contact}>
-  <PageHead label={c.label} title={c.title} intro={c.intro} />
+  <PageHead title={c.title} intro={c.intro} />
   <Section theme="ivory" still>
     <div class="split">
-      <div class="contact-options">
-        <div class="aside-block">
+      <div>
+        <dl class="details-list">
+          <dt>{c.emailLabel}</dt><dd><a href={`mailto:${site.email}`}>{site.email}</a></dd>
+          <dt>{c.regionLabel}</dt><dd>{c.region}</dd>
+        </dl>
+        <div class="actions">
           <Button href={`mailto:${site.email}?subject=${encodeURIComponent(c.emailSubject)}`}>{c.emailButton}</Button>
           <Button href={whatsappUrl(t.common.whatsappMessage)} variant="secondary" external newTabLabel={t.common.newTab}>{t.common.whatsapp}</Button>
           {!site.calendlyUrl.startsWith('[') && <Button href={site.calendlyUrl} variant="secondary" external newTabLabel={t.common.newTab}>{t.common.call}</Button>}
         </div>
-        <div class="aside-block"><span class="label">{c.emailLabel}</span><a href={`mailto:${site.email}`}>{site.email}</a></div>
-        <div class="aside-block"><span class="label">{c.regionLabel}</span>{c.region}</div>
       </div>
       <Photo name="portrait" alt={t.about.portraitAlt} />
     </div>
   </Section>
 </Base>
-<style>
-  .contact-options { max-width: 30rem; }
-</style>

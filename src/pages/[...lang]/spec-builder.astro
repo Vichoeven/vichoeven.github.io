@@ -9,6 +9,6 @@ const { lang, t } = useLang(Astro.params.lang);
 const s = t.specBuilder;
 ---
 <Base lang={lang} t={t} page="spec-builder" meta={t.meta.specBuilder}>
-  <PageHead label={s.label} title={s.title} intro={s.intro} />
+  <PageHead title={s.title} intro={s.intro} />
   <Section theme="ivory" still><SpecBuilder lang={lang} t={t} /></Section>
 </Base>

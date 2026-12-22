@@ -147,7 +147,7 @@ Wil je later cijfers zonder cookies: [Plausible](https://plausible.io) (betalend
 ```
 src/
   pages/[...lang]/   één bestand per pagina, geldt voor de drie talen
-  components/        Header, Footer, Section, Button, Card, Timeline, Accordion, SpecBuilder, …
+  components/        Header, Footer, Section, Button, Timeline, Accordion, SpecBuilder, …
   layouts/Base.astro <head>, SEO, hreflang, structured data
   i18n/              teksten
   data/              site.json (gegevens), cars.json (wagens), traces.ts en drawings.ts (tekeningen)

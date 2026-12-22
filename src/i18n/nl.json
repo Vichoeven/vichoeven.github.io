@@ -36,32 +36,23 @@
     "photoTodo": "Foto volgt"
   },
   "finalCta": {
-    "label": "Aan de slag",
     "title": "Vertel mij wat u zoekt",
     "text": "Elke zoektocht begint met een gesprek. Kies wat u het beste past."
   },
   "home": {
     "hero": {
-      "label": "Private Car Sourcing · België",
       "title": "Precies de wagen die u voor ogen hebt. Voor u gevonden.",
-      "text": "Persoonlijke sourcing van specifieke sportwagens, youngtimers en verzamelwaardige performancewagens in heel Europa. Voor de wagen die u niet zomaar op een zoekertjessite vindt.",
+      "text": "Sportwagens, youngtimers en verzamelwagens, persoonlijk gezocht in heel Europa.",
       "secondary": "Stuur een WhatsApp"
     },
     "forWhom": {
-      "label": "Voor wie",
-      "more": "Dit zijn voorbeelden, geen aanbod. Welke bijzondere wagen u ook voor ogen hebt, van welk merk, model of bouwjaar ook, ik ga ernaar op zoek.",
+      "more": "Elk merk, elk model, elk bouwjaar. Is het een bijzondere wagen, dan ga ik ernaar op zoek.",
       "title": "U weet precies wat u wilt",
-      "text": "De generatie, de kleur, de opties, de historiek. Wat ontbreekt, is de tijd om honderden zoekertjes door te nemen en elke verkoper na te gaan.",
-      "points": [
-        "Een E46 M3 in een welbepaalde kleur, met manuele versnellingsbak.",
-        "Een luchtgekoelde 911, een 964 of 993, met een historiek die klopt.",
-        "Een 997 Carrera S, of een recente 992 met precies de juiste opties."
-      ]
+      "text": "De generatie, de kleur, de opties, de historiek. Wat ontbreekt, is de tijd om honderden zoekertjes door te nemen en elke verkoper na te gaan."
     },
-    "servicesIntro": { "label": "Diensten", "title": "Eén zoektocht, met zorg begeleid", "link": "Alle diensten" },
-    "processIntro": { "label": "Werkwijze", "title": "Vijf stappen, zonder verrassingen", "link": "De werkwijze in detail" },
+    "servicesIntro": { "title": "Eén zoektocht, met zorg begeleid" },
+    "processIntro": { "title": "Vijf stappen, zonder verrassingen", "link": "De werkwijze in detail" },
     "examples": {
-      "label": "Voorbeelden van wat ik zoek",
       "title": "Het soort zoektocht dat ik aanneem",
       "more": "Ook deze wagens zoek ik",
       "note": "Dit zijn voorbeelden van zoekopdrachten, geen wagens uit voorraad of verkochte wagens.",
@@ -76,7 +67,6 @@
       ]
     },
     "about": {
-      "label": "Over Vic",
       "title": "Waar details beslissen",
       "text": "Ik werkte eerst in de financiële sector, waar details tellen. Diezelfde aandacht gebruik ik nu om precies de wagen te vinden die mijn klanten zoeken.",
       "link": "Meer over Vic"
@@ -84,7 +74,6 @@
     "testimonials": { "label": "Klanten", "title": "In hun woorden", "items": [] }
   },
   "services": {
-    "label": "Diensten",
     "title": "Zoeken is het vak",
     "intro": "Ik zoek de wagen voor u, en help wanneer u dat wenst ook met de keuring, het transport en de inschrijving.",
     "headings": { "what": "Wat het is", "get": "Wat u krijgt", "how": "Hoe het verloopt", "who": "Voor wie" },
@@ -148,7 +137,6 @@
     ]
   },
   "process": {
-    "label": "Werkwijze",
     "title": "Van eerste gesprek tot levering",
     "intro": "Een duidelijke volgorde, zodat u altijd weet waar uw zoektocht staat.",
     "steps": [
@@ -160,7 +148,6 @@
     ]
   },
   "specBuilder": {
-    "label": "Spec Builder",
     "title": "Beschrijf de wagen die u voor ogen hebt",
     "intro": "Stel uw specificatie stap voor stap samen. Wat niet in de lijst staat, kunt u zelf invullen.",
     "disclaimer": "Louter indicatief. Fabrieksspecificaties verschillen per bouwjaar en markt; ik bevestig elk detail tijdens uw intake.",
@@ -259,7 +246,6 @@
     "Carbon-ceramic brakes": "Carbon-keramische remmen"
   },
   "about": {
-    "label": "Over Vic",
     "title": "Vic Verhoeven",
     "lead": "Gevestigd in Boortmeerbeek, op zoek in heel Europa voor klanten in België en daarbuiten.",
     "portraitAlt": "Portret van Vic Verhoeven",
@@ -274,10 +260,9 @@
       { "title": "Discretie", "text": "Uw zoektocht, uw budget en uw naam worden met zorg behandeld." },
       { "title": "Eerlijkheid", "text": "Is de juiste wagen er nog niet, dan zeg ik u dat en zoek ik verder." }
     ],
-    "region": { "label": "Regio", "title": "Belgische basis, Europese zoektocht", "text": "Ik ben gevestigd in Boortmeerbeek en werk voor klanten in België en daarbuiten. Ik zoek eerst in België, daarna in Duitsland, Nederland en de rest van Europa." }
+    "region": { "title": "Belgische basis, Europese zoektocht", "text": "Ik ben gevestigd in Boortmeerbeek en werk voor klanten in België en daarbuiten. Ik zoek eerst in België, daarna in Duitsland, Nederland en de rest van Europa." }
   },
   "faq": {
-    "label": "FAQ",
     "title": "Goede vragen om te stellen",
     "items": [
       { "q": "Wat kost de dienstverlening?", "a": "De vergoeding hangt af van de zoektocht. Ik bespreek ze met u tijdens de intake, en u bent tot niets verplicht vóór u ermee akkoord gaat." },
@@ -293,7 +278,6 @@
     ]
   },
   "contact": {
-    "label": "Contact",
     "title": "Vertel mij wat u zoekt",
     "intro": "Beschrijf de wagen zo precies of zo ruim als u wilt. Ik antwoord u persoonlijk.",
     "emailLabel": "E-mail",

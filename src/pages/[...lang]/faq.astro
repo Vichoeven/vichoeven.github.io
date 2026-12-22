@@ -9,7 +9,7 @@ export { getStaticPaths } from '../../i18n';
 const { lang, t } = useLang(Astro.params.lang);
 ---
 <Base lang={lang} t={t} page="faq" meta={t.meta.faq}>
-  <PageHead label={t.faq.label} title={t.faq.title} />
+  <PageHead title={t.faq.title} />
   <Section theme="ivory"><div class="narrow"><Accordion items={t.faq.items} /></div></Section>
   <FinalCta lang={lang} t={t} />
 </Base>

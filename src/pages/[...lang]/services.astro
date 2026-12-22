@@ -9,12 +9,11 @@ import { path, useLang } from '../../i18n';
 export { getStaticPaths } from '../../i18n';
 const { lang, t } = useLang(Astro.params.lang);
 const s = t.services;
-const themes = ['ivory', 'graphite', 'ivory'] as const;
 ---
 <Base lang={lang} t={t} page="services" meta={t.meta.services}>
-  <PageHead label={s.label} title={s.title} intro={s.intro} />
+  <PageHead title={s.title} intro={s.intro} />
   {s.items.map((item, i) => (
-    <Section theme={themes[i]} id={item.id} label={item.label} title={item.name} class="service-detail">
+    <Section theme="ivory" id={item.id} label={item.label} title={item.name} class="service-detail">
       <Photo name={`service-${item.id}`} alt="" ratio="21 / 9" class="photo-wide" widths={[640, 1280, 1920]} sizes="(min-width: 75rem) 70rem, 100vw" placeholder={t.common.photoTodo} />
       <div class="detail-grid">
         <div><h3>{s.headings.what}</h3><p>{item.what}</p></div>

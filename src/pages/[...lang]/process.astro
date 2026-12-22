@@ -10,7 +10,7 @@ export { getStaticPaths } from '../../i18n';
 const { lang, t } = useLang(Astro.params.lang);
 ---
 <Base lang={lang} t={t} page="process" meta={t.meta.process}>
-  <PageHead label={t.process.label} title={t.process.title} intro={t.process.intro} />
+  <PageHead title={t.process.title} intro={t.process.intro} />
   <Section theme="ivory">
     <Photo name="process" alt="" ratio="21 / 9" class="photo-wide" widths={[640, 1280, 1920]} sizes="(min-width: 75rem) 70rem, 100vw" placeholder={t.common.photoTodo} />
     <Timeline steps={t.process.steps} />

@@ -13,7 +13,7 @@ const rows = [
 ];
 ---
 <Base lang={lang} t={t} page="legal" meta={t.meta.legal}>
-  <PageHead label={t.tagline} title={l.title} />
+  <PageHead title={l.title} />
   <Section theme="ivory">
     <div class="prose">
       <dl class="details-list">{rows.map(([k, v]) => (<><dt>{k}</dt><dd>{v}</dd></>))}</dl>
